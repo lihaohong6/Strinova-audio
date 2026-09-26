@@ -21,7 +21,8 @@
                 "de": "Das Fundament unseres Erfolgs ist der Sieg.",
                 "ru": "Победа — самый прочный фундамент.",
                 "pt-br": "Os nossos alicerces se baseiam na vitória.",
-                "zh-hans": "用胜利打下坚实的地基。"
+                "zh-hans": "用胜利打下坚实的地基。",
+                "vi": "Dùng chiến thắng để xây dựng một nền móng vững chắc."
             }
         }
     },
@@ -47,7 +48,8 @@
                 "de": "Lass uns einen unzerstörbaren Wolkenkratzer bauen!",
                 "ru": "Построим самый прочный в мире небоскреб!",
                 "pt-br": "Vamos construir um arranha-céu indestrutível!",
-                "zh-hans": "来建立永不倒塌的大楼！"
+                "zh-hans": "来建立永不倒塌的大楼！",
+                "vi": "Để tạo nên một tòa nhà vĩnh viễn không sụp đổ!"
             }
         }
     },
@@ -73,7 +75,8 @@
                 "de": "Lass uns loslegen.",
                 "ru": "Пора за работу!",
                 "pt-br": "Beleza, mãos à obra!",
-                "zh-hans": "嗯，上工吧！"
+                "zh-hans": "嗯，上工吧！",
+                "vi": "Ừm, bắt tay vào làm việc thôi!"
             }
         }
     },
@@ -99,7 +102,8 @@
                 "de": "Zählt Kämpfen als Überstunden? Ich würde mich so oder so freiwillig melden!",
                 "ru": "А это считается как сверхурочные? Ну, я все равно в деле!",
                 "pt-br": "Lutar conta como hora extra? Bom, quero participar igual!",
-                "zh-hans": "战斗算是加班吗？诶，我当然是自愿的啦！"
+                "zh-hans": "战斗算是加班吗？诶，我当然是自愿的啦！",
+                "vi": "Chiến đấu tính là tăng ca sao? Ấy, ta tự nguyện mà!"
             }
         }
     },
@@ -125,7 +129,8 @@
                 "de": "Hey, hörst du mich? Ignoriere meine Nachrichten nicht!",
                 "ru": "Эй, тебе все ясно? Хватит игнорировать мои сообщения!",
                 "pt-br": "Está me ouvindo, câmbio? Ei, não ignore as minhas mensagens!",
-                "zh-hans": "喂喂，听得到吗？要多注意来自我的信息啊！"
+                "zh-hans": "喂喂，听得到吗？要多注意来自我的信息啊！",
+                "vi": "A lô a lô, nghe rõ không? Phải chú ý thông tin từ ta đấy nhé!"
             }
         }
     },
@@ -168,7 +173,8 @@
                 "de": "Energiebarriere, ausfahren!",
                 "ru": "Генерирую энергетический барьер!",
                 "pt-br": "Barricada de energia, mobilizar!",
-                "zh-hans": "弦能掩体生成！"
+                "zh-hans": "弦能掩体生成！",
+                "vi": "Tạo ra vật chắn Huyền Năng!"
             }
         }
     },
@@ -194,7 +200,8 @@
                 "de": "Errichtung von Verteidigungsanlagen.",
                 "ru": "Размещаю защитные сооружения.",
                 "pt-br": "Construindo estruturas de defesa.",
-                "zh-hans": "正在搭建防御工事。"
+                "zh-hans": "正在搭建防御工事。",
+                "vi": "Đang xây dựng công sự phòng thủ."
             }
         }
     },
@@ -220,7 +227,8 @@
                 "de": "Baue die Deckung.",
                 "ru": "Сооружаю укрытие.",
                 "pt-br": "Construindo cobertura.",
-                "zh-hans": "掩体就建在这里。"
+                "zh-hans": "掩体就建在这里。",
+                "vi": "Cứ dựng chướng ngại ở đây."
             }
         }
     },
@@ -280,7 +288,8 @@
                 "de": "Sichtbarrieren sind unten. Angriff!",
                 "ru": "Ограничения видимости сняты. Огонь!",
                 "pt-br": "Barreiras visuais derrubadas. Atacar!",
-                "zh-hans": "视野限制解除，发起进攻！"
+                "zh-hans": "视野限制解除，发起进攻！",
+                "vi": "Giải phóng hạn chế tầm nhìn, phát động tấn công!"
             }
         }
     },
@@ -306,7 +315,8 @@
                 "de": "P.U.S-Ingenieurskunst hat dieses Grundstück übernommen!",
                 "ru": "Контракт на этот участок уходит проектному отделу С.Т.У.!",
                 "pt-br": "A Engenharia da GATU tomou este local!",
-                "zh-hans": "这块地，我们工程部承包了！"
+                "zh-hans": "这块地，我们工程部承包了！",
+                "vi": "Khu vực này, bộ phận công trình của bọn ta thầu rồi!"
             }
         }
     },
@@ -332,7 +342,8 @@
                 "de": "Bereit, weggepustet zu werden?",
                 "ru": "Ну что, готовы удивляться?",
                 "pt-br": "Prontos para a surpresa?",
-                "zh-hans": "准备好大开眼界了吗！"
+                "zh-hans": "准备好大开眼界了吗！",
+                "vi": "Sẵn sàng mở rộng tầm mắt chưa!"
             }
         }
     },
@@ -392,7 +403,8 @@
                 "de": "Du stehst mir im Weg.",
                 "ru": "Не стой на пути.",
                 "pt-br": "Você está no meu caminho.",
-                "zh-hans": "你站在我的轴线上了。"
+                "zh-hans": "你站在我的轴线上了。",
+                "vi": "Ngươi đang đứng trên trục đường thi công của ta rồi đấy."
             }
         }
     },
@@ -418,7 +430,8 @@
                 "de": "Zutritt nur für befugtes Personal!",
                 "ru": "Посторонним вход воспрещен!",
                 "pt-br": "Somente pessoal autorizado!",
-                "zh-hans": "谢绝闲杂人等进入工地！"
+                "zh-hans": "谢绝闲杂人等进入工地！",
+                "vi": "Từ chối người không phận sự vào công trường!"
             }
         }
     },
@@ -444,7 +457,8 @@
                 "de": "Uff! Auf der Baustelle ist keine Unordnung erlaubt!",
                 "ru": "Наличие мусора на стройплощадке не допускается!",
                 "pt-br": "Aff! Canteiro de obras não é lugar de entulho!",
-                "zh-hans": "施工现场禁止摆放杂物！呃，杂人……"
+                "zh-hans": "施工现场禁止摆放杂物！呃，杂人……",
+                "vi": "Công trường cấm vứt rác bừa bãi! Ờ, cả người lạ bừa bãi nữa..."
             }
         }
     },
@@ -470,7 +484,8 @@
                 "de": "Du hättest deinen harten Helm tragen sollen!",
                 "ru": "А надо было защитную каску надевать!",
                 "pt-br": "Você deveria ter usado um capacete de proteção!",
-                "zh-hans": "你，是不是没戴安全帽？"
+                "zh-hans": "你，是不是没戴安全帽？",
+                "vi": "Ngươi, có phải không đội mũ bảo hộ không?"
             }
         }
     },
@@ -496,7 +511,8 @@
                 "de": "Du bist nicht in der Blaupause.",
                 "ru": "На моих схемах тебя не было.",
                 "pt-br": "Você não está no projeto.",
-                "zh-hans": "规划图里没有你的位置。"
+                "zh-hans": "规划图里没有你的位置。",
+                "vi": "Trong bản quy hoạch không có chỗ cho ngươi."
             }
         }
     },
@@ -522,7 +538,8 @@
                 "de": "Ich muss sämtliche Gefahren eliminieren!",
                 "ru": "Я устраню любые угрозы!",
                 "pt-br": "Vou eliminar todos os riscos!",
-                "zh-hans": "我会消除一切危险因素！"
+                "zh-hans": "我会消除一切危险因素！",
+                "vi": "Ta sẽ loại bỏ mọi yếu tố nguy hiểm!"
             }
         }
     },
@@ -786,7 +803,8 @@
                 "de": "Kämpfe ums Überleben!",
                 "ru": "Борьба за выживание!",
                 "pt-br": "Lute pela sobrevivência!",
-                "zh-hans": "活着是一切的基础。"
+                "zh-hans": "活着是一切的基础。",
+                "vi": "Còn sống là nền tảng của mọi thứ."
             }
         }
     },
@@ -931,7 +949,8 @@
                 "de": "Habe ich mich irgendwo verrechnet ...?",
                 "ru": "Неужели я где-то просчиталась?..",
                 "pt-br": "Cometi um erro de cálculo em algum lugar?",
-                "zh-hans": "测算出现了误差么……"
+                "zh-hans": "测算出现了误差么……",
+                "vi": "Tính toán đã xảy ra sai số sao..."
             }
         }
     },
@@ -991,7 +1010,8 @@
                 "de": "Puh! Der Kampf ist ein Kinderspiel im Vergleich zur Ingenieurskunst.",
                 "ru": "Ха! Сражаться куда проще, чем быть инженером.",
                 "pt-br": "Ufa! Combate é moleza comparado com engenharia.",
-                "zh-hans": "呼~战斗可比工程作业轻松多了。"
+                "zh-hans": "呼~战斗可比工程作业轻松多了。",
+                "vi": "Phù~ Chiến đấu có vẻ nhẹ nhàng hơn công việc công trình nhiều."
             }
         }
     },
@@ -1051,7 +1071,8 @@
                 "de": "Lass uns nun einen Schlachtplan ausarbeiten, der für alle von Vorteil ist.",
                 "ru": "Итак. Пора разработать план, который подчеркнет достоинства каждого.",
                 "pt-br": "Agora, vamos elaborar um plano de batalha que funcione em prol de todos.",
-                "zh-hans": "下一步，就是制定更利于大家发挥的作战计划。"
+                "zh-hans": "下一步，就是制定更利于大家发挥的作战计划。",
+                "vi": "Bước tiếp theo là lập kế hoạch tác chiến có lợi hơn cho sự thể hiện của mọi người."
             }
         }
     },
@@ -1077,7 +1098,8 @@
                 "de": "Gemeinsam sind wir unbesiegbar!",
                 "ru": "Когда мы едины, мы непобедимы!",
                 "pt-br": "Unidos, somos invencíveis!",
-                "zh-hans": "众志成城，我们无往不胜！"
+                "zh-hans": "众志成城，我们无往不胜！",
+                "vi": "Đồng tâm hiệp lực, chúng ta sẽ bách chiến bách thắng!"
             }
         }
     },
@@ -1664,7 +1686,8 @@
                 "de": "Packen wir‘s an!",
                 "ru": "Давайте поднажмем!",
                 "pt-br": "Vamos em frente!",
-                "zh-hans": "大家一起上吧！"
+                "zh-hans": "大家一起上吧！",
+                "vi": "Mọi người cùng lên nào!"
             }
         }
     },
@@ -1690,7 +1713,8 @@
                 "de": "Es ist noch nicht der richtige Zeitpunkt.",
                 "ru": "Время еще не пришло.",
                 "pt-br": "Ainda não é a hora certa.",
-                "zh-hans": "别急，还未到工期节点。"
+                "zh-hans": "别急，还未到工期节点。",
+                "vi": "Đừng vội, vẫn chưa đến thời hạn thi công."
             }
         }
     },
@@ -1716,7 +1740,8 @@
                 "de": "Ziehen wir uns vorerst zurück.",
                 "ru": "Лучше на время отступить.",
                 "pt-br": "Vamos recuar por ora.",
-                "zh-hans": "先撤到后方。"
+                "zh-hans": "先撤到后方。",
+                "vi": "Rút lui về phía sau trước đã."
             }
         }
     },
@@ -1742,7 +1767,8 @@
                 "de": "Danke für all die Unterstützung!",
                 "ru": "Спасибо за помощь!",
                 "pt-br": "Valeu pela ajuda!",
-                "zh-hans": "谢谢你的帮助！"
+                "zh-hans": "谢谢你的帮助！",
+                "vi": "Cảm ơn sự giúp đỡ của ngươi!"
             }
         }
     },
@@ -1768,7 +1794,8 @@
                 "de": "Gut gemacht.",
                 "ru": "Отличная работа.",
                 "pt-br": "Muito bem.",
-                "zh-hans": "做得不错！"
+                "zh-hans": "做得不错！",
+                "vi": "Làm tốt lắm!"
             }
         }
     },
@@ -1794,7 +1821,8 @@
                 "de": "Bestätigt.",
                 "ru": "Я уверена.",
                 "pt-br": "Tenho certeza.",
-                "zh-hans": "嗯，确定。"
+                "zh-hans": "嗯，确定。",
+                "vi": "Ừm, xác định."
             }
         }
     },
@@ -1820,7 +1848,8 @@
                 "de": "Nein.",
                 "ru": "Нет.",
                 "pt-br": "Não.",
-                "zh-hans": "这不合适。"
+                "zh-hans": "这不合适。",
+                "vi": "Thế này không hợp lý."
             }
         }
     },
@@ -1846,7 +1875,8 @@
                 "de": "Mein Fehler.",
                 "ru": "Моя вина.",
                 "pt-br": "Foi mal.",
-                "zh-hans": "问题在我。"
+                "zh-hans": "问题在我。",
+                "vi": "Vấn đề là ở ta."
             }
         }
     },
@@ -1872,7 +1902,8 @@
                 "de": "Hallöchen. Alles klar?",
                 "ru": "Ну привет. Как жизнь?",
                 "pt-br": "Olá. Como vai?",
-                "zh-hans": "你好啊，今天状态如何？"
+                "zh-hans": "你好啊，今天状态如何？",
+                "vi": "Xin chào, hôm nay trạng thái thế nào?"
             }
         }
     },
@@ -2221,7 +2252,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -2281,7 +2313,8 @@
                 "de": "Noch ein Werkzeug? Warum nicht, ich habe Platz.",
                 "ru": "Еще инструменты? Почему бы и нет, места у меня полно.",
                 "pt-br": "Outra ferramenta? E por que não? Eu tenho espaço.",
-                "zh-hans": "工具已经这么多了，不差这一个。"
+                "zh-hans": "工具已经这么多了，不差这一个。",
+                "vi": "Công cụ đã nhiều thế này rồi, không thiếu cái này đâu."
             }
         }
     },

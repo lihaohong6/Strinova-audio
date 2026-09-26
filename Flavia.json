@@ -28,6 +28,7 @@
                 "ru": "Поле боя похоже на шахматную доску.",
                 "pt-br": "O campo de batalha é como um tabuleiro de xadrez.",
                 "zh-hans": "战场如棋局。",
+                "vi": "Chiến trường như quân cờ.",
                 "zh-Hans": "战场如棋局。",
                 "en": "The battlefield is like a chessboard."
             }
@@ -45,6 +46,22 @@
         "transcription": {
             "cn": "",
             "en": "With reverence in your heart, gaze upon the night sky."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115327": {
+        "id": 22115327,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAR_066_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAR_066_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAR_066_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAR_066_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -79,6 +96,7 @@
                 "ru": "Я всего лишь фигура.",
                 "pt-br": "Sou apenas uma peça.",
                 "zh-hans": "我亦是棋子。",
+                "vi": "Ta cũng là quân cờ.",
                 "zh-Hans": "我亦是棋子。",
                 "en": "I, too, am a piece on the board."
             }
@@ -96,6 +114,22 @@
         "transcription": {
             "cn": "",
             "en": "The moon goddess will answer your prayers."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115328": {
+        "id": 22115328,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAR_067_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAR_067_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAR_067_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAR_067_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -130,6 +164,7 @@
                 "ru": "Звезды выстраиваются шахматными фигурами и отбрасывают тени бабочек.",
                 "pt-br": "As estrelas se alinham como peças de xadrez, lançando sombras de borboletas.",
                 "zh-hans": "星罗棋布，蝶影蹁跹。",
+                "vi": "Tinh la kỳ bố, điệp ảnh thướt tha.",
                 "zh-Hans": "星罗棋布，蝶影蹁跹。",
                 "en": "Stars align like chess pieces, casting shadows of butterflies."
             }
@@ -147,6 +182,22 @@
         "transcription": {
             "cn": "",
             "en": "The night moon shines softly like flowing water."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115329": {
+        "id": 22115329,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAR_068_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAR_068_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAR_068_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAR_068_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -181,6 +232,7 @@
                 "ru": "Чтобы устанавливать правила, нужно их знать.",
                 "pt-br": "Para definir as regras, é preciso primeiro conhecê-las.",
                 "zh-hans": "制定规则，要先熟悉规则。",
+                "vi": "Muốn đặt ra quy tắc, trước tiên phải hiểu rõ quy tắc.",
                 "zh-Hans": "制定规则，要先熟悉规则。",
                 "en": "To make the rules, you first have to understand them."
             }
@@ -198,6 +250,22 @@
         "transcription": {
             "cn": "",
             "en": "Is the sacred moonlight a blessing or punishment?"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115330": {
+        "id": 22115330,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAR_069_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAR_069_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAR_069_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAR_069_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -232,6 +300,7 @@
                 "ru": "Следуйте за бабочкой. А затем шагните в ее ловушку.",
                 "pt-br": "Siga a borboleta e caia na armadilha.",
                 "zh-hans": "跟上蝴蝶的步调，再踏入蝴蝶的陷阱。",
+                "vi": "Theo nhịp điệu của bươm bướm, sa vào cạm bẫy của bươm bướm.",
                 "zh-Hans": "跟上蝴蝶的步调，再踏入蝴蝶的陷阱。",
                 "en": "Follow the butterfly, then step into its trap."
             }
@@ -249,6 +318,22 @@
         "transcription": {
             "cn": "",
             "en": "The moon shall grant you its blessing."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115331": {
+        "id": 22115331,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAR_070_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAR_070_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAR_070_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAR_070_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -294,6 +379,22 @@
             "cn": {}
         }
     },
+    "22115341": {
+        "id": 22115341,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_071_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_071_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_071_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_071_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115072": {
         "id": 22115072,
         "title": {
@@ -323,6 +424,7 @@
                 "ru": "Призрачный мираж!",
                 "pt-br": "Miragem Fantasma!",
                 "zh-hans": "致幻魅影！",
+                "vi": "Mị Ảo Ảnh!",
                 "zh-Hans": "致幻魅影！",
                 "en": "Phantom Mirage"
             }
@@ -340,6 +442,22 @@
         "transcription": {
             "cn": "",
             "en": "A new light descends the sky."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115342": {
+        "id": 22115342,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_072_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_072_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_072_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_072_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -374,6 +492,7 @@
                 "ru": "Если не хочешь попасть под мое очарование, просто закрыть глаза будет недостаточно.",
                 "pt-br": "Se não quiser cair num encantamento, só fechar os olhos não basta.",
                 "zh-hans": "不想被迷惑的话，光是闭上眼可不够哦。",
+                "vi": "Nếu không muốn bị mê hoặc, chỉ nhắm mắt thôi là chưa đủ đâu.",
                 "zh-Hans": "不想被迷惑的话，光是闭上眼可不够哦。",
                 "en": "If you want to avoid being charmed, you will have to do more than just closing your eyes."
             }
@@ -391,6 +510,22 @@
         "transcription": {
             "cn": "",
             "en": "The lunar glow rains above!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115343": {
+        "id": 22115343,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_073_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_073_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_073_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_073_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -425,6 +560,7 @@
                 "ru": "Танцуйте, мои дорогие.",
                 "pt-br": "Dancem, meus tesouros.",
                 "zh-hans": "起舞吧，孩子们。",
+                "vi": "Nhảy múa đi nào, mọi người!",
                 "zh-Hans": "起舞吧，孩子们。",
                 "en": "Dance, children."
             }
@@ -442,6 +578,22 @@
         "transcription": {
             "cn": "",
             "en": "The celestial eye is upon you."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115344": {
+        "id": 22115344,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_074_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_074_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_074_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_074_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -487,6 +639,22 @@
             "cn": {}
         }
     },
+    "22115345": {
+        "id": 22115345,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_075_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_075_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_075_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_075_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115076": {
         "id": 22115076,
         "title": {
@@ -527,6 +695,22 @@
             "cn": {}
         }
     },
+    "22115346": {
+        "id": 22115346,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_076_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_076_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_076_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_076_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115077": {
         "id": 22115077,
         "title": {
@@ -556,6 +740,7 @@
                 "ru": "Угадаете, где настоящая?",
                 "pt-br": "Consegue adivinhar qual é de verdade?",
                 "zh-hans": "你猜，哪一个我是真实的呢？",
+                "vi": "Ngươi đoán xem, cái nào mới là ta thật?",
                 "zh-Hans": "你猜，哪一个我是真实的呢？",
                 "en": "Can you guess which one is the real me?"
             }
@@ -573,6 +758,22 @@
         "transcription": {
             "cn": "",
             "en": "Phantom of the moon"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115347": {
+        "id": 22115347,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_077_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_077_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_077_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_077_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -607,6 +808,7 @@
                 "ru": "Жизнь и смерть — это всего лишь непостоянная иллюзия.",
                 "pt-br": "A vida e a morte são apenas uma ilusão efêmera.",
                 "zh-hans": "虚幻不实，生灭无常。",
+                "vi": "Hư ảo không thực, sinh diệt vô thường.",
                 "zh-Hans": "虚幻不实，生灭无常。",
                 "en": "Life and death are but an impermanent illusion."
             }
@@ -624,6 +826,22 @@
         "transcription": {
             "cn": "",
             "en": "The eternal dance of the moon."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115348": {
+        "id": 22115348,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_078_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_078_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_078_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_078_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -658,6 +876,7 @@
                 "ru": "Не моргайте, иначе все пропустите.",
                 "pt-br": "Se piscar, periga perder.",
                 "zh-hans": "别眨眼，不要错过接下来的一切。",
+                "vi": "Đừng chớp mắt, đừng bỏ lỡ bất cứ điều gì tiếp theo.",
                 "zh-Hans": "别眨眼，不要错过接下来的一切。",
                 "en": "Don't blink, lest you miss it."
             }
@@ -675,6 +894,22 @@
         "transcription": {
             "cn": "",
             "en": "A thousand lunar vestiges"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115349": {
+        "id": 22115349,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_079_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_079_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_079_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_079_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -720,6 +955,22 @@
             "cn": {}
         }
     },
+    "22115350": {
+        "id": 22115350,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_080_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_080_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_080_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_080_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115108": {
         "id": 22115108,
         "title": {
@@ -760,6 +1011,22 @@
             "cn": {}
         }
     },
+    "22115385": {
+        "id": 22115385,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_108_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_108_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_108_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_108_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115109": {
         "id": 22115109,
         "title": {
@@ -789,6 +1056,7 @@
                 "ru": "Просто еще одна пешка.",
                 "pt-br": "Apenas mais um peão.",
                 "zh-hans": "又一枚弃子罢了。",
+                "vi": "Lại thêm một quân bài bỏ thôi.",
                 "zh-Hans": "又一枚弃子罢了。",
                 "en": "Just another pawn."
             }
@@ -806,6 +1074,22 @@
         "transcription": {
             "cn": "",
             "en": "You will not find redemption."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115386": {
+        "id": 22115386,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_109_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_109_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_109_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_109_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -840,6 +1124,7 @@
                 "ru": "Ваша ценность была осознана.",
                 "pt-br": "Seu valor foi realizado.",
                 "zh-hans": "你的价值，已经兑现。",
+                "vi": "Giá trị của ngươi đã được thực hiện xong.",
                 "zh-Hans": "你的价值，已经兑现。",
                 "en": "Your value has been realized."
             }
@@ -857,6 +1142,22 @@
         "transcription": {
             "cn": "",
             "en": "Judgment from the moon goddess."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115387": {
+        "id": 22115387,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_110_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_110_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_110_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_110_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -891,6 +1192,7 @@
                 "ru": "Играй по моим правилам или умри.",
                 "pt-br": "Comigo no comando, não tem lugar para você.",
                 "zh-hans": "我定下的规则中，没有你的位置。",
+                "vi": "Trong quy tắc ta đặt ra, không có chỗ cho ngươi.",
                 "zh-Hans": "我定下的规则中，没有你的位置。",
                 "en": "You have no place under my rule."
             }
@@ -908,6 +1210,22 @@
         "transcription": {
             "cn": "",
             "en": "Vanish under the moon."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115388": {
+        "id": 22115388,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_111_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_111_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_111_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_111_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -942,6 +1260,7 @@
                 "ru": "Яркие иллюзии должны заканчиваться пробуждением.",
                 "pt-br": "As ilusões vívidas devem desaparecer ao despertar.",
                 "zh-hans": "幻景缤纷，终需苏醒。",
+                "vi": "Ảo cảnh rực rỡ, cuối cùng cũng phải tỉnh giấc.",
                 "zh-Hans": "幻景缤纷，终需苏醒。",
                 "en": "One ultimately has to awaken from the illusion."
             }
@@ -959,6 +1278,22 @@
         "transcription": {
             "cn": "",
             "en": "This is your reckoning."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115389": {
+        "id": 22115389,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_112_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_112_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_112_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_112_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -993,6 +1328,7 @@
                 "ru": "Слепая доверие к красоте может стоить вам жизни.",
                 "pt-br": "Confiar cegamente na beleza custará sua vida.",
                 "zh-hans": "轻信美丽的外表，是会丢掉性命的哦。",
+                "vi": "Nhẹ dạ tin vào vẻ ngoài xinh đẹp là sẽ mất mạng đấy nhé.",
                 "zh-Hans": "轻信美丽的外表，是会丢掉性命的哦。",
                 "en": "Blindly trusting the beauty will cost you your life."
             }
@@ -1010,6 +1346,22 @@
         "transcription": {
             "cn": "",
             "en": "Dissolve in the moon's embrace."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115390": {
+        "id": 22115390,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_113_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_113_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_113_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_113_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1044,6 +1396,7 @@
                 "ru": "Сколько бы раз вы ни пытались, вы все равно проиграете.",
                 "pt-br": "Tente quantas vezes quiser, mas você sempre perderá.",
                 "zh-hans": "无论多少次，都是没用的。",
+                "vi": "Dù bao nhiêu lần đi nữa, cũng vô ích thôi.",
                 "zh-Hans": "无论多少次，都是没用的。",
                 "en": "No matter how many times you try, you will lose."
             }
@@ -1061,6 +1414,22 @@
         "transcription": {
             "cn": "",
             "en": "You've earned this fate."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115391": {
+        "id": 22115391,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_114_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_114_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_114_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_114_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1106,6 +1475,22 @@
             "cn": {}
         }
     },
+    "22115392": {
+        "id": 22115392,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_115_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_115_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_115_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_115_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115116": {
         "id": 22115116,
         "title": {
@@ -1141,6 +1526,22 @@
         "transcription": {
             "cn": "",
             "en": "You had your chance to leave."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115393": {
+        "id": 22115393,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_116_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_116_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_116_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_116_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1186,6 +1587,22 @@
             "cn": {}
         }
     },
+    "22115394": {
+        "id": 22115394,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_117_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_117_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_117_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_117_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115118": {
         "id": 22115118,
         "title": {
@@ -1221,6 +1638,22 @@
         "transcription": {
             "cn": "",
             "en": "All is conquered under the moon."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115395": {
+        "id": 22115395,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_118_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_118_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_118_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_118_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1266,6 +1699,22 @@
             "cn": {}
         }
     },
+    "22115396": {
+        "id": 22115396,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_119_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_119_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_119_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_119_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115120": {
         "id": 22115120,
         "title": {
@@ -1301,6 +1750,22 @@
         "transcription": {
             "cn": "",
             "en": "Never forget, the moon always rises."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115397": {
+        "id": 22115397,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_120_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_120_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_120_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_120_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1346,6 +1811,22 @@
             "cn": {}
         }
     },
+    "22115400": {
+        "id": 22115400,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_123_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_123_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_123_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_123_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115124": {
         "id": 22115124,
         "title": {
@@ -1381,6 +1862,22 @@
         "transcription": {
             "cn": "",
             "en": "A place where the moon doesn't shine."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115401": {
+        "id": 22115401,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_124_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_124_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_124_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_124_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1426,6 +1923,22 @@
             "cn": {}
         }
     },
+    "22115402": {
+        "id": 22115402,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_125_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_125_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_125_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_125_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115126": {
         "id": 22115126,
         "title": {
@@ -1461,6 +1974,22 @@
         "transcription": {
             "cn": "",
             "en": "You're not worthy to gaze at the gods."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115403": {
+        "id": 22115403,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_126_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_126_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_126_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_126_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1506,6 +2035,22 @@
             "cn": {}
         }
     },
+    "22115404": {
+        "id": 22115404,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_127_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_127_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_127_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_127_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115122": {
         "id": 22115122,
         "title": {
@@ -1541,6 +2086,22 @@
         "transcription": {
             "cn": "",
             "en": "The moonlight fades."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115399": {
+        "id": 22115399,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_122_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_122_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_122_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_122_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1586,6 +2147,22 @@
             "cn": {}
         }
     },
+    "22115398": {
+        "id": 22115398,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_121_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_121_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_121_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_121_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115128": {
         "id": 22115128,
         "title": {
@@ -1626,6 +2203,22 @@
             "cn": {}
         }
     },
+    "22115405": {
+        "id": 22115405,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_128_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_128_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_128_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_128_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115129": {
         "id": 22115129,
         "title": {
@@ -1655,6 +2248,7 @@
                 "ru": "Это еще не конец.",
                 "pt-br": "Ainda não acabou.",
                 "zh-hans": "还没结束。",
+                "vi": "Vẫn chưa kết thúc.",
                 "zh-Hans": "还没结束。",
                 "en": "It's not over yet."
             }
@@ -1672,6 +2266,22 @@
         "transcription": {
             "cn": "",
             "en": "May the moon's embrace mend your wounds."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115406": {
+        "id": 22115406,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_129_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_129_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_129_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_129_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1717,6 +2327,22 @@
             "cn": {}
         }
     },
+    "22115407": {
+        "id": 22115407,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_130_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_130_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_130_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_130_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115131": {
         "id": 22115131,
         "title": {
@@ -1752,6 +2378,22 @@
         "transcription": {
             "cn": "",
             "en": "Let's quietly plant it here."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115351": {
+        "id": 22115351,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_131_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_131_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_131_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_131_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1797,6 +2439,22 @@
             "cn": {}
         }
     },
+    "22115353": {
+        "id": 22115353,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_132_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_132_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_132_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_132_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115133": {
         "id": 22115133,
         "title": {
@@ -1832,6 +2490,22 @@
         "transcription": {
             "cn": "",
             "en": "Bomb defused all as well."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115354": {
+        "id": 22115354,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_133_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_133_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_133_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_133_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1877,6 +2551,22 @@
             "cn": {}
         }
     },
+    "22115355": {
+        "id": 22115355,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_134_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_134_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_134_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_134_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115135": {
         "id": 22115135,
         "title": {
@@ -1912,6 +2602,22 @@
         "transcription": {
             "cn": "",
             "en": "The bomb is here."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115352": {
+        "id": 22115352,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_135_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_135_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_135_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_135_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1957,6 +2663,22 @@
             "cn": {}
         }
     },
+    "22115384": {
+        "id": 22115384,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_136_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_136_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_136_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_136_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115137": {
         "id": 22115137,
         "title": {
@@ -1986,6 +2708,7 @@
                 "ru": "Мы все равны перед смертью.",
                 "pt-br": "Perante a lei da morte, você e eu somos iguais.",
                 "zh-hans": "在凡人必灭的法则面前，你我皆平等。",
+                "vi": "Trước quy luật phàm nhân tất tử, ngươi và ta đều bình đẳng.",
                 "zh-Hans": "在凡人必灭的法则面前，你我皆平等。",
                 "en": "All mortals are equal when we perish. That includes you and I."
             }
@@ -2088,6 +2811,54 @@
             "cn": {}
         }
     },
+    "22115335": {
+        "id": 22115335,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_137_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_137_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_137_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_137_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115336": {
+        "id": 22115336,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_137_red02_b",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_137_red02_b.wav",
+            "ja": "Vox_Flavia_BPCHAT_137_red02_b.wav",
+            "en": "Vox_Flavia_BPCHAT_137_red02_b.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115337": {
+        "id": 22115337,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_137_red02_c",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_137_red02_c.wav",
+            "ja": "Vox_Flavia_BPCHAT_137_red02_c.wav",
+            "en": "Vox_Flavia_BPCHAT_137_red02_c.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115138": {
         "id": 22115138,
         "title": {
@@ -2117,6 +2888,7 @@
                 "ru": "Навигатор, мне нравится работать вместе.",
                 "pt-br": "Foi um prazer trabalhar com você, Navegante.",
                 "zh-hans": "合作愉快，引航者。",
+                "vi": "Hợp tác vui vẻ, Người Dẫn Đường.",
                 "zh-Hans": "合作愉快，引航者。",
                 "en": "A pleasure working with you, Navigator."
             }
@@ -2219,6 +2991,54 @@
             "cn": {}
         }
     },
+    "22115332": {
+        "id": 22115332,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_138_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_138_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_138_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_138_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115333": {
+        "id": 22115333,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_138_red02_b",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_138_red02_b.wav",
+            "ja": "Vox_Flavia_BPCHAT_138_red02_b.wav",
+            "en": "Vox_Flavia_BPCHAT_138_red02_b.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115334": {
+        "id": 22115334,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_138_red02_c",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_138_red02_c.wav",
+            "ja": "Vox_Flavia_BPCHAT_138_red02_c.wav",
+            "en": "Vox_Flavia_BPCHAT_138_red02_c.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115139": {
         "id": 22115139,
         "title": {
@@ -2248,6 +3068,7 @@
                 "ru": "Одно неловкое движение — и игра проиграна.",
                 "pt-br": "Um movimento em falso e o jogo todo será perdido.",
                 "zh-hans": "一着不慎，满盘皆输。",
+                "vi": "Sai một nước, thua cả ván.",
                 "zh-Hans": "一着不慎，满盘皆输。",
                 "en": "One careless move loses the whole game."
             }
@@ -2265,6 +3086,22 @@
         "transcription": {
             "cn": "",
             "en": "Although shadowed by clouds, the moon still reigns over the sky."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115338": {
+        "id": 22115338,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_139_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_139_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_139_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_139_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2299,6 +3136,7 @@
                 "ru": "Мудрые извлекают выгоду из сотрудничества.",
                 "pt-br": "A cooperação entre os sábios maximiza as vantagens.",
                 "zh-hans": "聪明人之间的合作，能将优势发挥到最大。",
+                "vi": "Hợp tác giữa những người thông minh có thể phát huy tối đa lợi thế.",
                 "zh-Hans": "聪明人之间的合作，能将优势发挥到最大。",
                 "en": "Cooperation among the wise maximizes advantages."
             }
@@ -2361,6 +3199,38 @@
             "cn": {}
         }
     },
+    "22115339": {
+        "id": 22115339,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_140_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_140_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_140_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_140_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115340": {
+        "id": 22115340,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_140_red02_b",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_140_red02_b.wav",
+            "ja": "Vox_Flavia_BPCHAT_140_red02_b.wav",
+            "en": "Vox_Flavia_BPCHAT_140_red02_b.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115141": {
         "id": 22115141,
         "title": {
@@ -2396,6 +3266,22 @@
         "transcription": {
             "cn": "",
             "en": "The call to arms has begun."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115408": {
+        "id": 22115408,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_141_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_141_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_141_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_141_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2441,6 +3327,22 @@
             "cn": {}
         }
     },
+    "22115409": {
+        "id": 22115409,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_142_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_142_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_142_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_142_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115143": {
         "id": 22115143,
         "title": {
@@ -2476,6 +3378,22 @@
         "transcription": {
             "cn": "",
             "en": "No matter how dazzling your moves are, there's only one true shadow under the moonlight."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115410": {
+        "id": 22115410,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_143_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_143_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_143_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_143_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2521,6 +3439,22 @@
             "cn": {}
         }
     },
+    "22115411": {
+        "id": 22115411,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_144_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_144_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_144_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_144_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115145": {
         "id": 22115145,
         "title": {
@@ -2561,6 +3495,22 @@
             "cn": {}
         }
     },
+    "22115412": {
+        "id": 22115412,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_145_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_145_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_145_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_145_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115146": {
         "id": 22115146,
         "title": {},
@@ -2590,6 +3540,22 @@
         "transcription": {
             "cn": "",
             "en": "Silence. You're the one above nothing."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115413": {
+        "id": 22115413,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_146_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_146_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_146_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_146_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2631,6 +3597,22 @@
             "cn": {}
         }
     },
+    "22115414": {
+        "id": 22115414,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_147_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_147_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_147_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_147_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115324": {
         "id": 22115324,
         "title": {},
@@ -2643,6 +3625,22 @@
         "transcription": {
             "cn": "",
             "en": "You've been doing well. Why so gloomy?"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115415": {
+        "id": 22115415,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_148_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_148_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_148_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_148_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2684,6 +3682,22 @@
             "cn": {}
         }
     },
+    "22115416": {
+        "id": 22115416,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_149_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_149_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_149_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_149_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115149": {
         "id": 22115149,
         "title": {
@@ -2715,6 +3729,22 @@
         "transcription": {
             "cn": "",
             "en": "Why not repay me with a painting of the moon?"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115417": {
+        "id": 22115417,
+        "title": {},
+        "path": "Vox_Flavia_BPCHAT_150_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_BPCHAT_150_red02_a.wav",
+            "ja": "Vox_Flavia_BPCHAT_150_red02_a.wav",
+            "en": "Vox_Flavia_BPCHAT_150_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3255,6 +4285,7 @@
                 "ru": "Атакуй.",
                 "pt-br": "Ataque.",
                 "zh-hans": "发起进攻。",
+                "vi": "Phát động tấn công.",
                 "zh-Hans": "发起进攻。",
                 "en": "Attack."
             }
@@ -3289,6 +4320,7 @@
                 "ru": "Ждем.",
                 "pt-br": "Aguarde.",
                 "zh-hans": "稍等一下。",
+                "vi": "Đợi một chút.",
                 "zh-Hans": "稍等一下。",
                 "en": "Wait."
             }
@@ -3323,6 +4355,7 @@
                 "ru": "Отступаем.",
                 "pt-br": "Retirada.",
                 "zh-hans": "立即撤退。",
+                "vi": "Lập tức rút lui.",
                 "zh-Hans": "立即撤退。",
                 "en": "Retreat."
             }
@@ -3357,6 +4390,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢。",
                 "en": "Thanks."
             }
@@ -3391,6 +4425,7 @@
                 "ru": "Отличная работа.",
                 "pt-br": "Excelente trabalho.",
                 "zh-hans": "你做得很好。",
+                "vi": "Ngươi làm tốt lắm.",
                 "zh-Hans": "你做得很好。",
                 "en": "Excellent work."
             }
@@ -3425,6 +4460,7 @@
                 "ru": "Подтверждаю.",
                 "pt-br": "Afirmativo.",
                 "zh-hans": "正确。",
+                "vi": "Chính xác.",
                 "zh-Hans": "正确。",
                 "en": "Affirmative."
             }
@@ -3459,6 +4495,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不行。",
+                "vi": "Không được",
                 "zh-Hans": "不行。",
                 "en": "No."
             }
@@ -3493,6 +4530,7 @@
                 "ru": "Моя ошибка.",
                 "pt-br": "Erro meu.",
                 "zh-hans": "我的疏忽。",
+                "vi": "Sơ suất của ta.",
                 "zh-Hans": "我的疏忽。",
                 "en": "My mistake."
             }
@@ -3527,6 +4565,7 @@
                 "ru": "Приятно познакомиться.",
                 "pt-br": "É um prazer conhecer você.",
                 "zh-hans": "幸会。",
+                "vi": "Hân hạnh.",
                 "zh-Hans": "幸会。",
                 "en": "A pleasure to meet you."
             }
@@ -3572,6 +4611,22 @@
             "cn": {}
         }
     },
+    "22115356": {
+        "id": 22115356,
+        "title": {},
+        "path": "Vox_Flavia_COM_090_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_090_red02_a.wav",
+            "ja": "Vox_Flavia_COM_090_red02_a.wav",
+            "en": "Vox_Flavia_COM_090_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115091": {
         "id": 22115091,
         "title": {
@@ -3607,6 +4662,22 @@
         "transcription": {
             "cn": "",
             "en": "Interceptor deployed for support."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115357": {
+        "id": 22115357,
+        "title": {},
+        "path": "Vox_Flavia_COM_091_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_091_red02_a.wav",
+            "ja": "Vox_Flavia_COM_091_red02_a.wav",
+            "en": "Vox_Flavia_COM_091_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3652,6 +4723,22 @@
             "cn": {}
         }
     },
+    "22115358": {
+        "id": 22115358,
+        "title": {},
+        "path": "Vox_Flavia_COM_092_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_092_red02_a.wav",
+            "ja": "Vox_Flavia_COM_092_red02_a.wav",
+            "en": "Vox_Flavia_COM_092_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115093": {
         "id": 22115093,
         "title": {
@@ -3687,6 +4774,22 @@
         "transcription": {
             "cn": "",
             "en": "Face the power of the sun."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115359": {
+        "id": 22115359,
+        "title": {},
+        "path": "Vox_Flavia_COM_093_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_093_red02_a.wav",
+            "ja": "Vox_Flavia_COM_093_red02_a.wav",
+            "en": "Vox_Flavia_COM_093_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3732,6 +4835,22 @@
             "cn": {}
         }
     },
+    "22115360": {
+        "id": 22115360,
+        "title": {},
+        "path": "Vox_Flavia_COM_094_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_094_red02_a.wav",
+            "ja": "Vox_Flavia_COM_094_red02_a.wav",
+            "en": "Vox_Flavia_COM_094_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115095": {
         "id": 22115095,
         "title": {
@@ -3767,6 +4886,22 @@
         "transcription": {
             "cn": "",
             "en": "How's the view from up there?"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115361": {
+        "id": 22115361,
+        "title": {},
+        "path": "Vox_Flavia_COM_095_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_095_red02_a.wav",
+            "ja": "Vox_Flavia_COM_095_red02_a.wav",
+            "en": "Vox_Flavia_COM_095_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3812,6 +4947,22 @@
             "cn": {}
         }
     },
+    "22115362": {
+        "id": 22115362,
+        "title": {},
+        "path": "Vox_Flavia_COM_096_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_096_red02_a.wav",
+            "ja": "Vox_Flavia_COM_096_red02_a.wav",
+            "en": "Vox_Flavia_COM_096_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115097": {
         "id": 22115097,
         "title": {
@@ -3847,6 +4998,22 @@
         "transcription": {
             "cn": "",
             "en": "Tattletale deployed."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115363": {
+        "id": 22115363,
+        "title": {},
+        "path": "Vox_Flavia_COM_097_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_097_red02_a.wav",
+            "ja": "Vox_Flavia_COM_097_red02_a.wav",
+            "en": "Vox_Flavia_COM_097_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3892,6 +5059,22 @@
             "cn": {}
         }
     },
+    "22115364": {
+        "id": 22115364,
+        "title": {},
+        "path": "Vox_Flavia_COM_098_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_098_red02_a.wav",
+            "ja": "Vox_Flavia_COM_098_red02_a.wav",
+            "en": "Vox_Flavia_COM_098_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115099": {
         "id": 22115099,
         "title": {
@@ -3927,6 +5110,22 @@
         "transcription": {
             "cn": "",
             "en": "Defend this location."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115365": {
+        "id": 22115365,
+        "title": {},
+        "path": "Vox_Flavia_COM_099_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_099_red02_a.wav",
+            "ja": "Vox_Flavia_COM_099_red02_a.wav",
+            "en": "Vox_Flavia_COM_099_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3972,6 +5171,22 @@
             "cn": {}
         }
     },
+    "22115366": {
+        "id": 22115366,
+        "title": {},
+        "path": "Vox_Flavia_COM_100_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_100_red02_a.wav",
+            "ja": "Vox_Flavia_COM_100_red02_a.wav",
+            "en": "Vox_Flavia_COM_100_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115101": {
         "id": 22115101,
         "title": {
@@ -4007,6 +5222,22 @@
         "transcription": {
             "cn": "",
             "en": "Attack this location."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115367": {
+        "id": 22115367,
+        "title": {},
+        "path": "Vox_Flavia_COM_101_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_101_red02_a.wav",
+            "ja": "Vox_Flavia_COM_101_red02_a.wav",
+            "en": "Vox_Flavia_COM_101_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4052,6 +5283,22 @@
             "cn": {}
         }
     },
+    "22115368": {
+        "id": 22115368,
+        "title": {},
+        "path": "Vox_Flavia_COM_102_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_102_red02_a.wav",
+            "ja": "Vox_Flavia_COM_102_red02_a.wav",
+            "en": "Vox_Flavia_COM_102_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115103": {
         "id": 22115103,
         "title": {
@@ -4087,6 +5334,22 @@
         "transcription": {
             "cn": "",
             "en": "Remember to plant the bomb!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115369": {
+        "id": 22115369,
+        "title": {},
+        "path": "Vox_Flavia_COM_103_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_103_red02_a.wav",
+            "ja": "Vox_Flavia_COM_103_red02_a.wav",
+            "en": "Vox_Flavia_COM_103_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4132,6 +5395,22 @@
             "cn": {}
         }
     },
+    "22115370": {
+        "id": 22115370,
+        "title": {},
+        "path": "Vox_Flavia_COM_104_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_104_red02_a.wav",
+            "ja": "Vox_Flavia_COM_104_red02_a.wav",
+            "en": "Vox_Flavia_COM_104_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115105": {
         "id": 22115105,
         "title": {
@@ -4167,6 +5446,22 @@
         "transcription": {
             "cn": "",
             "en": "Bullets here."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115371": {
+        "id": 22115371,
+        "title": {},
+        "path": "Vox_Flavia_COM_105_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_105_red02_a.wav",
+            "ja": "Vox_Flavia_COM_105_red02_a.wav",
+            "en": "Vox_Flavia_COM_105_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4212,6 +5507,22 @@
             "cn": {}
         }
     },
+    "22115372": {
+        "id": 22115372,
+        "title": {},
+        "path": "Vox_Flavia_COM_106_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_106_red02_a.wav",
+            "ja": "Vox_Flavia_COM_106_red02_a.wav",
+            "en": "Vox_Flavia_COM_106_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22115107": {
         "id": 22115107,
         "title": {
@@ -4247,6 +5558,22 @@
         "transcription": {
             "cn": "",
             "en": "Tactical items here."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22115373": {
+        "id": 22115373,
+        "title": {},
+        "path": "Vox_Flavia_COM_107_red02_a",
+        "file": {
+            "cn": "Vox_Flavia_COM_107_red02_a.wav",
+            "ja": "Vox_Flavia_COM_107_red02_a.wav",
+            "en": "Vox_Flavia_COM_107_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4304,6 +5631,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -4384,6 +5712,7 @@
                 "ru": "Удобное оружие.",
                 "pt-br": "Uma arma útil.",
                 "zh-hans": "趁手的武器。",
+                "vi": "Vũ khí thuận tay.",
                 "zh-Hans": "趁手的武器。",
                 "en": "A handy weapon."
             }

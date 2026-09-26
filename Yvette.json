@@ -1655,6 +1655,7 @@
                 "ru": "Снова в бой?",
                 "pt-br": "Vai lutar de novo?",
                 "zh-hans": "我们，又要一起战斗了。",
+                "vi": "Chúng ta lại sắp chiến đấu cùng nhau rồi.",
                 "zh-Hans": "我们，又要一起战斗了。",
                 "en": "Another fight, side by side."
             }
@@ -1735,6 +1736,7 @@
                 "ru": "Разберемся с этим. Мне еще нужно провести исследование.",
                 "pt-br": "Vamos acabar logo com isso. Ainda tenho pesquisas a fazer.",
                 "zh-hans": "早点结束吧，我还有研究没完成呢。",
+                "vi": "Kết thúc sớm chút đi, ta còn có nghiên cứu chưa hoàn thành nữa.",
                 "zh-Hans": "早点结束吧，我还有研究没完成呢。",
                 "en": "Let's get it over with. I still have research to finish."
             }
@@ -1815,6 +1817,7 @@
                 "ru": "Фэй всех защитит.",
                 "pt-br": "Fei protegerá a todos.",
                 "zh-hans": "菲会保护大家的。",
+                "vi": "Fay sẽ bảo vệ mọi người.",
                 "zh-Hans": "菲会保护大家的。",
                 "en": "Fay will protect everyone."
             }
@@ -1895,6 +1898,7 @@
                 "ru": "Мы победим. Правда, Фэй?",
                 "pt-br": "Vamos vencer, né, Fei?",
                 "zh-hans": "菲，我们能赢的，对吧？",
+                "vi": "Fay, chúng ta có thể thắng, đúng không?",
                 "zh-Hans": "菲，我们能赢的，对吧？",
                 "en": "We will win, right, Fay?"
             }
@@ -1975,6 +1979,7 @@
                 "ru": "Здесь столько людей... Фэй чувствует себя неуютно.",
                 "pt-br": "Este lugar está lotado... E Fei está desconfortável.",
                 "zh-hans": "好多人啊……菲有点不适应。",
+                "vi": "Đông người quá… Fay thấy hơi không quen.",
                 "zh-Hans": "好多人啊……菲有点不适应。",
                 "en": "This place is crowded... Fay is uncomfortable."
             }
@@ -2101,6 +2106,7 @@
                 "ru": "Все зависит от тебя, Фэй!",
                 "pt-br": "É com você, Fada!",
                 "zh-hans": "交给你了，菲！",
+                "vi": "Giao cho ngươi nhé, Fay!",
                 "zh-Hans": "交给你了，菲！",
                 "en": "It's up to you, Fay!"
             }
@@ -2158,6 +2164,7 @@
                 "ru": "Сдерживай их, Фэй!",
                 "pt-br": "Fei, segura eles!",
                 "zh-hans": "菲，拖住他们！",
+                "vi": "Fay, giữ chân họ!",
                 "zh-Hans": "菲，拖住他们！",
                 "en": "Fay, hold them back!"
             }
@@ -2215,6 +2222,7 @@
                 "ru": "Помоги мне, Фэй.",
                 "pt-br": "Fei, socorro!",
                 "zh-hans": "菲，帮帮我。",
+                "vi": "Fay, giúp ta với.",
                 "zh-Hans": "菲，帮帮我。",
                 "en": "Help me, Fay."
             }
@@ -2364,6 +2372,7 @@
                 "ru": "Полный вперед, Фэй!",
                 "pt-br": "Fei, vamos nos esforçar ao máximo!",
                 "zh-hans": "菲，全力以赴吧。",
+                "vi": "Phi, hãy dốc toàn lực đi.",
                 "zh-Hans": "菲，全力以赴吧。",
                 "en": "Fay, let's go all out!"
             }
@@ -2421,6 +2430,7 @@
                 "ru": "Зима настигнет каждого.",
                 "pt-br": "Ninguém escapará do inverno.",
                 "zh-hans": "没人能逃离寒冬。",
+                "vi": "Không ai có thể thoát khỏi mùa đông lạnh giá.",
                 "zh-Hans": "没人能逃离寒冬。",
                 "en": "None shall escape winter."
             }
@@ -2478,6 +2488,7 @@
                 "ru": "А вот и метель!",
                 "pt-br": "A nevasca chegou!",
                 "zh-hans": "看吧，风雪已至！",
+                "vi": "Nhìn đi, bão tuyết đã đến!",
                 "zh-Hans": "看吧，风雪已至！",
                 "en": "The blizzard has arrived!"
             }
@@ -2627,6 +2638,7 @@
                 "ru": "Так-то лучше.",
                 "pt-br": "Assim é melhor.",
                 "zh-hans": "这样就好？",
+                "vi": "Thế này là được rồi?",
                 "zh-Hans": "这样就好？",
                 "en": "That's better."
             }
@@ -2684,6 +2696,7 @@
                 "ru": "Отлично.",
                 "pt-br": "Excelente.",
                 "zh-hans": "太好了。",
+                "vi": "Tốt quá rồi.",
                 "zh-Hans": "太好了。",
                 "en": "Great."
             }
@@ -2741,6 +2754,7 @@
                 "ru": "Мой долг — победить.",
                 "pt-br": "Vencer é o meu dever.",
                 "zh-hans": "胜利是我的工作。",
+                "vi": "Chiến thắng là công việc của ta.",
                 "zh-Hans": "胜利是我的工作。",
                 "en": "Victory is my duty."
             }
@@ -2798,6 +2812,7 @@
                 "ru": "Все кончено, верно?",
                 "pt-br": "Acabou, certo?",
                 "zh-hans": "好像结束了。",
+                "vi": "Có vẻ như kết thúc rồi.",
                 "zh-Hans": "好像结束了。",
                 "en": "It's over, right?"
             }
@@ -2855,6 +2870,7 @@
                 "ru": "У тебя получилось, Фэй.",
                 "pt-br": "Você conseguiu, Fada.",
                 "zh-hans": "你做到了，菲。",
+                "vi": "Ngươi làm được rồi, Fay.",
                 "zh-Hans": "你做到了，菲。",
                 "en": "You did it, Fay."
             }
@@ -2912,6 +2928,7 @@
                 "ru": "Как ни старайся, ничего не меняется.",
                 "pt-br": "Por mais que você tente, o resultado continua o mesmo.",
                 "zh-hans": "再来多少次也一样。",
+                "vi": "Bao nhiêu lần nữa cũng vậy thôi.",
                 "zh-Hans": "再来多少次也一样。",
                 "en": "Try as you might, the outcome remains the same."
             }
@@ -3613,6 +3630,7 @@
                 "ru": "Фэй будет держать за тебя кулачки.",
                 "pt-br": "Fei estará torcendo por você.",
                 "zh-hans": "菲会为你加油的。",
+                "vi": "Fay sẽ cổ vũ cho ngươi.",
                 "zh-Hans": "菲会为你加油的。",
                 "en": "Fay will be rooting for you."
             }
@@ -3992,6 +4010,7 @@
                 "ru": "Ах... Наконец-то закончилось.",
                 "pt-br": "Ah... Finalmente acabou.",
                 "zh-hans": "啊……终于结束了。",
+                "vi": "A... cuối cùng cũng kết thúc rồi.",
                 "zh-Hans": "啊……终于结束了。",
                 "en": "Ah... It's finally over."
             }
@@ -4210,6 +4229,7 @@
                 "ru": "Мы победили! Наша работа сделана.",
                 "pt-br": "Nós vencemos! Nosso trabalho está concluído.",
                 "zh-hans": "赢了！工作结束。",
+                "vi": "Thắng rồi! Công việc kết thúc.",
                 "zh-Hans": "赢了！工作结束。",
                 "en": "We won! Our job is done."
             }
@@ -4428,6 +4448,7 @@
                 "ru": "Не падайте духом.\nКак говорит Фэй: «Беда — опора для победы!»",
                 "pt-br": "Não desanime.\nFei diz: \"O fracasso é a mãe do sucesso\".",
                 "zh-hans": "大家不要丧气。\n菲说：“失败是成功之母。”",
+                "vi": "Mọi người đừng nản chí.\nFay nói: “Thất bại là mẹ thành công.”",
                 "zh-Hans": "大家不要丧气。\n菲说：“失败是成功之母。”",
                 "en": "Don't lose heart.\nFay says: “Failure is the mother of success.”"
             }
@@ -4508,6 +4529,7 @@
                 "ru": "Это был удачный день. Правда, Фэй?",
                 "pt-br": "Foi um dia de sorte, não foi, Fei?",
                 "zh-hans": "运气真不错呢。对吧，菲？",
+                "vi": "Vận may thật tốt nhỉ. Đúng không, Fay?",
                 "zh-Hans": "运气真不错呢。对吧，菲？",
                 "en": "It's been a lucky day, right Fay?"
             }
@@ -5605,6 +5627,7 @@
                 "ru": "Нападение.",
                 "pt-br": "Ataque.",
                 "zh-hans": "突击。",
+                "vi": "Đột kích.",
                 "zh-Hans": "突击。",
                 "en": "Assault."
             }
@@ -5662,6 +5685,7 @@
                 "ru": "Ожидаю.",
                 "pt-br": "Espere.",
                 "zh-hans": "待机。",
+                "vi": "Chờ lệnh.",
                 "zh-Hans": "待机。",
                 "en": "Stand by."
             }
@@ -5719,6 +5743,7 @@
                 "ru": "Отступаем.",
                 "pt-br": "Retirada.",
                 "zh-hans": "撤退吧。",
+                "vi": "Rút lui thôi.",
                 "zh-Hans": "撤退吧。",
                 "en": "Retreat."
             }
@@ -5776,6 +5801,7 @@
                 "ru": "Я у тебя в долгу...",
                 "pt-br": "Estou em dívida com você...",
                 "zh-hans": "非常感谢……",
+                "vi": "Rất cảm ơn...",
                 "zh-Hans": "非常感谢……",
                 "en": "I'm in your debt..."
             }
@@ -5833,6 +5859,7 @@
                 "ru": "Потрясающе!",
                 "pt-br": "Incrível!",
                 "zh-hans": "好厉害。",
+                "vi": "Lợi hại thật.",
                 "zh-Hans": "好厉害。",
                 "en": "Amazing!"
             }
@@ -5890,6 +5917,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "嗯。",
+                "vi": "Ừ.",
                 "zh-Hans": "嗯。",
                 "en": "Yes."
             }
@@ -5947,6 +5975,7 @@
                 "ru": "Я откажусь.",
                 "pt-br": "Mas eu me recuso.",
                 "zh-hans": "请允许我拒绝。",
+                "vi": "Xin phép cho ta từ chối.",
                 "zh-Hans": "请允许我拒绝。",
                 "en": "Please allow me to refuse."
             }
@@ -6004,6 +6033,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -6061,6 +6091,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好。",
                 "en": "Hello."
             }
@@ -6969,6 +7000,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -7049,6 +7081,7 @@
                 "ru": "Данные показывают, что ношение вспомогательного оружия повышает эффективность на 37%.",
                 "pt-br": "Os dados mostram que portar uma arma secundária aumenta a eficiência do combate em 37%.",
                 "zh-hans": "数据显示携带应急武器能使战斗成功率提升37%",
+                "vi": "Dữ liệu cho thấy mang theo vũ khí khẩn cấp có thể tăng tỷ lệ chiến thắng thêm 37%.",
                 "zh-Hans": "数据显示携带应急武器能使战斗成功率提升37%",
                 "en": "Data shows that carrying a secondary weapon increases combat efficiency by 37%."
             }

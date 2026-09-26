@@ -1473,6 +1473,102 @@
             }
         }
     },
+    "22112762": {
+        "id": 22112762,
+        "title": {},
+        "path": "Vox_Fuchsia_700",
+        "file": {
+            "cn": "Vox_Fuchsia_700.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22112763": {
+        "id": 22112763,
+        "title": {},
+        "path": "Vox_Fuchsia_701",
+        "file": {
+            "cn": "Vox_Fuchsia_701.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22112764": {
+        "id": 22112764,
+        "title": {},
+        "path": "Vox_Fuchsia_702",
+        "file": {
+            "cn": "Vox_Fuchsia_702.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22112765": {
+        "id": 22112765,
+        "title": {},
+        "path": "Vox_Fuchsia_703",
+        "file": {
+            "cn": "Vox_Fuchsia_703.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22112766": {
+        "id": 22112766,
+        "title": {},
+        "path": "Vox_Fuchsia_704",
+        "file": {
+            "cn": "Vox_Fuchsia_704.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22112767": {
+        "id": 22112767,
+        "title": {},
+        "path": "Vox_Fuchsia_705",
+        "file": {
+            "cn": "Vox_Fuchsia_705.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22112066": {
         "id": 22112066,
         "title": {
@@ -1502,6 +1598,7 @@
                 "ru": "Задание, да?",
                 "pt-br": "Uma missão, não é?",
                 "zh-hans": "是任务么？",
+                "vi": "Có nhiệm vụ à?",
                 "zh-Hans": "是任务么？",
                 "en": "A mission, is it?"
             }
@@ -1559,6 +1656,7 @@
                 "ru": "Понятно.",
                 "pt-br": "Entendido.",
                 "zh-hans": "嗯，明白了。",
+                "vi": "Ừm, hiểu rồi.",
                 "zh-Hans": "嗯，明白了。",
                 "en": "Okay, got it."
             }
@@ -1638,6 +1736,7 @@
                 "ru": "Как всегда, просто выполнить задание.",
                 "pt-br": "Como sempre, basta concluir a tarefa.",
                 "zh-hans": "和往常一样执行任务就好了。",
+                "vi": "Cứ làm nhiệm vụ như mọi khi là được.",
                 "zh-Hans": "和往常一样执行任务就好了。",
                 "en": "Just carry out missions as usual."
             }
@@ -1718,6 +1817,7 @@
                 "ru": "Уничтожить врагов. Это все?",
                 "pt-br": "Eliminar os inimigos... É só isso?",
                 "zh-hans": "消灭敌人就可以了么？",
+                "vi": "Chỉ cần tiêu diệt kẻ địch là được sao?",
                 "zh-Hans": "消灭敌人就可以了么？",
                 "en": "Eliminate the enemies. Is that it?"
             }
@@ -1798,6 +1898,7 @@
                 "ru": "Добыча ликвидирована.",
                 "pt-br": "Presa eliminada.",
                 "zh-hans": "猎物，全部清除。",
+                "vi": "Con mồi, đã dọn sạch toàn bộ.",
                 "zh-Hans": "猎物，全部清除。",
                 "en": "Prey eliminated."
             }
@@ -1924,6 +2025,7 @@
                 "ru": "Чую запах добычи.",
                 "pt-br": "É o cheiro da presa.",
                 "zh-hans": "是猎物的气味。",
+                "vi": "Là mùi vị của con mồi.",
                 "zh-Hans": "是猎物的气味。",
                 "en": "It's the scent of prey."
             }
@@ -1981,6 +2083,7 @@
                 "ru": "Тебе от меня не скрыться.",
                 "pt-br": "Você não pode se esconder de mim.",
                 "zh-hans": "你们，无处可藏。",
+                "vi": "Các ngươi, không còn chỗ trốn đâu.",
                 "zh-Hans": "你们，无处可藏。",
                 "en": "You cannot hide from me."
             }
@@ -2038,6 +2141,7 @@
                 "ru": "Я тебя чую.",
                 "pt-br": "Posso sentir seu cheiro.",
                 "zh-hans": "气味暴露了你的位置。",
+                "vi": "Mùi hương đã tố cáo vị trí của ngươi.",
                 "zh-Hans": "气味暴露了你的位置。",
                 "en": "Your scent gives away your position."
             }
@@ -2187,6 +2291,7 @@
                 "ru": "Охота начинается.",
                 "pt-br": "A caçada começa agora.",
                 "zh-hans": "狩猎，开始。",
+                "vi": "Săn bắn, bắt đầu.",
                 "zh-Hans": "狩猎，开始。",
                 "en": "The hunt starts now."
             }
@@ -2244,6 +2349,7 @@
                 "ru": "Никто не спасется.",
                 "pt-br": "Ninguém vai escapar.",
                 "zh-hans": "无人可以逃脱。",
+                "vi": "Không ai có thể trốn thoát.",
                 "zh-Hans": "无人可以逃脱。",
                 "en": "None may escape."
             }
@@ -2301,6 +2407,7 @@
                 "ru": "Вся добыча будет съедена.",
                 "pt-br": "Todas as presas serão devoradas.",
                 "zh-hans": "所见之物，猎杀殆尽。",
+                "vi": "Những gì trong tầm mắt, săn đuổi đến cùng.",
                 "zh-Hans": "所见之物，猎杀殆尽。",
                 "en": "All targets will be eliminated."
             }
@@ -2450,6 +2557,7 @@
                 "ru": "Отлично.",
                 "pt-br": "Bom.",
                 "zh-hans": "很好。",
+                "vi": "Rất tốt.",
                 "zh-Hans": "很好。",
                 "en": "Good."
             }
@@ -2507,6 +2615,7 @@
                 "ru": "Вперед.",
                 "pt-br": "Avançar.",
                 "zh-hans": "继续。",
+                "vi": "Tiếp tục.",
                 "zh-Hans": "继续。",
                 "en": "Go on."
             }
@@ -2564,6 +2673,7 @@
                 "ru": "Миссия выполнена.",
                 "pt-br": "Missão bem-sucedida.",
                 "zh-hans": "任务顺利。",
+                "vi": "Nhiệm vụ thuận lợi.",
                 "zh-Hans": "任务顺利。",
                 "en": "Mission successful."
             }
@@ -2621,6 +2731,7 @@
                 "ru": "Ничего особенного.",
                 "pt-br": "Nada de mais.",
                 "zh-hans": "没什么大不了的。",
+                "vi": "Không có gì to tát cả.",
                 "zh-Hans": "没什么大不了的。",
                 "en": "No big deal."
             }
@@ -2678,6 +2789,7 @@
                 "ru": "Бежать бесполезно.",
                 "pt-br": "Fugir é inútil.",
                 "zh-hans": "逃避无用。",
+                "vi": "Trốn tránh vô ích.",
                 "zh-Hans": "逃避无用。",
                 "en": "Escape is futile."
             }
@@ -2735,6 +2847,7 @@
                 "ru": "Вы все просто добыча.",
                 "pt-br": "Vocês são só minhas presas.",
                 "zh-hans": "你们是猎物。",
+                "vi": "Các ngươi là con mồi.",
                 "zh-Hans": "你们是猎物。",
                 "en": "You are the prey."
             }
@@ -3436,6 +3549,7 @@
                 "ru": "Как раз вовремя.",
                 "pt-br": "Bem na hora.",
                 "zh-hans": "赶上了。",
+                "vi": "Đã kịp rồi.",
                 "zh-Hans": "赶上了。",
                 "en": "Just in time."
             }
@@ -3815,6 +3929,7 @@
                 "ru": "Мы проиграли?",
                 "pt-br": "Perdemos?",
                 "zh-hans": "输了么？",
+                "vi": "Thua rồi à?",
                 "zh-Hans": "输了么？",
                 "en": "Have we lost?"
             }
@@ -4033,6 +4148,7 @@
                 "ru": "Если положена награда, пусть это будет тайяки.",
                 "pt-br": "Se houver uma recompensa, o taiyaki serve.",
                 "zh-hans": "如果有奖励的话，鲷鱼烧就可以了。",
+                "vi": "Nếu có phần thưởng thì bánh cá Taiyaki là được",
                 "zh-Hans": "如果有奖励的话，鲷鱼烧就可以了。",
                 "en": "If there's a reward, taiyaki will do."
             }
@@ -4244,6 +4360,7 @@
                 "ru": "Мои союзники упали духом.",
                 "pt-br": "Meus colegas de equipe parecem desanimados.",
                 "zh-hans": "大家好像有些力不从心。",
+                "vi": "Mọi người có vẻ hơi lực bất tòng tâm nhỉ.",
                 "zh-Hans": "大家好像有些力不从心。",
                 "en": "My teammates seem disheartened."
             }
@@ -4324,6 +4441,7 @@
                 "ru": "Задание выполнено?\nХорошо.",
                 "pt-br": "A missão foi bem-sucedida?\nBom.",
                 "zh-hans": "任务顺利么？\n嗯，很好。",
+                "vi": "Nhiệm vụ suôn sẻ chứ?\nỪm, rất ổn.",
                 "zh-Hans": "任务顺利么？\n嗯，很好。",
                 "en": "Was the mission successful?\nGood."
             }
@@ -5186,6 +5304,7 @@
                 "ru": "Атакуй.",
                 "pt-br": "Ataque.",
                 "zh-hans": "进攻吧。",
+                "vi": "Tấn công đi.",
                 "zh-Hans": "进攻吧。",
                 "en": "Attack."
             }
@@ -5243,6 +5362,7 @@
                 "ru": "Ждем.",
                 "pt-br": "Aguarde.",
                 "zh-hans": "等待时机。",
+                "vi": "Chờ đợi thời cơ.",
                 "zh-Hans": "等待时机。",
                 "en": "Wait."
             }
@@ -5300,6 +5420,7 @@
                 "ru": "Надо отступить.",
                 "pt-br": "Devemos nos retirar.",
                 "zh-hans": "建议撤退。",
+                "vi": "Đề nghị rút lui.",
                 "zh-Hans": "建议撤退。",
                 "en": "We should retreat."
             }
@@ -5357,6 +5478,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢。",
                 "en": "Thanks."
             }
@@ -5414,6 +5536,7 @@
                 "ru": "Отлично.",
                 "pt-br": "Bom.",
                 "zh-hans": "很好。",
+                "vi": "Rất tốt.",
                 "zh-Hans": "很好。",
                 "en": "Good."
             }
@@ -5471,6 +5594,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是的。",
+                "vi": "Đúng vậy.",
                 "zh-Hans": "是的。",
                 "en": "Yes."
             }
@@ -5528,6 +5652,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -5585,6 +5710,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -5642,6 +5768,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好。",
                 "en": "Hello."
             }
@@ -6550,6 +6677,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -6630,6 +6758,7 @@
                 "ru": "Приятно иногда этим воспользоваться.",
                 "pt-br": "Tudo bem usar de vez em quando.",
                 "zh-hans": "偶尔用一下也不错。",
+                "vi": "Thỉnh thoảng dùng cũng không tệ.",
                 "zh-Hans": "偶尔用一下也不错。",
                 "en": "It's fine to use it occasionally."
             }

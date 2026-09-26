@@ -28,6 +28,7 @@
                 "ru": "Я пламя, что горит в сердце Претона.",
                 "pt-br": "Sou a chama que ilumina o coração de Preton.",
                 "zh-hans": "我就是照亮普雷顿之心的火焰。",
+                "vi": "Ta chính là ngọn lửa thắp sáng trái tim Preton.",
                 "zh-Hans": "我就是照亮普雷顿之心的火焰。",
                 "en": "I am the flame that lights up the heart of Preton."
             }
@@ -80,6 +81,7 @@
                 "ru": "Я всегда защищу вас в час нужды.",
                 "pt-br": "Eu protegerei você sempre que precisar de mim.",
                 "zh-hans": "为了保护你，无论什么时候，我都会站出来。",
+                "vi": "Để bảo vệ ngươi, dù là lúc nào ta cũng sẽ đứng ra.",
                 "zh-Hans": "为了保护你，无论什么时候，我都会站出来。",
                 "en": "I will protect you whenever you need me."
             }
@@ -131,6 +133,7 @@
                 "ru": "Ух... Ты справишься, Эйка. Не вешай нос.",
                 "pt-br": "(Ufa) Você consegue, Eika. Continue assim.",
                 "zh-hans": "（呼）艾卡，你能行的，加油。",
+                "vi": "(Phù) Eika, ngươi làm được mà, cố lên.",
                 "zh-Hans": "（呼）艾卡，你能行的，加油。",
                 "en": "(Phew) You got this, Eika. Keep it up."
             }
@@ -183,6 +186,7 @@
                 "ru": "Искру легко погасить, поэтому гори изо всех сил.",
                 "pt-br": "As faíscas são facilmente apagadas. Você deve queimar com toda a sua força.",
                 "zh-hans": "火花很容易被扑灭，所以，必须全力以赴地燃烧。",
+                "vi": "Tia lửa rất dễ bị dập tắt, vì vậy phải bùng cháy hết mình.",
                 "zh-Hans": "火花很容易被扑灭，所以，必须全力以赴地燃烧。",
                 "en": "Sparks are easily extinguished. You must burn with all your might."
             }
@@ -235,6 +239,7 @@
                 "ru": "Победа приходит вместе с верой в себя.",
                 "pt-br": "A conquista da vitória começa com a crença em você.",
                 "zh-hans": "相信最后的胜利，要从相信自己开始。",
+                "vi": "Tin vào chiến thắng cuối cùng, bắt đầu từ việc tin vào chính mình.",
                 "zh-Hans": "相信最后的胜利，要从相信自己开始。",
                 "en": "Believing in the final victory starts with believing in yourself."
             }
@@ -328,6 +333,7 @@
                 "ru": "Самое время!",
                 "pt-br": "Já era hora!",
                 "zh-hans": "来的正是时候！",
+                "vi": "Đến đúng lúc lắm!",
                 "zh-Hans": "来的正是时候！",
                 "en": "About time!"
             }
@@ -380,6 +386,7 @@
                 "ru": "Горите что есть сил!",
                 "pt-br": "Queime com toda a sua força!",
                 "zh-hans": "尽情燃烧吧！",
+                "vi": "Cháy hết mình đi nào!",
                 "zh-Hans": "尽情燃烧吧！",
                 "en": "Burn with all your might!"
             }
@@ -432,6 +439,7 @@
                 "ru": "Сражаться или бежать? Что решили?",
                 "pt-br": "Enfrentar ou fugir? Você já decidiu?",
                 "zh-hans": "正面对决，还是弦化躲避？决定好了吗？",
+                "vi": "Đối đầu trực diện, hay Huyền Hóa né tránh? Quyết định xong chưa?",
                 "zh-Hans": "正面对决，还是弦化躲避？决定好了吗？",
                 "en": "Face-to-face confrontation, or evasion? Have you decided yet?"
             }
@@ -565,6 +573,7 @@
                 "ru": "Я — приближающийся ветер!",
                 "pt-br": "Eu sou o vento que se aproxima!",
                 "zh-hans": "现在，我就是即将迫近的焚风！",
+                "vi": "Bây giờ, ta chính là ngọn gió nóng đang ập đến!",
                 "zh-Hans": "现在，我就是即将迫近的焚风！",
                 "en": "I am the foehn wind that approaches!"
             }
@@ -617,6 +626,7 @@
                 "ru": "Пламя реверсивной струны не опалит союзника, но сметет всех врагов!",
                 "pt-br": "As chamas da Inversão Quântica nunca queimarão um aliado, mas varrerão todos os inimigos!",
                 "zh-hans": "逆弦之火绝不烧灼友人，只会席卷一切对手！",
+                "vi": "Ngọn lửa nghịch huyền tuyệt đối không thiêu đốt bằng hữu, chỉ quét sạch mọi kẻ địch!",
                 "zh-Hans": "逆弦之火绝不烧灼友人，只会席卷一切对手！",
                 "en": "The flames of reverstring will never scorch an ally, but will sweep away all enemies!"
             }
@@ -669,6 +679,7 @@
                 "ru": "Пусть летят!",
                 "pt-br": "Mande-os para os ares!",
                 "zh-hans": "给我统统上天！",
+                "vi": "Lên trời hết cho ta!",
                 "zh-Hans": "给我统统上天！",
                 "en": "Give it all to me!"
             }
@@ -800,6 +811,7 @@
                 "ru": "Давайте закругляться. Мне с группой репетировать.",
                 "pt-br": "Vamos encerrar o assunto. Tenho ensaio da banda.",
                 "zh-hans": "该结束啦，我还要去参加乐队呢。",
+                "vi": "Kết thúc thôi, ta còn phải đi tham gia ban nhạc nữa.",
                 "zh-Hans": "该结束啦，我还要去参加乐队呢。",
                 "en": "Let's wrap it up. I have band practice."
             }
@@ -852,6 +864,7 @@
                 "ru": "Сдавайтесь, если хотите вернуться к прежней жизни.",
                 "pt-br": "Renda-se se quiser que tudo volte ao normal.",
                 "zh-hans": "想回归日常的话，那就放弃战斗吧。",
+                "vi": "Muốn trở lại cuộc sống thường ngày thì hãy từ bỏ chiến đấu đi.",
                 "zh-Hans": "想回归日常的话，那就放弃战斗吧。",
                 "en": "Surrender if you want everything to return to normal."
             }
@@ -904,6 +917,7 @@
                 "ru": "Я побеждаю. Я просто чудо.",
                 "pt-br": "Eu ganhei. Sou incrível.",
                 "zh-hans": "结果我赢了，又强又厉害。",
+                "vi": "Kết quả là ta thắng, vừa mạnh vừa giỏi.",
                 "zh-Hans": "结果我赢了，又强又厉害。",
                 "en": "In the end I won, I was strong and powerful."
             }
@@ -956,6 +970,7 @@
                 "ru": "Эйка, не останавливайся!.. Я правильно говорю?",
                 "pt-br": "Não pare, Eika! Eu disse isso certo?",
                 "zh-hans": "不要阻拦艾卡！是这种感觉吧？",
+                "vi": "Đừng cản Eika! Là cảm giác này phải không?",
                 "zh-Hans": "不要阻拦艾卡！是这种感觉吧？",
                 "en": "Don't stop Eika! Did I say that right?"
             }
@@ -1007,6 +1022,7 @@
                 "ru": "Сходи переоденься.",
                 "pt-br": "Vá trocar de roupa.",
                 "zh-hans": "回去换一身衣服再来吧。",
+                "vi": "Về thay bộ đồ khác rồi quay lại đi.",
                 "zh-Hans": "回去换一身衣服再来吧。",
                 "en": "Go change your clothes."
             }
@@ -1058,6 +1074,7 @@
                 "ru": "Желаю крепкого здоровья, до встречи!",
                 "pt-br": "Desejo a você muita saúde, até mais!",
                 "zh-hans": "那就祝您身体健康，再见咯！",
+                "vi": "Vậy thì chúc ngươi mạnh khỏe, tạm biệt nhé!",
                 "zh-Hans": "那就祝您身体健康，再见咯！",
                 "en": "Wishing you good health, see ya!"
             }
@@ -1678,6 +1695,7 @@
                 "ru": "Оглянуться не успеете, как придете в себя.",
                 "pt-br": "Você se aquecerá em pouco tempo.",
                 "zh-hans": "马上就能暖和起来了。",
+                "vi": "Sẽ ấm áp lên ngay thôi mà.",
                 "zh-Hans": "马上就能暖和起来了。",
                 "en": "!NoTextFound!"
             }
@@ -2009,6 +2027,7 @@
                 "ru": "Когда-то побеждаешь, когда-то проигрываешь. Бывает.",
                 "pt-br": "Você ganha algumas, perde outras. Deixe para lá.",
                 "zh-hans": "没关系，不就是一时的输赢嘛，抛在身后吧。",
+                "vi": "Không sao cả, thắng thua chỉ là nhất thời, cứ bỏ lại sau lưng đi",
                 "zh-Hans": "没关系，不就是一时的输赢嘛，抛在身后吧。",
                 "en": "You win some, you lose some. Let it go."
             }
@@ -2141,6 +2160,7 @@
                 "ru": "Мы победили! Ха-ха-ха!.. Что-то меня опять несет.",
                 "pt-br": "Ganhamos! Ha-ha-ha... Eu me empolguei um pouco de novo...",
                 "zh-hans": "赢了！哈哈哈……啊，又有点得意忘形了……",
+                "vi": "Thắng rồi! Ha ha... á, lại hơi đắc ý quá rồi...",
                 "zh-Hans": "赢了！哈哈哈……啊，又有点得意忘形了……",
                 "en": "We won! Ha-ha-ha... I got a bit carried away again..."
             }
@@ -2274,6 +2294,7 @@
                 "ru": "Мы старались как могли.",
                 "pt-br": "Demos o nosso melhor.",
                 "zh-hans": "咱们做的已经足够多了，真的。",
+                "vi": "Chúng ta đã làm đủ nhiều rồi, thật đấy.",
                 "zh-Hans": "咱们做的已经足够多了，真的。",
                 "en": "We tried our best. Really."
             }
@@ -2326,6 +2347,7 @@
                 "ru": "Я непобедимая старшеклассница! Запомните меня!",
                 "pt-br": "Sou a estudante invencível do ensino médio! Lembrem-se de mim!",
                 "zh-hans": "我就是——无敌的女高中生！这次就记好吧！",
+                "vi": "Ta chính là nữ sinh trung học vô địch! Nhớ kỹ lấy nhé!",
                 "zh-Hans": "我就是——无敌的女高中生！这次就记好吧！",
                 "en": "I am the invincible high school student! Remember me!"
             }
@@ -3302,6 +3324,7 @@
                 "ru": "Пойдем вместе?",
                 "pt-br": "Vamos nos mover juntos?",
                 "zh-hans": "咱们一起走吧？",
+                "vi": "Chúng ta cùng đi nhé?",
                 "zh-Hans": "咱们一起走吧？",
                 "en": "Shall we move together?"
             }
@@ -3336,6 +3359,7 @@
                 "ru": "Терпение. Пусть откроется.",
                 "pt-br": "Paciência. Aguarde por uma oportunidade.",
                 "zh-hans": "得耐心等待时机才行。",
+                "vi": "Phải kiên nhẫn đợi thời cơ mới được.",
                 "zh-Hans": "得耐心等待时机才行。",
                 "en": "Patience. Wait for an opening."
             }
@@ -3370,6 +3394,7 @@
                 "ru": "Мне приказано отступить.",
                 "pt-br": "Recebi ordens para me retirar.",
                 "zh-hans": "接到指令，得撤退了。",
+                "vi": "Nhận được chỉ thị, phải rút lui thôi.",
                 "zh-Hans": "接到指令，得撤退了。",
                 "en": "I've been ordered to retreat."
             }
@@ -3404,6 +3429,7 @@
                 "ru": "Большое спасибо!",
                 "pt-br": "Valeu demais!",
                 "zh-hans": "非常感谢你！",
+                "vi": "Vô cùng cảm ơn ngươi!",
                 "zh-Hans": "非常感谢你！",
                 "en": "Thank you very much!"
             }
@@ -3438,6 +3464,7 @@
                 "ru": "Все вышло очень, прямо очень хорошо!",
                 "pt-br": "Você se saiu muito, muito bem!",
                 "zh-hans": "你真的真——的很不错！",
+                "vi": "Ngươi thật sự, thật sự rất tốt luôn!",
                 "zh-Hans": "你真的真——的很不错！",
                 "en": "You've done really, really well!"
             }
@@ -3472,6 +3499,7 @@
                 "ru": "Да будет так.",
                 "pt-br": "Que assim seja.",
                 "zh-hans": "那就这样吧。",
+                "vi": "Vậy cứ thế nhé.",
                 "zh-Hans": "那就这样吧。",
                 "en": "So be it."
             }
@@ -3506,6 +3534,7 @@
                 "ru": "Это не поможет.",
                 "pt-br": "Isso não é suficiente.",
                 "zh-hans": "这样可不行。",
+                "vi": "Thế này không được đâu.",
                 "zh-Hans": "这样可不行。",
                 "en": "That won't cut it."
             }
@@ -3540,6 +3569,7 @@
                 "ru": "Простите...",
                 "pt-br": "D-Desculpe...",
                 "zh-hans": "抱、抱歉……",
+                "vi": "Xin, xin lỗi...",
                 "zh-Hans": "抱、抱歉……",
                 "en": "S-Sorry..."
             }
@@ -3574,6 +3604,7 @@
                 "ru": "О, привет.",
                 "pt-br": "Oh, olá.",
                 "zh-hans": "啊，你好。",
+                "vi": "A, chào bạn.",
                 "zh-Hans": "啊，你好。",
                 "en": "Oh, hello."
             }
@@ -4345,6 +4376,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -4425,6 +4457,7 @@
                 "ru": "Кое-что из этого полезнее, чем основное оружие.",
                 "pt-br": "Algumas são até mais úteis do que as armas primárias.",
                 "zh-hans": "有些比主武器还要好用。",
+                "vi": "Vài thứ còn dễ dùng hơn cả vũ khí chính.",
                 "zh-Hans": "有些比主武器还要好用。",
                 "en": "Some are even more useful than primary weapons."
             }

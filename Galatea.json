@@ -28,6 +28,7 @@
                 "ru": "Секреты волшебства...",
                 "pt-br": "Os segredos por trás da magia...",
                 "zh-hans": "魔术背后的秘密……",
+                "vi": "Bí mật đằng sau ma thuật...",
                 "zh-Hans": "魔术背后的秘密……",
                 "en": ""
             }
@@ -78,6 +79,7 @@
                 "ru": "Они принадлежат только вам и мне.",
                 "pt-br": "Eles pertencem somente a você e a mim.",
                 "zh-hans": "只属于我和你。",
+                "vi": "Chỉ thuộc về riêng ta và ngươi.",
                 "zh-Hans": "只属于我和你。",
                 "en": ""
             }
@@ -128,6 +130,7 @@
                 "ru": "Пусть шоу начнется, а выстрелы сменят аплодисменты!",
                 "pt-br": "Que o show comece e que os tiros substituam os aplausos!",
                 "zh-hans": "演出开始，就用枪声代替掌声吧！",
+                "vi": "Biểu diễn bắt đầu, hãy dùng tiếng súng thay cho tiếng vỗ tay nào!",
                 "zh-Hans": "演出开始，就用枪声代替掌声吧！",
                 "en": ""
             }
@@ -178,6 +181,7 @@
                 "ru": "Не дышите, даже не моргайте.",
                 "pt-br": "Prenda a respiração, nem mesmo pisque.",
                 "zh-hans": "屏住呼吸，不要眨眼。",
+                "vi": "Nín thở lại, đừng chớp mắt.",
                 "zh-Hans": "屏住呼吸，不要眨眼。",
                 "en": ""
             }
@@ -228,6 +232,7 @@
                 "ru": "Суть магии заключается в искусном обмане.",
                 "pt-br": "A essência da magia é enganar artisticamente.",
                 "zh-hans": "魔术的本质，就是去艺术地欺诈。",
+                "vi": "Bản chất của ảo thuật, chính là nghệ thuật lừa gạt.",
                 "zh-Hans": "魔术的本质，就是去艺术地欺诈。",
                 "en": ""
             }
@@ -317,6 +322,7 @@
                 "ru": "Идите туда.",
                 "pt-br": "Vá até lá.",
                 "zh-hans": "去这里。",
+                "vi": "Đến chỗ này.",
                 "zh-Hans": "去这里。",
                 "en": ""
             }
@@ -367,6 +373,7 @@
                 "ru": "Другая сторона меня.",
                 "pt-br": "Outro lado de mim.",
                 "zh-hans": "另一种花色的我。",
+                "vi": "Một phiên bản khác của ta.",
                 "zh-Hans": "另一种花色的我。",
                 "en": ""
             }
@@ -417,6 +424,7 @@
                 "ru": "Моя сущность выходит за физические пределы.",
                 "pt-br": "Minha essência transcende os limites meramente físicos.",
                 "zh-hans": "躯体无法将我禁锢。",
+                "vi": "Thân xác không thể giam cầm ta.",
                 "zh-Hans": "躯体无法将我禁锢。",
                 "en": ""
             }
@@ -545,6 +553,7 @@
                 "ru": "Излишек выбора может стать обузой.",
                 "pt-br": "O excesso de opções também pode ser um fardo.",
                 "zh-hans": "选择太多，也是一种烦恼呢~",
+                "vi": "Lựa chọn nhiều quá cũng là một loại phiền não đấy nha~",
                 "zh-Hans": "选择太多，也是一种烦恼呢~",
                 "en": ""
             }
@@ -595,6 +604,7 @@
                 "ru": "Я буду там, где пожелает витать мой дух.",
                 "pt-br": "Onde meu espírito deseja vagar, lá eu estarei.",
                 "zh-hans": "自由的灵魂，想去哪，就去哪！",
+                "vi": "Linh hồn tự do, muốn đi đâu thì đi!",
                 "zh-Hans": "自由的灵魂，想去哪，就去哪！",
                 "en": ""
             }
@@ -645,6 +655,7 @@
                 "ru": "Моим иллюзиям несть числа, имя им — легион.",
                 "pt-br": "Minhas ilusões são inúmeras e nunca diminuem.",
                 "zh-hans": "我分身从不乏术。",
+                "vi": "Ta chưa bao giờ thiếu thuật phân thân cả.",
                 "zh-Hans": "我分身从不乏术。",
                 "en": ""
             }
@@ -773,6 +784,7 @@
                 "ru": "Фокус с исчезновением!",
                 "pt-br": "Ato de desaparecimento!",
                 "zh-hans": "消失魔术！",
+                "vi": "Ma thuật biến mất!",
                 "zh-Hans": "消失魔术！",
                 "en": ""
             }
@@ -823,6 +835,7 @@
                 "ru": "Хорошая попытка, но пора выйти на бис.",
                 "pt-br": "Foi um bom esforço, mas chegou a hora da sua despedida.",
                 "zh-hans": "配合得不错，去后台领便当吧。",
+                "vi": "Phối hợp tốt đấy, vào cánh gà lĩnh cát xê đi.",
                 "zh-Hans": "配合得不错，去后台领便当吧。",
                 "en": ""
             }
@@ -873,6 +886,7 @@
                 "ru": "Как нож сквозь лепестки.",
                 "pt-br": "Tão fácil quanto cortar as pétalas.",
                 "zh-hans": "像花切一样简单。",
+                "vi": "Đơn giản như tráo bài vậy.",
                 "zh-Hans": "像花切一样简单。",
                 "en": ""
             }
@@ -923,6 +937,7 @@
                 "ru": "Шучу. Конечно я нажму на курок.",
                 "pt-br": "Brincadeira, é claro que eu puxaria o gatilho.",
                 "zh-hans": "骗你的，我当然会按下扳机。",
+                "vi": "Lừa ngươi đấy, dĩ nhiên là ta sẽ bóp cò rồi.",
                 "zh-Hans": "骗你的，我当然会按下扳机。",
                 "en": ""
             }
@@ -973,6 +988,7 @@
                 "ru": "Помимо волшебства, я отлично умею выбивать дух.",
                 "pt-br": "Além da magia, sou excelente em deixar você sem fôlego.",
                 "zh-hans": "除了魔术，也擅长夺走你的呼吸。",
+                "vi": "Ngoài ảo thuật, ta còn giỏi tước đi hơi thở của ngươi.",
                 "zh-Hans": "除了魔术，也擅长夺走你的呼吸。",
                 "en": ""
             }
@@ -1023,6 +1039,7 @@
                 "ru": "Пули — вот мои пылкие поцелуи.",
                 "pt-br": "Minhas balas são meus beijos fervorosos.",
                 "zh-hans": "子弹，是我热切的吻。",
+                "vi": "Đạn, là nụ hôn nồng nhiệt của ta.",
                 "zh-Hans": "子弹，是我热切的吻。",
                 "en": ""
             }
@@ -1619,6 +1636,7 @@
                 "ru": "Здесь неудобно лежать, знаешь ли.",
                 "pt-br": "Não é confortável deitar aqui, você sabe.",
                 "zh-hans": "这里躺着可不舒服。",
+                "vi": "Nằm ở đây chẳng thoải mái chút nào.",
                 "zh-Hans": "这里躺着可不舒服。",
                 "en": ""
             }
@@ -1942,6 +1960,7 @@
                 "ru": "Сегодня я не попадаю в ритм выступления.",
                 "pt-br": "Hoje, o ritmo da apresentação me escapou.",
                 "zh-hans": "今天，没有找到表演的节奏。",
+                "vi": "Hôm nay, ta vẫn chưa tìm thấy nhịp điệu để biểu diễn.",
                 "zh-Hans": "今天，没有找到表演的节奏。",
                 "en": ""
             }
@@ -2070,6 +2089,7 @@
                 "ru": "Всегда есть победители и проигравшие: они проигрывают, я побеждаю.",
                 "pt-br": "Sempre há vencedores e perdedores; eles perdem, eu ganho.",
                 "zh-hans": "对局总是有输有赢——他们输，我赢。",
+                "vi": "Ván đấu thì luôn có thắng có thua, họ thua, còn ta thắng.",
                 "zh-Hans": "对局总是有输有赢——他们输，我赢。",
                 "en": ""
             }
@@ -2198,6 +2218,7 @@
                 "ru": "Выступление не назвать провальным, если зрители наслаждались отменным шоу.",
                 "pt-br": "Desde que o público desfrute de um show esplêndido, o ato nunca é um fracasso.",
                 "zh-hans": "只要为观众献上的是精彩表演，魔术秀就不算失败哦。",
+                "vi": "Chỉ cần mang đến cho khán giả màn biểu diễn tuyệt vời, thì show ảo thuật đó không coi là thất bại đâu.",
                 "zh-Hans": "只要为观众献上的是精彩表演，魔术秀就不算失败哦。",
                 "en": ""
             }
@@ -2248,6 +2269,7 @@
                 "ru": "С твоей помощью все остались в дураках.",
                 "pt-br": "Graças a você, enganei a todos.",
                 "zh-hans": "多亏了你，我骗过了所有人呢。",
+                "vi": "Nhờ có ngươi, ta đã đánh lừa được tất cả mọi người rồi.",
                 "zh-Hans": "多亏了你，我骗过了所有人呢。",
                 "en": ""
             }
@@ -3151,6 +3173,7 @@
                 "ru": "Давай повеселимся!",
                 "pt-br": "Vamos nos divertir um pouco.",
                 "zh-hans": "一起去做些有趣的事吧~",
+                "vi": "Cùng nhau đi làm chuyện gì đó thú vị đi~",
                 "zh-Hans": "一起去做些有趣的事吧~",
                 "en": ""
             }
@@ -3185,6 +3208,7 @@
                 "ru": "Время еще не пришло.",
                 "pt-br": "Ainda não é hora.",
                 "zh-hans": "还不是时候。",
+                "vi": "Vẫn chưa đến lúc.",
                 "zh-Hans": "还不是时候。",
                 "en": ""
             }
@@ -3219,6 +3243,7 @@
                 "ru": "Пора отступить.",
                 "pt-br": "É hora de recuar.",
                 "zh-hans": "先撤退。",
+                "vi": "Rút lui trước đã.",
                 "zh-Hans": "先撤退。",
                 "en": ""
             }
@@ -3253,6 +3278,7 @@
                 "ru": "Прими мою искреннюю благодарность.",
                 "pt-br": "Tenho profunda gratidão.",
                 "zh-hans": "不胜感激~",
+                "vi": "Vô cùng cảm kích~",
                 "zh-Hans": "不胜感激~",
                 "en": ""
             }
@@ -3287,6 +3313,7 @@
                 "ru": "Хм-м, ты мне по вкусу.",
                 "pt-br": "Hmm, você se encaixa perfeitamente em minha estética.",
                 "zh-hans": "嗯，你很符合我的审美。",
+                "vi": "Ừm, ngươi rất hợp với gu thẩm mỹ của ta đấy.",
                 "zh-Hans": "嗯，你很符合我的审美。",
                 "en": ""
             }
@@ -3321,6 +3348,7 @@
                 "ru": "Хорошо.",
                 "pt-br": "Tudo bem.",
                 "zh-hans": "好吧。",
+                "vi": "Được rồi.",
                 "zh-Hans": "好吧。",
                 "en": ""
             }
@@ -3355,6 +3383,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不行。",
+                "vi": "Không được",
                 "zh-Hans": "不行。",
                 "en": ""
             }
@@ -3389,6 +3418,7 @@
                 "ru": "Ладно, это моя ошибка.",
                 "pt-br": "Tudo bem, erro meu.",
                 "zh-hans": "我的错。",
+                "vi": "Lỗi của ta.",
                 "zh-Hans": "我的错。",
                 "en": ""
             }
@@ -3423,6 +3453,7 @@
                 "ru": "Хочешь увидеть мою импровизацию?",
                 "pt-br": "Gostaria de ver minha apresentação improvisada?",
                 "zh-hans": "嗯，想看看我的即兴演出吗？",
+                "vi": "Hửm, muốn xem ta trình diễn ngẫu hứng không?",
                 "zh-Hans": "嗯，想看看我的即兴演出吗？",
                 "en": ""
             }
@@ -4222,6 +4253,7 @@
                 "ru": "Интересно, где я их прячу?.. В этом и заключается прелесть секретов фокусника.",
                 "pt-br": "Quer saber onde eu escondi isso? Bem, esse é o fascínio do segredo de um mágico.",
                 "zh-hans": "你问它们被藏在哪里了？这是魔术师的秘密。",
+                "vi": "Ngươi hỏi chúng được giấu ở đâu ư? Đó là bí mật của bậc thầy ma thuật nhé.",
                 "zh-Hans": "你问它们被藏在哪里了？这是魔术师的秘密。",
                 "en": ""
             }

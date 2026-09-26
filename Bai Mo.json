@@ -28,6 +28,7 @@
                 "ru": "Снова на службу?",
                 "pt-br": "Já há uma nova solicitação?",
                 "zh-hans": "新委托这么快就来了？",
+                "vi": "Ủy thác mới đến nhanh vậy sao?",
                 "zh-Hans": "新委托这么快就来了？",
                 "en": "I got a new request already?"
             }
@@ -80,6 +81,7 @@
                 "ru": "Я вернусь с доброй вестью!",
                 "pt-br": "Aguarde minhas boas notícias!",
                 "zh-hans": "等着我的好消息吧！",
+                "vi": "Đợi tin tốt của ta nhé!",
                 "zh-Hans": "等着我的好消息吧！",
                 "en": "Wait for my good news!"
             }
@@ -132,6 +134,7 @@
                 "ru": "Никто не подчинит «Урбино», пока я дышу!",
                 "pt-br": "Enquanto eu respirar, ninguém vai controlar a Urbino!",
                 "zh-hans": "只要我还活着，就没有人可以控制乌尔比诺！",
+                "vi": "Chừng nào ta còn sống, không ai có thể kiểm soát Urbino!",
                 "zh-Hans": "只要我还活着，就没有人可以控制乌尔比诺！",
                 "en": "As long as I'm still breathing, no one shall control Urbino!"
             }
@@ -184,6 +187,7 @@
                 "ru": "У Урбино есть все, чего вы желаете, и свобода тоже!",
                 "pt-br": "Urbino tem tudo que você deseja, incluindo liberdade!",
                 "zh-hans": "你想要的一切，乌尔比诺都有！包括自由！",
+                "vi": "Tất cả những gì ngươi muốn, Urbino đều có! Kể cả tự do!",
                 "zh-Hans": "你想要的一切，乌尔比诺都有！包括自由！",
                 "en": "Urbino has everything you desire, including freedom!"
             }
@@ -236,6 +240,7 @@
                 "ru": "Да начнется шоу!",
                 "pt-br": "Que comece o espetáculo!",
                 "zh-hans": "好戏开场！",
+                "vi": "Kịch hay bắt đầu!",
                 "zh-Hans": "好戏开场！",
                 "en": "The show begins!"
             }
@@ -329,6 +334,7 @@
                 "ru": "Поехали!",
                 "pt-br": "Vamos lá!",
                 "zh-hans": "冲刺！",
+                "vi": "Tăng Tốc!",
                 "zh-Hans": "冲刺！",
                 "en": "Dash!"
             }
@@ -381,6 +387,7 @@
                 "ru": "Не достанешь!",
                 "pt-br": "Vê se não encosta!",
                 "zh-hans": "你伤不到我！",
+                "vi": "Ngươi không làm ta bị thương được đâu!",
                 "zh-Hans": "你伤不到我！",
                 "en": "Can't touch this!"
             }
@@ -433,6 +440,7 @@
                 "ru": "Поехали!",
                 "pt-br": "Vamos lá!",
                 "zh-hans": "来吧！",
+                "vi": "Đến đi!",
                 "zh-Hans": "来吧！",
                 "en": "Let's go!"
             }
@@ -567,6 +575,7 @@
                 "ru": "Хотите меня завалить? Без шансов!",
                 "pt-br": "Quer me derrubar? Sem chance!",
                 "zh-hans": "想干掉我？没门儿！",
+                "vi": "Muốn xử ta hả? Mơ đi!",
                 "zh-Hans": "想干掉我？没门儿！",
                 "en": "Want to take me down? No way!"
             }
@@ -619,6 +628,7 @@
                 "ru": "О да! Шоу начинается!",
                 "pt-br": "Aí, sim! Hora do show!",
                 "zh-hans": "表演时间到！",
+                "vi": "Đến giờ biểu diễn rồi!",
                 "zh-Hans": "表演时间到！",
                 "en": "It's showtime!"
             }
@@ -671,6 +681,7 @@
                 "ru": "Я всегда в боевой готовности!",
                 "pt-br": "Eu sempre me preparo para tudo!",
                 "zh-hans": "我可从不打没准备的仗！",
+                "vi": "Ta chưa bao giờ đánh trận mà không chuẩn bị!",
                 "zh-Hans": "我可从不打没准备的仗！",
                 "en": "I always come prepared!"
             }
@@ -805,6 +816,7 @@
                 "ru": "Ты мне в подметки не годишься!",
                 "pt-br": "Você não pode comigo!",
                 "zh-hans": "你不是我的对手！",
+                "vi": "Ngươi không phải đối thủ của ta!",
                 "zh-Hans": "你不是我的对手！",
                 "en": "You are no match for me!"
             }
@@ -857,6 +869,7 @@
                 "ru": "Готово!",
                 "pt-br": "Pronto!",
                 "zh-hans": "搞定！",
+                "vi": "Xong rồi!",
                 "zh-Hans": "搞定！",
                 "en": "Done!"
             }
@@ -909,6 +922,7 @@
                 "ru": "Будет сделано!",
                 "pt-br": "Entendido!",
                 "zh-hans": "解决了！",
+                "vi": "Giải quyết xong!",
                 "zh-Hans": "解决了！",
                 "en": "Got it!"
             }
@@ -961,6 +975,7 @@
                 "ru": "Так держать!",
                 "pt-br": "Continue assim!",
                 "zh-hans": "再来啊！",
+                "vi": "Lại đây nào!",
                 "zh-Hans": "再来啊！",
                 "en": "Keep coming!"
             }
@@ -1013,6 +1028,7 @@
                 "ru": "Одним выстрелом!",
                 "pt-br": "Um tiro, uma eliminação!",
                 "zh-hans": "一击毙命！",
+                "vi": "Một đòn kết liễu!",
                 "zh-Hans": "一击毙命！",
                 "en": "Fatality!"
             }
@@ -1065,6 +1081,7 @@
                 "ru": "Слишком легко!",
                 "pt-br": "Muito fácil!",
                 "zh-hans": "太简单了！",
+                "vi": "Quá đơn giản!",
                 "zh-Hans": "太简单了！",
                 "en": "So easy!"
             }
@@ -1676,6 +1693,7 @@
                 "ru": "Все хорошо?",
                 "pt-br": "Tudo bem?",
                 "zh-hans": "你没事吧？",
+                "vi": "Ngươi không sao chứ?",
                 "zh-Hans": "你没事吧？",
                 "en": "Are you alright?"
             }
@@ -2007,6 +2025,7 @@
                 "ru": "Проклятье. Еще бы чуть-чуть!",
                 "pt-br": "Droga. Eu estava perto!",
                 "zh-hans": "可恶，还是差了那么一点！",
+                "vi": "Đáng ghét, vẫn còn kém một chút nữa!",
                 "zh-Hans": "可恶，还是差了那么一点！",
                 "en": "Damn it. I was this close!"
             }
@@ -2124,6 +2143,7 @@
                 "ru": "Выбили и убрали!",
                 "pt-br": "Pronto e acabado!",
                 "zh-hans": "哈哈！搞定收工！",
+                "vi": "Ha ha! Xong việc, nghỉ thôi!",
                 "zh-Hans": "哈哈！搞定收工！",
                 "en": "Hah-hah! Let's go home!"
             }
@@ -2241,6 +2261,7 @@
                 "ru": "Всего лишь временная неудача... Давайте попробуем еще раз.",
                 "pt-br": "Foi só um contratempo... Vamos tentar de novo.",
                 "zh-hans": "一时的失败而已，再来一次就好了。",
+                "vi": "Chỉ là thất bại tạm thời, đấu lại là được thôi.",
                 "zh-Hans": "一时的失败而已，再来一次就好了。",
                 "en": "Just a temporary setback... Let's try again."
             }
@@ -2292,6 +2313,7 @@
                 "ru": "Это путь «Урбино» к свободе!",
                 "pt-br": "Esse é o caminho da Urbino para a liberdade!",
                 "zh-hans": "这就是乌尔比诺的自由之道！",
+                "vi": "Đây chính là con đường tự do của Urbino!",
                 "zh-Hans": "这就是乌尔比诺的自由之道！",
                 "en": "This is Urbino's path to freedom!"
             }
@@ -3282,6 +3304,7 @@
                 "ru": "Нападение!",
                 "pt-br": "Ataque!",
                 "zh-hans": "突袭！",
+                "vi": "Đột kích!",
                 "zh-Hans": "突袭！",
                 "en": "Assault!"
             }
@@ -3316,6 +3339,7 @@
                 "ru": "Подождите!",
                 "pt-br": "Aguarde!",
                 "zh-hans": "等等！",
+                "vi": "Đợi đã!",
                 "zh-Hans": "等等！",
                 "en": "Wait!"
             }
@@ -3350,6 +3374,7 @@
                 "ru": "Отступаем!",
                 "pt-br": "Retirada!",
                 "zh-hans": "撤吧！",
+                "vi": "Rút thôi!",
                 "zh-Hans": "撤吧！",
                 "en": "Retreat!"
             }
@@ -3384,6 +3409,7 @@
                 "ru": "Спасибо!",
                 "pt-br": "Valeu!",
                 "zh-hans": "谢谢！",
+                "vi": "Cảm ơn!",
                 "zh-Hans": "谢谢！",
                 "en": "Thanks!"
             }
@@ -3418,6 +3444,7 @@
                 "ru": "Хорошо!",
                 "pt-br": "Bom!",
                 "zh-hans": "很好！",
+                "vi": "Rất tốt!",
                 "zh-Hans": "很好！",
                 "en": "Good!"
             }
@@ -3452,6 +3479,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是的。",
+                "vi": "Đúng vậy.",
                 "zh-Hans": "是的。",
                 "en": "Yes."
             }
@@ -3486,6 +3514,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -3520,6 +3549,7 @@
                 "ru": "Прошу прощения!",
                 "pt-br": "Sinto muito!",
                 "zh-hans": "抱歉！",
+                "vi": "Xin lỗi!",
                 "zh-Hans": "抱歉！",
                 "en": "Sorry!"
             }
@@ -3554,6 +3584,7 @@
                 "ru": "Привет!",
                 "pt-br": "Olá! Como posso ajudar hoje?",
                 "zh-hans": "哟，你好！",
+                "vi": "Ồ, chào nhé!",
                 "zh-Hans": "哟，你好！",
                 "en": "Hello!"
             }
@@ -4331,6 +4362,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -4411,6 +4443,7 @@
                 "ru": "Ладно, попробуем с этим!",
                 "pt-br": "Muito bem, vamos com esta!",
                 "zh-hans": "好吧，就它了！",
+                "vi": "Được rồi, chính là nó!",
                 "zh-Hans": "好吧，就它了！",
                 "en": "This one it is!"
             }

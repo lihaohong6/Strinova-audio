@@ -2852,6 +2852,7 @@
                 "ru": "Если я тебе понадоблюсь, я всегда здесь.",
                 "pt-br": "Sempre que precisar de mim, eu estarei aqui.",
                 "zh-hans": "什么时候叫我都可以。",
+                "vi": "Cứ gọi ta bất cứ lúc nào cũng được.",
                 "zh-Hans": "什么时候叫我都可以。",
                 "en": "I'll always be here if you need me."
             }
@@ -2949,6 +2950,7 @@
                 "ru": "Давай начнем.",
                 "pt-br": "Vamos começar.",
                 "zh-hans": "任务开始。",
+                "vi": "Bắt đầu nhiệm vụ.",
                 "zh-Hans": "任务开始。",
                 "en": "Let's get started."
             }
@@ -3045,6 +3047,7 @@
                 "ru": "Двигаем.",
                 "pt-br": "Saindo.",
                 "zh-hans": "出击。",
+                "vi": "Xuất kích.",
                 "zh-Hans": "出击。",
                 "en": "Heading out."
             }
@@ -3141,6 +3144,7 @@
                 "ru": "Я с этим разберусь.",
                 "pt-br": "Por favor, deixe isso comigo.",
                 "zh-hans": "请交给我吧。",
+                "vi": "Hãy giao phó cho ta.",
                 "zh-Hans": "请交给我吧。",
                 "en": "Please leave it to me."
             }
@@ -3237,6 +3241,7 @@
                 "ru": "Мы вернемся в целости и сохранности.",
                 "pt-br": "Retornaremos em segurança.",
                 "zh-hans": "我们会平安回来的。",
+                "vi": "Chúng ta sẽ bình an trở về.",
                 "zh-Hans": "我们会平安回来的。",
                 "en": "We will return safely."
             }
@@ -3395,6 +3400,7 @@
                 "ru": "Защита звезд!",
                 "pt-br": "Estrela guardiã!",
                 "zh-hans": "守护星芒！",
+                "vi": "Bảo vệ ánh sao!",
                 "zh-Hans": "守护星芒！",
                 "en": "Guardian star!"
             }
@@ -3468,6 +3474,7 @@
                 "ru": "Звезды защитят вас.",
                 "pt-br": "As estrelas te protegerão.",
                 "zh-hans": "星星会守护你的。",
+                "vi": "Những vì sao sẽ bảo vệ ngươi.",
                 "zh-Hans": "星星会守护你的。",
                 "en": "The stars will protect you."
             }
@@ -3541,6 +3548,7 @@
                 "ru": "Пусть в твоей жизни будут счастье и любовь.",
                 "pt-br": "Que você encontre felicidade e amor.",
                 "zh-hans": "愿你被温柔以待。",
+                "vi": "Mong ngươi được đối đãi dịu dàng.",
                 "zh-Hans": "愿你被温柔以待。",
                 "en": "May you find happiness and love."
             }
@@ -3738,6 +3746,7 @@
                 "ru": "Простите за ожидание.",
                 "pt-br": "Desculpe pela demora.",
                 "zh-hans": "让您久等了。",
+                "vi": "Để ngài phải đợi lâu rồi.",
                 "zh-Hans": "让您久等了。",
                 "en": "Sorry for the wait."
             }
@@ -3811,6 +3820,7 @@
                 "ru": "Свет звезд указывает мне путь.",
                 "pt-br": "A luz das estrelas guia meu caminho.",
                 "zh-hans": "星光指引前路。",
+                "vi": "Ánh sao dẫn lối phía trước.",
                 "zh-Hans": "星光指引前路。",
                 "en": "The starlight guides my way."
             }
@@ -3884,6 +3894,7 @@
                 "ru": "Это мой особый подарок для вас!",
                 "pt-br": "Este é o meu presente especial para você!",
                 "zh-hans": "这就是我的礼物哦。",
+                "vi": "Đây là món quà của ta.",
                 "zh-Hans": "这就是我的礼物哦。",
                 "en": "This is my gift."
             }
@@ -4082,6 +4093,7 @@
                 "ru": "Обработка завершена.",
                 "pt-br": "Processamento concluído.",
                 "zh-hans": "处理完毕。",
+                "vi": "Xử lý hoàn tất.",
                 "zh-Hans": "处理完毕。",
                 "en": "Processing complete."
             }
@@ -4155,6 +4167,7 @@
                 "ru": "Враг повержен.",
                 "pt-br": "Inimigo derrotado.",
                 "zh-hans": "击破敌人。",
+                "vi": "Đánh bại kẻ địch.",
                 "zh-Hans": "击破敌人。",
                 "en": "Enemy defeated."
             }
@@ -4228,6 +4241,7 @@
                 "ru": "Отлично.",
                 "pt-br": "Bom.",
                 "zh-hans": "很好。",
+                "vi": "Rất tốt.",
                 "zh-Hans": "很好。",
                 "en": "Good."
             }
@@ -4301,6 +4315,7 @@
                 "ru": "Это было легко.",
                 "pt-br": "Essa foi fácil.",
                 "zh-hans": "很顺利呢。",
+                "vi": "Rất thuận lợi nhỉ.",
                 "zh-Hans": "很顺利呢。",
                 "en": "That was easy."
             }
@@ -4374,6 +4389,7 @@
                 "ru": "Цель нейтрализована.",
                 "pt-br": "Alvo neutralizado.",
                 "zh-hans": "目标已被击倒。",
+                "vi": "Mục tiêu đã bị hạ gục.",
                 "zh-Hans": "目标已被击倒。",
                 "en": "Target Neutralized."
             }
@@ -4447,6 +4463,7 @@
                 "ru": "Покойтесь с миром.",
                 "pt-br": "Descanse em paz.",
                 "zh-hans": "愿你安息。",
+                "vi": "Mong ngươi yên nghỉ.",
                 "zh-Hans": "愿你安息。",
                 "en": "Rest in peace."
             }
@@ -5371,6 +5388,7 @@
                 "ru": "Все хорошо?",
                 "pt-br": "Tudo bem?",
                 "zh-hans": "你没事吧？",
+                "vi": "Ngươi không sao chứ?",
                 "zh-Hans": "你没事吧？",
                 "en": "Are you alright?"
             }
@@ -5878,6 +5896,7 @@
                 "ru": "Я не допущу, чтобы это повторилось.",
                 "pt-br": "Não vou deixar isso acontecer de novo.",
                 "zh-hans": "下次，我不会再允许自己出现这样的结果。",
+                "vi": "Lần tới, ta sẽ không cho phép bản thân để xảy ra kết cục như thế này nữa.",
                 "zh-Hans": "下次，我不会再允许自己出现这样的结果。",
                 "en": "I won't let this happen again."
             }
@@ -6144,6 +6163,7 @@
                 "ru": "Надеюсь, война скоро закончится... но пока она идет, я отдам ей все свои силы!",
                 "pt-br": "Espero que essa guerra termine logo... mas, até lá, continuarei dando tudo de mim!",
                 "zh-hans": "愿无尽的战斗早日终结……但是在那之前，我会尽我所能取得胜利。",
+                "vi": "Nguyện cho cuộc chiến vô tận này sớm ngày kết thúc... nhưng trước lúc đó, ta sẽ dốc hết sức mình để giành lấy chiến thắng.",
                 "zh-Hans": "愿无尽的战斗早日终结……但是在那之前，我会尽我所能取得胜利。",
                 "en": "I hope this war will end soon... but until that day, I'll continue giving it my all!"
             }
@@ -6410,6 +6430,7 @@
                 "ru": "Не вышло... Надо продолжать совершенствовать навыки.",
                 "pt-br": "Eu falhei... Tenho que continuar aprimorando minhas habilidades.",
                 "zh-hans": "失败了……我还要再改进作战方法才行。",
+                "vi": "Thất bại rồi... mình cần phải cải thiện phương thức tác chiến mới được.",
                 "zh-Hans": "失败了……我还要再改进作战方法才行。",
                 "en": "I failed... I have to keep improving my skills."
             }
@@ -6506,6 +6527,7 @@
                 "ru": "Это было реальное совместное усилие.",
                 "pt-br": "Foi um verdadeiro trabalho em equipe.",
                 "zh-hans": "这场胜利，是大家共同努力的见证。",
+                "vi": "Chiến thắng này là minh chứng cho nỗ lực chung của mọi người.",
                 "zh-Hans": "这场胜利，是大家共同努力的见证。",
                 "en": "This was a real team effort."
             }
@@ -7819,6 +7841,7 @@
                 "ru": "Будем атаковать здесь.",
                 "pt-br": "Devemos atacar aqui.",
                 "zh-hans": "建议突袭这里。",
+                "vi": "Đề xuất đột kích nơi này.",
                 "zh-Hans": "建议突袭这里。",
                 "en": "We should attack here."
             }
@@ -7875,6 +7898,7 @@
                 "ru": "Ждем.",
                 "pt-br": "Aguarde.",
                 "zh-hans": "等待时机。",
+                "vi": "Chờ đợi thời cơ.",
                 "zh-Hans": "等待时机。",
                 "en": "Wait."
             }
@@ -7931,6 +7955,7 @@
                 "ru": "Надо отступить.",
                 "pt-br": "Devemos nos retirar.",
                 "zh-hans": "建议撤退。",
+                "vi": "Đề nghị rút lui.",
                 "zh-Hans": "建议撤退。",
                 "en": "We should retreat."
             }
@@ -7987,6 +8012,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢你。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢你。",
                 "en": "Thank you."
             }
@@ -8043,6 +8069,7 @@
                 "ru": "Потрясающе!",
                 "pt-br": "Incrível!",
                 "zh-hans": "很棒呀。",
+                "vi": "Rất tuyệt.",
                 "zh-Hans": "很棒呀。",
                 "en": "Amazing!"
             }
@@ -8099,6 +8126,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是的。",
+                "vi": "Đúng vậy.",
                 "zh-Hans": "是的。",
                 "en": "Yes."
             }
@@ -8155,6 +8183,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -8211,6 +8240,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -8267,6 +8297,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好呀。",
+                "vi": "Xin chào nha.",
                 "zh-Hans": "你好呀。",
                 "en": "Hello."
             }
@@ -9463,6 +9494,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -9543,6 +9575,7 @@
                 "ru": "Очень неплохо.",
                 "pt-br": "Não é de todo ruim.",
                 "zh-hans": "这个还不错呢。",
+                "vi": "Cái này cũng khá ổn đấy chứ.",
                 "zh-Hans": "这个还不错呢。",
                 "en": "Not bad."
             }

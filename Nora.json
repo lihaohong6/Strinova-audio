@@ -21,7 +21,8 @@
                 "de": "Du musst nicht beweisen, was bereits funktioniert.",
                 "ru": "Рабочий метод в доказательстве не нуждается.",
                 "pt-br": "Não é preciso provar o que já funciona.",
-                "zh-hans": "术法无须自证。"
+                "zh-hans": "术法无须自证。",
+                "vi": "Thuật pháp không cần tự chứng minh."
             }
         }
     },
@@ -47,7 +48,8 @@
                 "de": "Folge deinem Instinkt.",
                 "ru": "Следуй своей интуиции.",
                 "pt-br": "Siga seus instintos.",
-                "zh-hans": "跟着直觉走吧。"
+                "zh-hans": "跟着直觉走吧。",
+                "vi": "Cứ đi theo trực giác đi."
             }
         }
     },
@@ -73,7 +75,8 @@
                 "de": "Sobald sich eine Öffnung bietet, folgt der Rest.",
                 "ru": "Как появится возможность, за ней придет и все остальное.",
                 "pt-br": "Assim que surge uma brecha, o resto vem em seguida.",
-                "zh-hans": "先机一现，推演即通。"
+                "zh-hans": "先机一现，推演即通。",
+                "vi": "Tiên cơ vừa hiện, suy diễn liền thông."
             }
         }
     },
@@ -99,7 +102,8 @@
                 "de": "Finde ihre Schwachstelle, und der Kampf gehört dir.",
                 "ru": "Найдите их слабое место, и бой выигран.",
                 "pt-br": "Encontre a fraqueza deles, e a luta será sua.",
-                "zh-hans": "想要制衡对手，就要找到他们的破绽。"
+                "zh-hans": "想要制衡对手，就要找到他们的破绽。",
+                "vi": "Muốn kiềm chế đối thủ, phải tìm ra sơ hở của chúng."
             }
         }
     },
@@ -125,7 +129,8 @@
                 "de": "Wenn man die Vergangenheit überschreiben könnte ... dann wäre es endlich vorbei.",
                 "ru": "Если бы прошлое можно было переписать... тогда бы все наконец-то закончилось.",
                 "pt-br": "Se o passado pudesse ser reescrito... então finalmente teria acabado.",
-                "zh-hans": "如果能覆写过去，就算是真正翻篇了吧。"
+                "zh-hans": "如果能覆写过去，就算是真正翻篇了吧。",
+                "vi": "Nếu có thể ghi đè quá khứ, vậy mới tính là thật sự lật sang trang mới nhỉ."
             }
         }
     },
@@ -151,7 +156,8 @@
                 "de": "Verfluchte Energie wiederhergestellt.",
                 "ru": "Энергия проклятия восстановлена.",
                 "pt-br": "Energia amaldiçoada restaurada.",
-                "zh-hans": "咒力恢复了。"
+                "zh-hans": "咒力恢复了。",
+                "vi": "Chú lực hồi phục rồi."
             }
         }
     },
@@ -177,7 +183,8 @@
                 "de": "Los ... finde die Phase!",
                 "ru": "Вперед, найди фазу!",
                 "pt-br": "Vá... localize a fase!",
-                "zh-hans": "去吧念灵，辨明相位！"
+                "zh-hans": "去吧念灵，辨明相位！",
+                "vi": "Đi đi niệm linh, phân rõ pha vị!"
             }
         }
     },
@@ -203,7 +210,8 @@
                 "de": "Mit dem Geist als Führer ... haltet ihre Bewegung an.",
                 "ru": "Веди, дух... Задержи их.",
                 "pt-br": "Com o espírito como guia... detenha seus movimentos.",
-                "zh-hans": "以灵为引，官止神行！"
+                "zh-hans": "以灵为引，官止神行！",
+                "vi": "Lấy linh làm dẫn, quan chỉ thần hành!"
             }
         }
     },
@@ -229,7 +237,8 @@
                 "de": "Geist, schreite voran ... enthülle und läutere!",
                 "ru": "Действуй, дух, выяви и очисти зло!",
                 "pt-br": "Espírito, avance... revele e purifique!",
-                "zh-hans": "念灵召请，破邪显正！"
+                "zh-hans": "念灵召请，破邪显正！",
+                "vi": "Niệm linh triệu hồi, phá tà hiển chính!"
             }
         }
     },
@@ -287,7 +296,8 @@
                 "de": "Beschwören und zerstreuen!",
                 "ru": "Явись и развей!",
                 "pt-br": "Convoque e disperse!",
-                "zh-hans": "唤山敬神，散影！"
+                "zh-hans": "唤山敬神，散影！",
+                "vi": "Triệu sơn kính thần, tán ảnh!"
             }
         }
     },
@@ -313,7 +323,8 @@
                 "de": "Ziele identifiziert ... aufteilen.",
                 "ru": "Цели определены... И разделены.",
                 "pt-br": "Alvos identificados... dividir.",
-                "zh-hans": "玄机已现，念灵分身！"
+                "zh-hans": "玄机已现，念灵分身！",
+                "vi": "Huyền cơ đã hiện, niệm linh phân thân!"
             }
         }
     },
@@ -339,7 +350,8 @@
                 "de": "Aufspüren und unterdrücken ... kein Entkommen.",
                 "ru": "Выследи и подави... Не скрыться никому.",
                 "pt-br": "Rastreie e sufoque... sem escapatória.",
-                "zh-hans": "念灵神行，制敌无形！"
+                "zh-hans": "念灵神行，制敌无形！",
+                "vi": "Niệm linh thần hành, chế địch vô hình!"
             }
         }
     },
@@ -397,7 +409,8 @@
                 "de": "Geweiht!",
                 "ru": "Очищено!",
                 "pt-br": "Expurgado!",
-                "zh-hans": "祓除！"
+                "zh-hans": "祓除！",
+                "vi": "Phất trừ!"
             }
         }
     },
@@ -423,7 +436,8 @@
                 "de": "Seele zersplittert!",
                 "ru": "Душа вдребезги!",
                 "pt-br": "Alma despedaçada!",
-                "zh-hans": "魂破！"
+                "zh-hans": "魂破！",
+                "vi": "Hồn Phá!"
             }
         }
     },
@@ -449,7 +463,8 @@
                 "de": "Ich werde dir nicht verzeihen.",
                 "ru": "Я тебя не прощу.",
                 "pt-br": "Não vou te perdoar.",
-                "zh-hans": "我可饶不了你。"
+                "zh-hans": "我可饶不了你。",
+                "vi": "Ta không thể tha cho ngươi."
             }
         }
     },
@@ -475,7 +490,8 @@
                 "de": "Niemand wird sauer sein.",
                 "ru": "Никто не расстроится.",
                 "pt-br": "Ninguém vai ficar chateado.",
-                "zh-hans": "没有人会生气哦。"
+                "zh-hans": "没有人会生气哦。",
+                "vi": "Sẽ không có ai tức giận đâu."
             }
         }
     },
@@ -501,7 +517,8 @@
                 "de": "Ups, Verzeihung.",
                 "ru": "Прошу прощения.",
                 "pt-br": "Opa, foi mal.",
-                "zh-hans": "打扰了！"
+                "zh-hans": "打扰了！",
+                "vi": "Làm phiền rồi!"
             }
         }
     },
@@ -527,7 +544,8 @@
                 "de": "Ein Gedanke ... ein Leben.",
                 "ru": "Одна мысль... одна жизнь.",
                 "pt-br": "Um pensamento... uma vida.",
-                "zh-hans": "一念断命。"
+                "zh-hans": "一念断命。",
+                "vi": "Nhất niệm đoạn mệnh."
             }
         }
     },
@@ -761,7 +779,8 @@
                 "de": "Du bist mir was schuldig.",
                 "ru": "С тебя должок.",
                 "pt-br": "Você me deve uma.",
-                "zh-hans": "你可要感谢我哦。"
+                "zh-hans": "你可要感谢我哦。",
+                "vi": "Ngươi phải cảm ơn ta đấy."
             }
         }
     },
@@ -899,7 +918,8 @@
                 "de": "Bist du verletzt?",
                 "ru": "Тебя ранили?",
                 "pt-br": "Você está ferido?",
-                "zh-hans": "你受伤了吗？"
+                "zh-hans": "你受伤了吗？",
+                "vi": "Ngươi bị thương rồi sao?"
             }
         }
     },
@@ -957,7 +977,8 @@
                 "de": "Job erledigt.",
                 "ru": "Дело сделано.",
                 "pt-br": "Trabalho concluído.",
-                "zh-hans": "圆满收工了。"
+                "zh-hans": "圆满收工了。",
+                "vi": "Xong việc mỹ mãn rồi"
             }
         }
     },
@@ -1015,7 +1036,8 @@
                 "de": "Sie ließen sich zu leicht in die Irre führen.",
                 "ru": "Их слишком легко было ввести в заблуждение.",
                 "pt-br": "Eles foram enganados com muita facilidade.",
-                "zh-hans": "他们不该被表象所蒙蔽。"
+                "zh-hans": "他们不该被表象所蒙蔽。",
+                "vi": "Họ không nên bị vẻ bề ngoài che mắt."
             }
         }
     },
@@ -1041,7 +1063,8 @@
                 "de": "Es ist erledigt.",
                 "ru": "Свершилось.",
                 "pt-br": "Está feito.",
-                "zh-hans": "获胜了 。"
+                "zh-hans": "获胜了 。",
+                "vi": "Thắng rồi"
             }
         }
     },
@@ -1595,7 +1618,8 @@
                 "de": "Los. Zusammen.",
                 "ru": "Двигайтесь. Вместе.",
                 "pt-br": "Vamos nos mover juntos.",
-                "zh-hans": "走吧，一起上。"
+                "zh-hans": "走吧，一起上。",
+                "vi": "Đi thôi, cùng lên nào."
             }
         }
     },
@@ -1621,7 +1645,8 @@
                 "de": "Halt. Warte auf eine Öffnung.",
                 "ru": "Погодите. Пусть откроется.",
                 "pt-br": "Segure. Aguarde por uma oportunidade.",
-                "zh-hans": "等候时机。"
+                "zh-hans": "等候时机。",
+                "vi": "Chờ thời cơ."
             }
         }
     },
@@ -1647,7 +1672,8 @@
                 "de": "Rückzug. Jetzt.",
                 "ru": "Отступайте. Немедленно.",
                 "pt-br": "Retirada. Agora.",
-                "zh-hans": "听我的话，先撤退。"
+                "zh-hans": "听我的话，先撤退。",
+                "vi": "Nghe ta, rút lui trước đi."
             }
         }
     },
@@ -1673,7 +1699,8 @@
                 "de": "Danke.",
                 "ru": "Благодарю.",
                 "pt-br": "Valeu.",
-                "zh-hans": "多谢。"
+                "zh-hans": "多谢。",
+                "vi": "Đa tạ."
             }
         }
     },
@@ -1699,7 +1726,8 @@
                 "de": "Beeindruckend.",
                 "ru": "Впечатляет.",
                 "pt-br": "Impressionante.",
-                "zh-hans": "实力非凡。"
+                "zh-hans": "实力非凡。",
+                "vi": "Thực lực phi phàm."
             }
         }
     },
@@ -1725,7 +1753,8 @@
                 "de": "Ja.",
                 "ru": "Да.",
                 "pt-br": "Sim.",
-                "zh-hans": "是的，没错。"
+                "zh-hans": "是的，没错。",
+                "vi": "Phải, không sai."
             }
         }
     },
@@ -1751,7 +1780,8 @@
                 "de": "Ich lehne ab.",
                 "ru": "Я отказываюсь.",
                 "pt-br": "Recuso.",
-                "zh-hans": "这个提议，我拒绝。"
+                "zh-hans": "这个提议，我拒绝。",
+                "vi": "Đề nghị này, ta từ chối."
             }
         }
     },
@@ -1777,7 +1807,8 @@
                 "de": "Ah ... Entschuldigung!",
                 "ru": "Ах... Прошу прощения.",
                 "pt-br": "Ah... desculpa por isso.",
-                "zh-hans": "哎呀，真是不好意思。"
+                "zh-hans": "哎呀，真是不好意思。",
+                "vi": "Ôi chao, thật ngại quá."
             }
         }
     },
@@ -1803,7 +1834,8 @@
                 "de": "Hi ... wir haben uns jetzt wohl kennengelernt.",
                 "ru": "Привет... Вот мы, похоже, и встретились.",
                 "pt-br": "Oi... acho que agora já nos conhecemos.",
-                "zh-hans": "嗨，这就算是打过照面了吧？"
+                "zh-hans": "嗨，这就算是打过照面了吧？",
+                "vi": "Chào, vậy xem như chúng ta đã gặp mặt rồi nhỉ?"
             }
         }
     },
@@ -2133,7 +2165,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -2159,7 +2192,8 @@
                 "de": "Ich bin Nora, eine Fluchtnutzerin, die übernatürliche Kräfte kontrolliert.",
                 "ru": "Я Нора. Я управляю потусторонней силой и проклятьями.",
                 "pt-br": "Eu sou a Nora, uma usuária de maldições que controla um poder sobrenatural.",
-                "zh-hans": "我叫夜守诺，是一个能调动超自然力量的咒术师。"
+                "zh-hans": "我叫夜守诺，是一个能调动超自然力量的咒术师。",
+                "vi": "Ta tên là Nora, chú thuật sư có thể điều động lực lượng siêu nhiên."
             }
         }
     },
@@ -2185,7 +2219,8 @@
                 "de": "Fertig mit Antworten. Los geht’s. Hoffentlich ist diese Mission wenigstens interessant.",
                 "ru": "Доклад закончен. Поехали. Надеюсь, эта миссия будет хотя бы интересной.",
                 "pt-br": "Terminei de responder. Vamos. Espero que esta missão seja pelo menos interessante.",
-                "zh-hans": "消息回完，也该出发了，但愿这次的任务别太无聊。"
+                "zh-hans": "消息回完，也该出发了，但愿这次的任务别太无聊。",
+                "vi": "Trả lời tin nhắn xong rồi, cũng nên xuất phát thôi, mong là nhiệm vụ lần này đừng quá nhàm chán."
             }
         }
     },
@@ -2211,7 +2246,8 @@
                 "de": "Ja, das passt.",
                 "ru": "Да, это подойдет.",
                 "pt-br": "Sim, isso serve.",
-                "zh-hans": "嗯，就选这个吧。"
+                "zh-hans": "嗯，就选这个吧。",
+                "vi": "Ừm, chọn cái này đi."
             }
         }
     },
@@ -2237,7 +2273,8 @@
                 "de": "Gut. Nur für den Fall.",
                 "ru": "Хорошо. Так, на всякий случай.",
                 "pt-br": "Bom. Só por precaução.",
-                "zh-hans": "不错，以备不时之需。"
+                "zh-hans": "不错，以备不时之需。",
+                "vi": "Không tệ, để phòng khi cần đến."
             }
         }
     }

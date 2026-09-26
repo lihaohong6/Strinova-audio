@@ -28,6 +28,7 @@
                 "ru": "Наконец-то мой черед.",
                 "pt-br": "Finalmente chegou a minha vez.",
                 "zh-hans": "终于到我了啊。",
+                "vi": "Cuối cùng cũng đến lượt ta rồi.",
                 "zh-Hans": "终于到我了啊。",
                 "en": "It's finally my turn."
             }
@@ -85,6 +86,7 @@
                 "ru": "Даже если сегодня я умру, я умру без сожалений.",
                 "pt-br": "Mesmo que eu morra hoje, não tenho arrependimentos.",
                 "zh-hans": "今日，即便赴死，我也毫无遗憾。",
+                "vi": "Hôm nay, dù có phải hy sinh, ta cũng không còn hối tiếc.",
                 "zh-Hans": "今日，即便赴死，我也毫无遗憾。",
                 "en": "Even if I die today, I'll do so with no regrets."
             }
@@ -158,6 +160,7 @@
                 "ru": "Давайте! Разожжем пламя сопротивления!",
                 "pt-br": "Vamos lá! Vamos acender as chamas da resistência!",
                 "zh-hans": "来吧！燃起反抗的火焰吧！",
+                "vi": "Đến đây! Hãy thắp lên ngọn lửa phản kháng nào!",
                 "zh-Hans": "来吧！燃起反抗的火焰吧！",
                 "en": "Come on! Let's ignite the flames of resistance!"
             }
@@ -231,6 +234,7 @@
                 "ru": "Разнесем все в клочья!",
                 "pt-br": "Destrua tudo!",
                 "zh-hans": "把这一切撕碎！",
+                "vi": "Xé nát tất cả đi!",
                 "zh-Hans": "把这一切撕碎！",
                 "en": "Tear it all apart!"
             }
@@ -304,6 +308,7 @@
                 "ru": "Меня ведет долг.",
                 "pt-br": "O dever me motiva.",
                 "zh-hans": "使命驱使我行动。",
+                "vi": "Sứ mệnh thúc đẩy ta hành động.",
                 "zh-Hans": "使命驱使我行动。",
                 "en": "I'm driven by duty."
             }
@@ -439,6 +444,7 @@
                 "ru": "Активация грозового поля!",
                 "pt-br": "Campo de trovão, ativar!",
                 "zh-hans": "雷霆力场，展开！",
+                "vi": "Lực trường sấm sét, triển khai!",
                 "zh-Hans": "雷霆力场，展开！",
                 "en": "Thunderfield, I summon you!"
             }
@@ -512,6 +518,7 @@
                 "ru": "Предоставьте это мне!",
                 "pt-br": "Pode deixar comigo!",
                 "zh-hans": "这里交给我！",
+                "vi": "Ở đây cứ giao cho ta!",
                 "zh-Hans": "这里交给我！",
                 "en": "Leave it to me!"
             }
@@ -585,6 +592,7 @@
                 "ru": "Уничтожьте их!",
                 "pt-br": "Destruam todos!",
                 "zh-hans": "全都覆灭吧！",
+                "vi": "Tất cả hãy diệt vong đi!",
                 "zh-Hans": "全都覆灭吧！",
                 "en": "Destroy everything!"
             }
@@ -782,6 +790,7 @@
                 "ru": "Я круче всех!",
                 "pt-br": "Estou acima de tudo!",
                 "zh-hans": "我一人，即是千军万马！",
+                "vi": "Một mình ta chấp cả vạn quân!",
                 "zh-Hans": "我一人，即是千军万马！",
                 "en": "I stand alone against you all!"
             }
@@ -855,6 +864,7 @@
                 "ru": "Это яростный рев повстанцев!",
                 "pt-br": "Vamos lá! Este é o grito dos rebeldes!",
                 "zh-hans": "来啊！这就是反抗者的怒吼！",
+                "vi": "Lại đây! Đây chính là tiếng gầm của kẻ phản kháng!",
                 "zh-Hans": "来啊！这就是反抗者的怒吼！",
                 "en": "Here the roar of the rebel!"
             }
@@ -928,6 +938,7 @@
                 "ru": "Всю несправедливость сотрут наши пушки!",
                 "pt-br": "A injustiça perecerá sob tiros!",
                 "zh-hans": "一切不公，都亡于枪火！",
+                "vi": "Mọi bất công, đều sẽ bị chôn vùi trong hỏa lực!",
                 "zh-Hans": "一切不公，都亡于枪火！",
                 "en": "Injustice shall perish in gunfire!"
             }
@@ -1125,6 +1136,7 @@
                 "ru": "Пф-ф!",
                 "pt-br": "Humpf!",
                 "zh-hans": "哼！",
+                "vi": "Hừ!",
                 "zh-Hans": "哼！",
                 "en": "Hmpf!"
             }
@@ -1198,6 +1210,7 @@
                 "ru": "Вкус победы.",
                 "pt-br": "O sabor da vitória.",
                 "zh-hans": "胜利的滋味。",
+                "vi": "Hương vị của chiến thắng.",
                 "zh-Hans": "胜利的滋味。",
                 "en": "The taste of victory."
             }
@@ -1271,6 +1284,7 @@
                 "ru": "Пускай AKM поглотит их.",
                 "pt-br": "Que o AKM devore.",
                 "zh-hans": "让AKM吞掉吧。",
+                "vi": "Để AKM nuốt chửng đi.",
                 "zh-Hans": "让AKM吞掉吧。",
                 "en": "Let the AKM devour it."
             }
@@ -1344,6 +1358,7 @@
                 "ru": "Прочь с глаз моих!",
                 "pt-br": "Não quero nem te ver!",
                 "zh-hans": "给我消失吧！",
+                "vi": "Biến mất cho ta!",
                 "zh-Hans": "给我消失吧！",
                 "en": "Vanish now!"
             }
@@ -1417,6 +1432,7 @@
                 "ru": "Почувствуйте огневую мощь!",
                 "pt-br": "Sinta o poder de fogo!",
                 "zh-hans": "火力冲击！",
+                "vi": "Hỏa lực xung kích!",
                 "zh-Hans": "火力冲击！",
                 "en": "Blazing gunfire!"
             }
@@ -1490,6 +1506,7 @@
                 "ru": "Вам крышка!",
                 "pt-br": "Sinta o peso!",
                 "zh-hans": "破裂吧！",
+                "vi": "Phá vỡ đi!",
                 "zh-Hans": "破裂吧！",
                 "en": "Burst into pieces!"
             }
@@ -2415,6 +2432,7 @@
                 "ru": "Продолжай сражаться!",
                 "pt-br": "Continue lutando!",
                 "zh-hans": "给我继续战斗吧！",
+                "vi": "Tiếp tục chiến đấu cho ta!",
                 "zh-Hans": "给我继续战斗吧！",
                 "en": "Keep fighting!"
             }
@@ -2922,6 +2940,7 @@
                 "ru": "Я не дрогну.",
                 "pt-br": "Não vou vacilar.",
                 "zh-hans": "我的信念是不会动摇的！",
+                "vi": "Niềm tin của ta sẽ không bao giờ lung lay!",
                 "zh-Hans": "我的信念是不会动摇的！",
                 "en": "My faith will not be shaken!"
             }
@@ -3107,6 +3126,7 @@
                 "ru": "Мы «Ножницы», которым суждено перевернуть мир!",
                 "pt-br": "Nós somos as Tesouras, destinadas a derrubar o mundo!",
                 "zh-hans": "我们是剪刀手，注定要颠覆世界的人！",
+                "vi": "Chúng ta là The Scissors, những người định sẵn sẽ đảo lộn cả thế giới này!",
                 "zh-Hans": "我们是剪刀手，注定要颠覆世界的人！",
                 "en": "We are The Scissors. Our destiny is to overthrow this world!"
             }
@@ -3292,6 +3312,7 @@
                 "ru": "Положитесь на меня. Я выведу вас к свету!",
                 "pt-br": "Confie em mim, e eu guiarei você para a luz!",
                 "zh-hans": "相信我吧，我会带你们走向光明！",
+                "vi": "Hãy tin ta, ta sẽ dẫn dắt các ngươi đi về phía ánh sáng!",
                 "zh-Hans": "相信我吧，我会带你们走向光明！",
                 "en": "Put your faith in me, and I shall lead you into the light!"
             }
@@ -3365,6 +3386,7 @@
                 "ru": "Мы «Ножницы». Запомните нас.",
                 "pt-br": "Nós somos as Tesouras. Lembre-se de nós.",
                 "zh-hans": "都给我记住了，这就是剪刀手。",
+                "vi": "Nhớ cho kỹ vào, đây chính là The Scissors.",
                 "zh-Hans": "都给我记住了，这就是剪刀手。",
                 "en": "We are The Scissors. Remember us."
             }
@@ -4604,6 +4626,7 @@
                 "ru": "Атакуй!",
                 "pt-br": "Atacar!",
                 "zh-hans": "进攻！",
+                "vi": "Tấn công!",
                 "zh-Hans": "进攻！",
                 "en": "Attack!"
             }
@@ -4660,6 +4683,7 @@
                 "ru": "Подождем немного.",
                 "pt-br": "Espere um pouco.",
                 "zh-hans": "等一下。",
+                "vi": "Đợi một chút.",
                 "zh-Hans": "等一下。",
                 "en": "Wait a moment."
             }
@@ -4716,6 +4740,7 @@
                 "ru": "Отступаем!",
                 "pt-br": "Retirada!",
                 "zh-hans": "撤退！",
+                "vi": "Rút lui!",
                 "zh-Hans": "撤退！",
                 "en": "Retreat!"
             }
@@ -4772,6 +4797,7 @@
                 "ru": "Отличная работа.",
                 "pt-br": "Muito bem.",
                 "zh-hans": "干得不错。",
+                "vi": "Làm tốt lắm.",
                 "zh-Hans": "干得不错。",
                 "en": "Well done."
             }
@@ -4828,6 +4854,7 @@
                 "ru": "Неплохо.",
                 "pt-br": "Nada mal.",
                 "zh-hans": "挺能干的啊。",
+                "vi": "Cũng khá đấy chứ.",
                 "zh-Hans": "挺能干的啊。",
                 "en": "Not bad."
             }
@@ -4884,6 +4911,7 @@
                 "ru": "Без проблем.",
                 "pt-br": "Não há problema.",
                 "zh-hans": "没问题。",
+                "vi": "Không vấn đề.",
                 "zh-Hans": "没问题。",
                 "en": "I'm fine."
             }
@@ -4940,6 +4968,7 @@
                 "ru": "Нет!",
                 "pt-br": "Não!",
                 "zh-hans": "不可以！",
+                "vi": "Không được!",
                 "zh-Hans": "不可以！",
                 "en": "No!!"
             }
@@ -4996,6 +5025,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -5052,6 +5082,7 @@
                 "ru": "Ну привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "哦？你好啊。",
+                "vi": "Ồ? Chào nhé.",
                 "zh-Hans": "哦？你好啊。",
                 "en": "Eh? Hello there."
             }
@@ -6241,6 +6272,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -6321,6 +6353,7 @@
                 "ru": "Приняли решение?",
                 "pt-br": "Tomou uma decisão?",
                 "zh-hans": "决定了么？",
+                "vi": "Quyết định xong chưa?",
                 "zh-Hans": "决定了么？",
                 "en": "Made a decision?"
             }

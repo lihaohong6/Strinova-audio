@@ -1466,6 +1466,7 @@
                 "ru": "Любое время подходит.",
                 "pt-br": "Qualquer hora serve.",
                 "zh-hans": "什么时候都可以哦。",
+                "vi": "Bất cứ khi nào cũng được nhé.",
                 "zh-Hans": "什么时候都可以哦。",
                 "en": "Any time is fine."
             }
@@ -1545,6 +1546,7 @@
                 "ru": "Ранами займусь я.",
                 "pt-br": "Deixe o trabalho médico para mim.",
                 "zh-hans": "疗伤就交给我吧。",
+                "vi": "Việc chữa trị cứ giao cho ta.",
                 "zh-Hans": "疗伤就交给我吧。",
                 "en": "Leave the medic work to me."
             }
@@ -1602,6 +1604,7 @@
                 "ru": "Выдвигаемся.",
                 "pt-br": "Vamos partir.",
                 "zh-hans": "来，我们走吧。",
+                "vi": "Nào, chúng ta đi thôi.",
                 "zh-Hans": "来，我们走吧。",
                 "en": "Let's head out."
             }
@@ -1659,6 +1662,7 @@
                 "ru": "Работа в команде — ключ к успеху.",
                 "pt-br": "O trabalho em equipe é fundamental.",
                 "zh-hans": "注意团队合作哦。",
+                "vi": "Chú ý phối hợp đồng đội nhé.",
                 "zh-Hans": "注意团队合作哦。",
                 "en": "Teamwork is key."
             }
@@ -1738,6 +1742,7 @@
                 "ru": "Будьте осторожны.",
                 "pt-br": "Tenha cuidado lá fora.",
                 "zh-hans": "尽量不要受伤哦。",
+                "vi": "Cố gắng đừng để bị thương nhé.",
                 "zh-Hans": "尽量不要受伤哦。",
                 "en": "Don't get hurt."
             }
@@ -1863,6 +1868,7 @@
                 "ru": "А вот и медик!",
                 "pt-br": "Aí vem o médico!",
                 "zh-hans": "我来治疗咯。",
+                "vi": "Ta đến chữa trị đây.",
                 "zh-Hans": "我来治疗咯。",
                 "en": "I'll heal you."
             }
@@ -1920,6 +1926,7 @@
                 "ru": "Дрон-целитель, вперед!",
                 "pt-br": "Força, drone de cura!",
                 "zh-hans": "去吧，医疗无人机。",
+                "vi": "Đi đi, drone y tế.",
                 "zh-Hans": "去吧，医疗无人机。",
                 "en": "Go, healing drone."
             }
@@ -1977,6 +1984,7 @@
                 "ru": "Экстренное спасение, задействован дрон-целитель.",
                 "pt-br": "Resgate de emergência, drone de cura mobilizado.",
                 "zh-hans": "医疗无人机，紧急救援。",
+                "vi": "Drone y tế, cấp cứu khẩn cấp.",
                 "zh-Hans": "医疗无人机，紧急救援。",
                 "en": "Emergency rescue, healing drone."
             }
@@ -2120,6 +2128,7 @@
                 "ru": "Восстаньте из мертвых!",
                 "pt-br": "Levante-se dos mortos!",
                 "zh-hans": "来咯，就地复原！",
+                "vi": "Đến đây, hồi sinh tại chỗ!",
                 "zh-Hans": "来咯，就地复原！",
                 "en": "Arise from the dead!"
             }
@@ -2177,6 +2186,7 @@
                 "ru": "Суперструна заблокирована. Требуется направленная реконструкция!",
                 "pt-br": "Supercorda bloqueada. Reconstrução dirigida!",
                 "zh-hans": "锁定卡丘身，定向重构！",
+                "vi": "Khóa mục tiêu Strinova, tái lập định hướng!",
                 "zh-Hans": "锁定卡丘身，定向重构！",
                 "en": "Superstring: locked. Directed reconstruction!"
             }
@@ -2234,6 +2244,7 @@
                 "ru": "Лучшая помощь на сверхсветовой скорости!",
                 "pt-br": "Ajuda chegando na velocidade da luz!",
                 "zh-hans": "强力援助，光速抵达！",
+                "vi": "Viện trợ mạnh mẽ, đến trong chớp mắt!",
                 "zh-Hans": "强力援助，光速抵达！",
                 "en": "The reviver comes at light speed!"
             }
@@ -2383,6 +2394,7 @@
                 "ru": "Готово!",
                 "pt-br": "Pronto!",
                 "zh-hans": "搞定！",
+                "vi": "Xong rồi!",
                 "zh-Hans": "搞定！",
                 "en": "Done!"
             }
@@ -2440,6 +2452,7 @@
                 "ru": "Один готов! Легко и просто!",
                 "pt-br": "Um a menos, moleza!",
                 "zh-hans": "解决一个！",
+                "vi": "Hạ gục một tên!",
                 "zh-Hans": "解决一个！",
                 "en": "Enemy eliminated!"
             }
@@ -2497,6 +2510,7 @@
                 "ru": "Ой, прошу прощения.",
                 "pt-br": "Opa, foi mal.",
                 "zh-hans": "不好意思啦。",
+                "vi": "Xin lỗi nhé.",
                 "zh-Hans": "不好意思啦。",
                 "en": "Excuse me."
             }
@@ -2554,6 +2568,7 @@
                 "ru": "Продолжайте операцию!",
                 "pt-br": "Continuar as operações!",
                 "zh-hans": "继续行动！",
+                "vi": "Tiếp tục hành động!",
                 "zh-Hans": "继续行动！",
                 "en": "Continue operations!"
             }
@@ -2611,6 +2626,7 @@
                 "ru": "Очередная победа в мою копилку.",
                 "pt-br": "Mais uma vitória para mim.",
                 "zh-hans": "是我赢了哦。",
+                "vi": "Ta thắng rồi.",
                 "zh-Hans": "是我赢了哦。",
                 "en": "I win."
             }
@@ -2668,6 +2684,7 @@
                 "ru": "Какой позор.",
                 "pt-br": "Que pena.",
                 "zh-hans": "很可怜呢。",
+                "vi": "Đáng thương thật.",
                 "zh-Hans": "很可怜呢。",
                 "en": "Shame."
             }
@@ -3369,6 +3386,7 @@
                 "ru": "Я здесь, чтобы помочь.",
                 "pt-br": "Estou aqui para ajudar.",
                 "zh-hans": "我来为你疗伤。",
+                "vi": "Ta đến để chữa trị cho ngươi.",
                 "zh-Hans": "我来为你疗伤。",
                 "en": "I'm here to help."
             }
@@ -3748,6 +3766,7 @@
                 "ru": "Ох... Не выношу поражений. В следующий раз надо выступить лучше.",
                 "pt-br": "Ah... Não vou admitir a derrota. Tenho que fazer melhor da próxima vez.",
                 "zh-hans": "唔……真是不甘心啊，下次可一定要更加努力才行。",
+                "vi": "Ư... Thật không cam tâm mà, lần sau nhất định phải nỗ lực hơn mới được.",
                 "zh-Hans": "唔……真是不甘心啊，下次可一定要更加努力才行。",
                 "en": "Guh... I won't admit defeat. I've got to do better next time."
             }
@@ -3963,6 +3982,7 @@
                 "ru": "Отличная работа. Эта победа стала результатом командных усилий.",
                 "pt-br": "Bom trabalho. Essa vitória foi um trabalho em equipe.",
                 "zh-hans": "不错嘛，这可是团队的胜利哦。",
+                "vi": "Khá lắm, đây là thắng lợi của cả đội đó.",
                 "zh-Hans": "不错嘛，这可是团队的胜利哦。",
                 "en": "Good job. This victory was a team effort."
             }
@@ -4156,6 +4176,7 @@
                 "ru": "Никто не пострадает, даже если на ногах останусь только я.",
                 "pt-br": "Mesmo que eu seja a última pessoa a ficar de pé, garantirei que todos saiam com segurança.",
                 "zh-hans": "就算只剩下我一个人，也要让大家安全撤离。",
+                "vi": "Cho dù chỉ còn lại một mình, ta cũng sẽ để mọi người rút lui an toàn.",
                 "zh-Hans": "就算只剩下我一个人，也要让大家安全撤离。",
                 "en": "Even if I'm the only one left standing, I need to make sure that everyone can evacuate safely."
             }
@@ -4235,6 +4256,7 @@
                 "ru": "Полная победа!\nГоворю же, врач на поле боя — залог успеха!",
                 "pt-br": "Uma vitória decisiva!\nEu não disse que um bom médico é a chave para toda batalha?",
                 "zh-hans": "大获全胜！\n怎么样？我早就说过，医疗可是战场中必不可少的要素哦。",
+                "vi": "Thắng lớn rồi! Thế nào? Ta đã nói rồi mà, y tế là yếu tố không thể thiếu trên chiến trường.",
                 "zh-Hans": "大获全胜！\n怎么样？我早就说过，医疗可是战场中必不可少的要素哦。\n",
                 "en": "A decisive victory!\nDidn't I say that a good medic is the key to every battle?"
             }
@@ -5223,6 +5245,7 @@
                 "ru": "Атакуй!",
                 "pt-br": "Atacar!",
                 "zh-hans": "进攻。",
+                "vi": "Tấn công.",
                 "zh-Hans": "进攻。",
                 "en": "Attack!"
             }
@@ -5280,6 +5303,7 @@
                 "ru": "Подождем немного.",
                 "pt-br": "Espere um pouco.",
                 "zh-hans": "等一下。",
+                "vi": "Đợi một chút.",
                 "zh-Hans": "等一下。",
                 "en": "Wait a moment."
             }
@@ -5337,6 +5361,7 @@
                 "ru": "Отступаем!",
                 "pt-br": "Retirada!",
                 "zh-hans": "撤退吧",
+                "vi": "Rút lui thôi",
                 "zh-Hans": "撤退吧",
                 "en": "Retreat!"
             }
@@ -5394,6 +5419,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢你。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢你。",
                 "en": "Thank you."
             }
@@ -5451,6 +5477,7 @@
                 "ru": "Как круто!",
                 "pt-br": "Muito legal!",
                 "zh-hans": "真是厉害啊。",
+                "vi": "Thật lợi hại quá đi.",
                 "zh-Hans": "真是厉害啊。",
                 "en": "So cool!"
             }
@@ -5508,6 +5535,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是的。",
+                "vi": "Đúng vậy.",
                 "zh-Hans": "是的。",
                 "en": "Yes."
             }
@@ -5565,6 +5593,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -5622,6 +5651,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "对不起。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "对不起。",
                 "en": "Sorry."
             }
@@ -5679,6 +5709,7 @@
                 "ru": "Ну привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好啊。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好啊。",
                 "en": "Hello there."
             }
@@ -6581,6 +6612,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -6661,6 +6693,7 @@
                 "ru": "Давайте начнем!",
                 "pt-br": "Vamos em frente!",
                 "zh-hans": "就这样出发吧？",
+                "vi": "Cứ thế này mà xuất phát sao?",
                 "zh-Hans": "就这样出发吧？",
                 "en": "Let's get going?"
             }

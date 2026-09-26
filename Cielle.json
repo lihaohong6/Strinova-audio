@@ -39,7 +39,8 @@
                 "de": "Ein Kampfeinsatz? Hm ... na ja, klar – bezahl einfach mehr und ich bin dabei!",
                 "ru": "Боевое задание? Хм... ну тоже сойдет — лишь бы платили побольше!",
                 "pt-br": "Um bico de batalha? Hã... bem, claro, é só aumentar o pagamento que eu topo!",
-                "zh-hans": "战斗委托？唔……也行，加钱就行！"
+                "zh-hans": "战斗委托？唔……也行，加钱就行！",
+                "vi": "Ủy thác chiến đấu à? Ừm... cũng được, thêm tiền là được!"
             }
         }
     },
@@ -81,7 +82,8 @@
                 "de": "Hehe, kluge Wahl, Boss! Ich sorge dafür, dass du unversehrt zurückkommst!",
                 "ru": "Хе-хе, отличный выбор, босс! Я позабочусь о твоей безопасности!",
                 "pt-br": "Hehe, boa escolha, chefe! Vou garantir que você volte inteiro!",
-                "zh-hans": "嘻嘻，老板真有眼光，这趟包你平安！"
+                "zh-hans": "嘻嘻，老板真有眼光，这趟包你平安！",
+                "vi": "Hehe, ông chủ thật có mắt nhìn, chuyến này đảm bảo ngươi bình an!"
             }
         }
     },
@@ -123,7 +125,8 @@
                 "de": "Hoffentlich wird es heute ein einfacher Durchgang ... Daumen drücken!",
                 "ru": "Надеюсь, сегодня будет полегче!",
                 "pt-br": "Vamos torcer para que a jornada de hoje seja tranquila... dedos cruzados!",
-                "zh-hans": "啊啊，希望今天的工作可以轻松一点！"
+                "zh-hans": "啊啊，希望今天的工作可以轻松一点！",
+                "vi": "A a, hy vọng công việc hôm nay có thể nhẹ nhàng một chút!"
             }
         }
     },
@@ -165,7 +168,8 @@
                 "de": "Je früher wir beginnen, desto schneller sind wir fertig!",
                 "ru": "Чем раньше начнем, тем быстрее закончим!",
                 "pt-br": "Quanto mais cedo começarmos, mais cedo terminamos!",
-                "zh-hans": "早点开打，早点收工！"
+                "zh-hans": "早点开打，早点收工！",
+                "vi": "Đánh sớm, xong sớm!"
             }
         }
     },
@@ -207,7 +211,8 @@
                 "de": "Hm? Habe ich etwa vergessen zu erwähnen, dass Munition extra kostet?",
                 "ru": "Хм? А я говорила, что за патроны придется доплатить?",
                 "pt-br": "Hm? Eu esqueci de mencionar que... balas custam a mais?",
-                "zh-hans": "唔？我是不是忘记说子弹也算钱？"
+                "zh-hans": "唔？我是不是忘记说子弹也算钱？",
+                "vi": "Hả? Ta có quên nói đạn cũng tính tiền không?"
             }
         }
     },
@@ -283,7 +288,8 @@
                 "de": "Hey, ziele auf den Schild, nicht auf mich!",
                 "ru": "Эй! Целься в щит, а не в меня!",
                 "pt-br": "Ei, mire no escudo, não em mim!",
-                "zh-hans": "打盾别打人！"
+                "zh-hans": "打盾别打人！",
+                "vi": "Đánh khiên đừng đánh người!"
             }
         }
     },
@@ -325,7 +331,8 @@
                 "de": "Du bist dran – mach was draus!",
                 "ru": "Я на тебя рассчитываю! Сделай красиво!",
                 "pt-br": "Vou te colocar na luta, faz bonito!",
-                "zh-hans": "靠你了，我的超级搭档！"
+                "zh-hans": "靠你了，我的超级搭档！",
+                "vi": "Trông cậy vào cậu đấy, siêu cộng sự của ta!"
             }
         }
     },
@@ -367,7 +374,8 @@
                 "de": "Hehe, das nehme ich!",
                 "ru": "Хе-хе, я разберусь!",
                 "pt-br": "Hehe, vou ficar com este aqui!",
-                "zh-hans": "欸嘿，我挡！"
+                "zh-hans": "欸嘿，我挡！",
+                "vi": "Ê hê, ta đỡ!"
             }
         }
     },
@@ -477,7 +485,8 @@
                 "de": "Platz da – ich übernehme den Angriff!",
                 "ru": "Разойдитесь! Я расчищу нам путь!",
                 "pt-br": "Saiam da frente: eu vou liderar o ataque!",
-                "zh-hans": "算了，还是我自己来开路吧！"
+                "zh-hans": "算了，还是我自己来开路吧！",
+                "vi": "Thôi được rồi, để ta tự mở đường vậy!"
             }
         }
     },
@@ -519,7 +528,8 @@
                 "de": "Flügel entfaltet – Overdrive!",
                 "ru": "Крылья раскрыты — режим ускорения!",
                 "pt-br": "Asas liberadas, supercarga!",
-                "zh-hans": "翼姬，超限！"
+                "zh-hans": "翼姬，超限！",
+                "vi": "Dực Cơ, vượt giới hạn!"
             }
         }
     },
@@ -561,7 +571,8 @@
                 "de": "Ich hab's dir gesagt – bleib unten!",
                 "ru": "Сказано тебе — не высовывайся!",
                 "pt-br": "Eu disse, fique abaixo!",
-                "zh-hans": "我说了，给我躺好！"
+                "zh-hans": "我说了，给我躺好！",
+                "vi": "Ta nói rồi, nằm xuống cho ta!"
             }
         }
     },
@@ -671,7 +682,8 @@
                 "de": "Tut mir leid, aber du stehst meiner Bezahlung im Weg!",
                 "ru": "Прости, но ты мешаешь мне разбогатеть!",
                 "pt-br": "Desculpe... você estava bloqueando meu pagamento!",
-                "zh-hans": "抱歉~你挡了我的财路哟~"
+                "zh-hans": "抱歉~你挡了我的财路哟~",
+                "vi": "Xin lỗi nhé~ Ngươi đang chặn đường kiếm tiền của ta đấy~"
             }
         }
     },
@@ -713,7 +725,8 @@
                 "de": "Ein harter Tag für dich, was?",
                 "ru": "Сегодня явно не твой день, да?",
                 "pt-br": "Dia difícil pra você, hein?",
-                "zh-hans": "你今天不太走运。"
+                "zh-hans": "你今天不太走运。",
+                "vi": "Hôm nay vận may của cậu không tốt lắm đâu."
             }
         }
     },
@@ -755,7 +768,8 @@
                 "de": "Hoffentlich bist du gut versichert!",
                 "ru": "Надеюсь, у тебя есть страховка от несчастных случаев!",
                 "pt-br": "Espero que você tenha seguro contra acidentes!",
-                "zh-hans": "希望你买了意外创伤救援保险。"
+                "zh-hans": "希望你买了意外创伤救援保险。",
+                "vi": "Hy vọng cậu đã mua bảo hiểm tai nạn chấn thương."
             }
         }
     },
@@ -797,7 +811,8 @@
                 "de": "Ah – ups, das war ein Versehen!",
                 "ru": "Ой, вот незадача!",
                 "pt-br": "Ah, ops, foi totalmente um acidente!",
-                "zh-hans": "哎呀，不好意思，是意外！"
+                "zh-hans": "哎呀，不好意思，是意外！",
+                "vi": "Ôi, xin lỗi nhé, chỉ là tai nạn thôi!"
             }
         }
     },
@@ -839,7 +854,8 @@
                 "de": "Schon in Ordnung – betrachte es einfach als bezahlte Auszeit.",
                 "ru": "Все в порядке! Будем считать, что это оплачиваемый отпуск.",
                 "pt-br": "Tudo bem, pense nisso como um tempo livre remunerado.",
-                "zh-hans": "没事没事，你就当摸鱼了。"
+                "zh-hans": "没事没事，你就当摸鱼了。",
+                "vi": "Không sao không sao, cứ xem như đang lười biếng chút thôi."
             }
         }
     },
@@ -881,7 +897,8 @@
                 "de": "Wieder einer weniger!",
                 "ru": "Еще одна победа на моем счету!",
                 "pt-br": "Mais um foi eliminado!",
-                "zh-hans": "嘿，撂倒一个！"
+                "zh-hans": "嘿，撂倒一个！",
+                "vi": "Hê, hạ thêm một tên!"
             }
         }
     },
@@ -1365,7 +1382,8 @@
                 "de": "Ganz ruhig, atme tief durch – ich helfe dir.",
                 "ru": "Спокойно, просто дыши — я с тобой.",
                 "pt-br": "Calma, só respire, eu cuido de você.",
-                "zh-hans": "别慌，稳住情绪，我来帮你！"
+                "zh-hans": "别慌，稳住情绪，我来帮你！",
+                "vi": "Đừng hoảng, bình tĩnh, ta đến giúp ngươi!"
             }
         }
     },
@@ -1645,7 +1663,8 @@
                 "de": "Keine große Sache – gehört eben dazu, oder?",
                 "ru": "Ничего страшного — это ведь тоже часть рутины, верно?",
                 "pt-br": "Sem problema, faz parte da correria, né?",
-                "zh-hans": "没事没事，先赔再赚，养成习惯~"
+                "zh-hans": "没事没事，先赔再赚，养成习惯~",
+                "vi": "Không sao không sao, lỗ trước kiếm sau, quen rồi~"
             }
         }
     },
@@ -1755,7 +1774,8 @@
                 "de": "Juhu! Der Sieg ist gesichert und der Zahltag sieht vielversprechend aus!",
                 "ru": "Ура! Победа за нами! Заплатить должны как следует.",
                 "pt-br": "Uhu! Vitória garantida e o pagamento tá uma beleza!",
-                "zh-hans": "哈，赢了，奖金到手！"
+                "zh-hans": "哈，赢了，奖金到手！",
+                "vi": "Ha, thắng rồi, tiền thưởng vào tay!"
             }
         }
     },
@@ -1865,7 +1885,8 @@
                 "de": "Hätte schlimmer kommen können ... wenigstens ist meine Spitzenposition noch sicher.",
                 "ru": "Могло быть и хуже... по крайней мере, на мой рейтинг это не повлияло.",
                 "pt-br": "Poderia ter sido pior... pelo menos meu ranking no topo ainda está seguro.",
-                "zh-hans": "还好还好，没有影响我的顶尖排名。"
+                "zh-hans": "还好还好，没有影响我的顶尖排名。",
+                "vi": "May quá may quá, không ảnh hưởng đến thứ hạng của ta."
             }
         }
     },
@@ -1907,7 +1928,8 @@
                 "de": "Waaas? Habe ich etwa schon wieder vergessen, den MVP-Zuschlag zu berechnen?!",
                 "ru": "Что-о-о? Я опять забыла взять дополнительную плату за MVP?!",
                 "pt-br": "O quêêê? Eu esqueci de cobrar extra pelo MVP de novo?!",
-                "zh-hans": "哇啊啊，我忘记在合约里报MVP追加奖金了！"
+                "zh-hans": "哇啊啊，我忘记在合约里报MVP追加奖金了！",
+                "vi": "Á a a, ta quên ghi thêm thưởng MVP vào hợp đồng rồi!"
             }
         }
     },
@@ -2719,7 +2741,8 @@
                 "de": "Haltet zusammen – alleine bedeutet Ärger.",
                 "ru": "Держимся вместе — по одному нам крышка.",
                 "pt-br": "Fiquem juntos: ficar sozinho é pedir pra morrer.",
-                "zh-hans": "一起行动，落单等于送。"
+                "zh-hans": "一起行动，落单等于送。",
+                "vi": "Cùng hành động đi, đi lẻ chẳng khác nào tự nộp mạng."
             }
         }
     },
@@ -2745,7 +2768,8 @@
                 "de": "Warte ab – folge meinem Beispiel.",
                 "ru": "Погоди, я пойду вперед.",
                 "pt-br": "Espere, faça o que eu digo.",
-                "zh-hans": "先等等，看我眼色行事。"
+                "zh-hans": "先等等，看我眼色行事。",
+                "vi": "Chờ chút đã, nhìn sắc mặt ta mà hành động."
             }
         }
     },
@@ -2771,7 +2795,8 @@
                 "de": "Zurückziehen! Beweg dich!",
                 "ru": "Отходим! Шевелись!",
                 "pt-br": "Recuar! Corram!",
-                "zh-hans": "撤退！快跑！"
+                "zh-hans": "撤退！快跑！",
+                "vi": "Rút lui! Mau chạy!"
             }
         }
     },
@@ -2797,7 +2822,8 @@
                 "de": "Ach, du bist echt ein Lebensretter!",
                 "ru": "Что бы я без тебя делала!",
                 "pt-br": "Ahh, você é um salvador! Obrigado!",
-                "zh-hans": "大好人！谢谢你！"
+                "zh-hans": "大好人！谢谢你！",
+                "vi": "Người tốt quá! Cảm ơn!"
             }
         }
     },
@@ -2823,7 +2849,8 @@
                 "de": "Du bist mein Held!",
                 "ru": "Ты просто герой!",
                 "pt-br": "Você é meu herói!",
-                "zh-hans": "你是我的偶像！"
+                "zh-hans": "你是我的偶像！",
+                "vi": "Ngươi là thần tượng của ta!"
             }
         }
     },
@@ -2849,7 +2876,8 @@
                 "de": "Ja, ja! Du schaffst das!",
                 "ru": "Ага, ага! Договорились!",
                 "pt-br": "Sim, sim! Isso mesmo!",
-                "zh-hans": "对的对的！"
+                "zh-hans": "对的对的！",
+                "vi": "Đúng đúng!"
             }
         }
     },
@@ -2875,7 +2903,8 @@
                 "de": "Nein, das nicht!",
                 "ru": "Нет, так не пойдет!",
                 "pt-br": "Ah-ah, não é isso!",
-                "zh-hans": "不对不对！"
+                "zh-hans": "不对不对！",
+                "vi": "Không đúng không đúng!"
             }
         }
     },
@@ -2901,7 +2930,8 @@
                 "de": "Ups – mein Fehler!",
                 "ru": "Ой, виновата!",
                 "pt-br": "Ops... foi mal!",
-                "zh-hans": "啊，我错了，对不起！"
+                "zh-hans": "啊，我错了，对不起！",
+                "vi": "A, ta sai rồi, xin lỗi!"
             }
         }
     },
@@ -2927,7 +2957,8 @@
                 "de": "Huhu!",
                 "ru": "Приветики!",
                 "pt-br": "[\"Oiê!\"]",
-                "zh-hans": "你好~"
+                "zh-hans": "你好~",
+                "vi": "Xin chào~"
             }
         }
     },
@@ -3583,7 +3614,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -3645,7 +3677,8 @@
                 "de": "Deine Entscheidung, Boss – was auch immer du wählst, ich werde mich darum kümmern!",
                 "ru": "Решать тебе, босс. Я-то справлюсь в любом случае!",
                 "pt-br": "Como quiser, chefe! Seja lá o que você escolher, eu dou conta!",
-                "zh-hans": "任君挑选，随您心意，我都用，我都行！"
+                "zh-hans": "任君挑选，随您心意，我都用，我都行！",
+                "vi": "Tùy ngươi chọn, theo ý ngươi thôi, ta dùng được hết, làm gì cũng được!"
             }
         }
     },

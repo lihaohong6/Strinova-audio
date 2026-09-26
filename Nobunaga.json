@@ -28,6 +28,7 @@
                 "ru": "Миссия уже началась?",
                 "pt-br": "A missão começou?",
                 "zh-hans": "任务开始了么？",
+                "vi": "Nhiệm vụ bắt đầu rồi sao?",
                 "zh-Hans": "任务开始了么？",
                 "en": "Has the mission started?"
             }
@@ -79,6 +80,7 @@
                 "ru": "Оставьте это мне.",
                 "pt-br": "Pode deixar comigo.",
                 "zh-hans": "交给我就好了。",
+                "vi": "Giao cho ta là được.",
                 "zh-Hans": "交给我就好了。",
                 "en": "Leave it to me."
             }
@@ -130,6 +132,7 @@
                 "ru": "Я всех защищу.",
                 "pt-br": "Eu protegerei todos.",
                 "zh-hans": "我会守护所有人。",
+                "vi": "Ta sẽ bảo vệ tất cả mọi người.",
                 "zh-Hans": "我会守护所有人。",
                 "en": "I will protect everyone."
             }
@@ -181,6 +184,7 @@
                 "ru": "Я сдержу свое слово, ибо это моя единственная цель.",
                 "pt-br": "Vou manter minha palavra, porque esse é meu único objetivo.",
                 "zh-hans": "我会说到做到的，这是我唯一的价值。",
+                "vi": "Ta nói được làm được, đó là giá trị duy nhất của ta.",
                 "zh-Hans": "我会说到做到的，这是我唯一的价值。",
                 "en": "I will keep my word, for this is my sole purpose."
             }
@@ -232,6 +236,7 @@
                 "ru": "Во имя прекрасного будущего.",
                 "pt-br": "A um futuro esplêndido.",
                 "zh-hans": "为了繁花似锦的未来。",
+                "vi": "Vì một tương lai rực rỡ muôn hoa.",
                 "zh-Hans": "为了繁花似锦的未来。",
                 "en": "For a splendid future."
             }
@@ -323,6 +328,7 @@
                 "ru": "Расширение области!",
                 "pt-br": "Expansão de domínio!",
                 "zh-hans": "领域展开！",
+                "vi": "Triển khai lĩnh vực!",
                 "zh-Hans": "领域展开！",
                 "en": "Expand the domain!"
             }
@@ -374,6 +380,7 @@
                 "ru": "Удерживаем свои позиции!",
                 "pt-br": "Defenda sua posição!",
                 "zh-hans": "坚守阵地！",
+                "vi": "Giữ vững trận địa!",
                 "zh-Hans": "坚守阵地！",
                 "en": "Hold your position!"
             }
@@ -425,6 +432,7 @@
                 "ru": "Я буду защищать эту позицию!",
                 "pt-br": "Eu defenderei esta posição!",
                 "zh-hans": "这里由我来守护！",
+                "vi": "Nơi này để ta bảo vệ!",
                 "zh-Hans": "这里由我来守护！",
                 "en": "I will defend this position!"
             }
@@ -556,6 +564,7 @@
                 "ru": "Область импульса!",
                 "pt-br": "Domínio de pulso!",
                 "zh-hans": "脉冲领域！",
+                "vi": "Lĩnh vực xung kích!",
                 "zh-Hans": "脉冲领域！",
                 "en": "Pulse domain!"
             }
@@ -607,6 +616,7 @@
                 "ru": "Закону нужно подчиняться!",
                 "pt-br": "A lei deve ser obedecida!",
                 "zh-hans": "没有人可以肆意妄为！",
+                "vi": "Không ai được phép làm càn!",
                 "zh-Hans": "没有人可以肆意妄为！",
                 "en": "The law must be obeyed!"
             }
@@ -658,6 +668,7 @@
                 "ru": "Беру операцию под контроль!",
                 "pt-br": "Vou assumir o controle!",
                 "zh-hans": "我来掌控大局！",
+                "vi": "Ta sẽ kiểm soát cục diện!",
                 "zh-Hans": "我来掌控大局！",
                 "en": "I will take control!"
             }
@@ -789,6 +800,7 @@
                 "ru": "Ясно.",
                 "pt-br": "Entendido.",
                 "zh-hans": "解决了。",
+                "vi": "Giải quyết xong rồi.",
                 "zh-Hans": "解决了。",
                 "en": "Got it."
             }
@@ -840,6 +852,7 @@
                 "ru": "Отлично.",
                 "pt-br": "Bom.",
                 "zh-hans": "很好。",
+                "vi": "Rất tốt.",
                 "zh-Hans": "很好。",
                 "en": "Good."
             }
@@ -891,6 +904,7 @@
                 "ru": "Миссия выполнена.",
                 "pt-br": "Missão bem-sucedida.",
                 "zh-hans": "任务顺利。",
+                "vi": "Nhiệm vụ thuận lợi.",
                 "zh-Hans": "任务顺利。",
                 "en": "Mission successful."
             }
@@ -942,6 +956,7 @@
                 "ru": "Тебе это с рук не сойдет!",
                 "pt-br": "Você não vai se safar dessa!",
                 "zh-hans": "休想得逞！",
+                "vi": "Đừng hòng đạt được mục đích!",
                 "zh-Hans": "休想得逞！",
                 "en": "You won't get away with it!"
             }
@@ -993,6 +1008,7 @@
                 "ru": "Кто следующий?",
                 "pt-br": "Quem é o próximo?",
                 "zh-hans": "下一个是谁？",
+                "vi": "Người tiếp theo là ai?",
                 "zh-Hans": "下一个是谁？",
                 "en": "Who's next?"
             }
@@ -1044,6 +1060,7 @@
                 "ru": "Меры приняты.",
                 "pt-br": "Sanção aplicada.",
                 "zh-hans": "制裁完毕。",
+                "vi": "Trừng phạt hoàn tất.",
                 "zh-Hans": "制裁完毕。",
                 "en": "Sanction served."
             }
@@ -1655,6 +1672,7 @@
                 "ru": "Не волнуйтесь. Я вас защищу.",
                 "pt-br": "Não se preocupe. Protegerei você.",
                 "zh-hans": "别担心，我会保护你。",
+                "vi": "Đừng lo, ta sẽ bảo vệ ngươi.",
                 "zh-Hans": "别担心，我会保护你。",
                 "en": "Don't worry. I will protect you."
             }
@@ -1986,6 +2004,7 @@
                 "ru": "Я больше не проиграю.",
                 "pt-br": "Não vou falhar de novo.",
                 "zh-hans": "下一次，我不会再失败了。",
+                "vi": "Lần tới, ta sẽ không thất bại nữa.",
                 "zh-Hans": "下一次，我不会再失败了。",
                 "en": "I won't fail again."
             }
@@ -2071,6 +2090,7 @@
                 "ru": "Наконец-то получилось.",
                 "pt-br": "Finalmente consegui.",
                 "zh-hans": "我终于做到了。",
+                "vi": "Cuối cùng ta cũng làm được rồi.",
                 "zh-Hans": "我终于做到了。",
                 "en": "I've finally done it."
             }
@@ -2156,6 +2176,7 @@
                 "ru": "Выходите из зоны комфорта. Ошибаться — значит учиться.",
                 "pt-br": "Saia da sua zona de conforto. Falhar é aprender.",
                 "zh-hans": "不要驻足不前，失败本身，也是一种进步。",
+                "vi": "Đừng dừng bước chân, bản thân thất bại cũng là một bước tiến.",
                 "zh-Hans": "不要驻足不前，失败本身，也是一种进步。",
                 "en": "Get out of your comfort zone. To fail is to learn."
             }
@@ -2207,6 +2228,7 @@
                 "ru": "Вера будет вести меня до конца.",
                 "pt-br": "Minha fé me guiará até o fim.",
                 "zh-hans": "我的信念，必将贯彻到底。",
+                "vi": "Niềm tin của ta nhất định sẽ được quán triệt đến cùng.",
                 "zh-Hans": "我的信念，必将贯彻到底。",
                 "en": "My faith shall guide me to the end."
             }
@@ -3096,6 +3118,7 @@
                 "ru": "Всем подразделениям в атаку!",
                 "pt-br": "Todas as unidades, atacar!",
                 "zh-hans": "全员，进攻！",
+                "vi": "Tất cả, tấn công!",
                 "zh-Hans": "全员，进攻！",
                 "en": "Everyone, attack!"
             }
@@ -3130,6 +3153,7 @@
                 "ru": "Подождите!",
                 "pt-br": "Aguarde!",
                 "zh-hans": "等等！",
+                "vi": "Đợi đã!",
                 "zh-Hans": "等等！",
                 "en": "Wait!"
             }
@@ -3164,6 +3188,7 @@
                 "ru": "Всем подразделениям отступить!",
                 "pt-br": "Todas as unidades, recuar!",
                 "zh-hans": "全员，撤退！",
+                "vi": "Tất cả, rút lui!",
                 "zh-Hans": "全员，撤退！",
                 "en": "Everyone, retreat!"
             }
@@ -3198,6 +3223,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢。",
                 "en": "Thanks."
             }
@@ -3232,6 +3258,7 @@
                 "ru": "Неплохо.",
                 "pt-br": "Nada mal.",
                 "zh-hans": "还不错。",
+                "vi": "Cũng không tệ.",
                 "zh-Hans": "还不错。",
                 "en": "Not bad."
             }
@@ -3266,6 +3293,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是。",
+                "vi": "Đúng.",
                 "zh-Hans": "是。",
                 "en": "Yes."
             }
@@ -3300,6 +3328,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -3334,6 +3363,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -3368,6 +3398,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "嗯，你好。",
+                "vi": "Ừ, xin chào.",
                 "zh-Hans": "嗯，你好。",
                 "en": "Hello."
             }
@@ -4139,6 +4170,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -4219,6 +4251,7 @@
                 "ru": "Вроде годная вещица.",
                 "pt-br": "Isso parece útil.",
                 "zh-hans": "这把武器还不错。",
+                "vi": "Vũ khí này cũng không tệ.",
                 "zh-Hans": "这把武器还不错。",
                 "en": "This is a handy weapon."
             }

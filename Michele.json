@@ -2518,6 +2518,7 @@
                 "ru": "Предоставьте это мне!",
                 "pt-br": "Pode deixar comigo!",
                 "zh-hans": "这里就交给我吧！",
+                "vi": "Ở đây cứ giao cho ta!",
                 "zh-Hans": "这里就交给我吧！",
                 "en": "Leave it to me!"
             }
@@ -2615,6 +2616,7 @@
                 "ru": "Я наведу порядок в Стринове!",
                 "pt-br": "Defenderei a ordem de Strinova!",
                 "zh-hans": "卡丘世界的秩序，由我来维护！",
+                "vi": "Trật tự của thế giới Strinova, sẽ do ta duy trì!",
                 "zh-Hans": "卡丘世界的秩序，由我来维护！",
                 "en": "I will uphold the order of Strinova!"
             }
@@ -2712,6 +2714,7 @@
                 "ru": "Я бью без промаха!",
                 "pt-br": "Minha mira também é precisa!",
                 "zh-hans": "我的枪，也是很准的哟！",
+                "vi": "Súng của ta cũng chuẩn lắm đấy nhé!",
                 "zh-Hans": "我的枪，也是很准的哟！",
                 "en": "My aim is also accurate!"
             }
@@ -2809,6 +2812,7 @@
                 "ru": "Сражайся со мной, и справедливость будет за нами!",
                 "pt-br": "Lute comigo e a justiça será nossa!",
                 "zh-hans": "一起努力吧，正义永不缺席！",
+                "vi": "Cùng cố gắng nào, chính nghĩa sẽ không bao giờ vắng mặt!",
                 "zh-Hans": "一起努力吧，正义永不缺席！",
                 "en": "Let us work together. Justice will never be denied!"
             }
@@ -2906,6 +2910,7 @@
                 "ru": "Сохраняйте мир в Стринове!",
                 "pt-br": "Mantenha a paz em Strinova!",
                 "zh-hans": "守护卡丘世界的和平！",
+                "vi": "Bảo vệ hòa bình cho thế giới Strinova!",
                 "zh-Hans": "守护卡丘世界的和平！",
                 "en": "Maintain peace in Strinova!"
             }
@@ -3066,6 +3071,7 @@
                 "ru": "Не подведи меня, Лапкостраж!",
                 "pt-br": "Não me decepcione, Gatobot!",
                 "zh-hans": "喵喵卫士，全靠你了！",
+                "vi": "Vệ Sĩ Mèo, trông cậy vào ngươi đó!",
                 "zh-Hans": "喵喵卫士，全靠你了！",
                 "en": "Don't let me down, Pawtector!"
             }
@@ -3140,6 +3146,7 @@
                 "ru": "Теперь моя очередь защищать всех!",
                 "pt-br": "É minha vez de proteger todo mundo!",
                 "zh-hans": "这一次，轮到我来保护大家了！",
+                "vi": "Lần này, đến lượt ta bảo vệ mọi người!",
                 "zh-Hans": "这一次，轮到我来保护大家了！",
                 "en": "It's my turn to protect everyone!"
             }
@@ -3214,6 +3221,7 @@
                 "ru": "Лапкостраж на позиции!",
                 "pt-br": "Gatobot mobilizado!",
                 "zh-hans": "喵喵卫士，布防完毕！",
+                "vi": "Vệ Sĩ Mèo, đã dàn trận xong!",
                 "zh-Hans": "喵喵卫士，布防完毕！",
                 "en": "Pawtector deployed!"
             }
@@ -3414,6 +3422,7 @@
                 "ru": "Мегамяу, верши правосудие!",
                 "pt-br": "Toro-san, faça justiça!",
                 "zh-hans": "火力大喵！正义执行！",
+                "vi": "Mèo Hỏa Lực! Thực hiện chính nghĩa!",
                 "zh-Hans": "火力大喵！正义执行！",
                 "en": "Mighty Meow, execute justice!"
             }
@@ -3488,6 +3497,7 @@
                 "ru": "Мегамяу не простит вас!",
                 "pt-br": "Vai ter que se virar com o Toro-san!",
                 "zh-hans": "火力大喵是不会饶恕你们的！",
+                "vi": "Mèo Hỏa Lực sẽ không tha thứ cho các ngươi đâu!",
                 "zh-Hans": "火力大喵是不会饶恕你们的！",
                 "en": "Mighty Meow will not forgive you!"
             }
@@ -3562,6 +3572,7 @@
                 "ru": "Мегамяу, вперед!",
                 "pt-br": "Toro-san, vai lá!",
                 "zh-hans": "火力大喵，全线进击！",
+                "vi": "Mèo Hỏa Lực, toàn quân tiến công!",
                 "zh-Hans": "火力大喵，全线进击！",
                 "en": "Mighty Meow, advance!"
             }
@@ -3762,6 +3773,7 @@
                 "ru": "Готово!",
                 "pt-br": "Pronto!",
                 "zh-hans": "搞定啦！",
+                "vi": "Xử xong rồi!",
                 "zh-Hans": "搞定啦！",
                 "en": "Done!"
             }
@@ -3836,6 +3848,7 @@
                 "ru": "Я борюсь за справедливость!",
                 "pt-br": "Eu luto pela justiça!",
                 "zh-hans": "我可是为正义出击！",
+                "vi": "Ta chiến đấu vì chính nghĩa!",
                 "zh-Hans": "我可是为正义出击！",
                 "en": "I fight for justice!"
             }
@@ -3910,6 +3923,7 @@
                 "ru": "Все-таки мы находимся по разные стороны баррикад...",
                 "pt-br": "Afinal de contas, estamos em lados opostos...",
                 "zh-hans": "毕竟我们的立场不同呢……",
+                "vi": "Dù sao thì lập trường của chúng ta cũng khác nhau mà…",
                 "zh-Hans": "毕竟我们的立场不同呢……",
                 "en": "After all, we are on opposite sides..."
             }
@@ -3984,6 +3998,7 @@
                 "ru": "Вершите правосудие!",
                 "pt-br": "Faça justiça!",
                 "zh-hans": "正义执行！",
+                "vi": "Thực thi chính nghĩa!",
                 "zh-Hans": "正义执行！",
                 "en": "Execute justice!"
             }
@@ -4058,6 +4073,7 @@
                 "ru": "Я это сделаю!",
                 "pt-br": "Eu posso!",
                 "zh-hans": "我也是能做到的！",
+                "vi": "Ta cũng có thể làm được!",
                 "zh-Hans": "我也是能做到的！",
                 "en": "I can do it!"
             }
@@ -4132,6 +4148,7 @@
                 "ru": "Минус один. Отлично.",
                 "pt-br": "Um a menos. Boa.",
                 "zh-hans": "欧耶，干掉一个。",
+                "vi": "Tuyệt, hạ gục một tên rồi.",
                 "zh-Hans": "欧耶，干掉一个。",
                 "en": "One down. Nice."
             }
@@ -5088,6 +5105,7 @@
                 "ru": "Давай помогу!",
                 "pt-br": "Deixa eu resgatar você!",
                 "zh-hans": "我这就来救你！",
+                "vi": "Ta tới cứu ngươi đây",
                 "zh-Hans": "我这就来救你！",
                 "en": "I'm coming to help!"
             }
@@ -5603,6 +5621,7 @@
                 "ru": "Черт возьми... Как я могу проиграть?",
                 "pt-br": "Droga... Eu não deveria ter perdido!",
                 "zh-hans": "可恶……不该输的呀！",
+                "vi": "Đáng ghét... không nên thua thế này chứ!",
                 "zh-Hans": "可恶……不该输的呀！",
                 "en": "Damn it... I shouldn't have lost!"
             }
@@ -5872,6 +5891,7 @@
                 "ru": "Ух! Наконец-то победа!",
                 "pt-br": "Ufa! Finalmente a vitória!",
                 "zh-hans": "呼——总算是胜利啦！",
+                "vi": "Phù... cuối cùng cũng thắng rồi!",
                 "zh-Hans": "呼——总算是胜利啦！",
                 "en": "Phew! Victory at last!"
             }
@@ -6141,6 +6161,7 @@
                 "ru": "Надо было сражаться упорнее...",
                 "pt-br": "Se ao menos eu lutasse um pouco mais...",
                 "zh-hans": "如果我能再努力一点的话……",
+                "vi": "Nếu ta có thể nỗ lực thêm chút nữa...",
                 "zh-Hans": "如果我能再努力一点的话……",
                 "en": "If only I fought a bit harder..."
             }
@@ -6238,6 +6259,7 @@
                 "ru": "Пф-ф. У меня не было никаких сомнений!",
                 "pt-br": "Humph. Eu sabia que conseguiria!",
                 "zh-hans": "哼哼，果然我还是能做到的嘛！",
+                "vi": "Hừ hừ, quả nhiên ta vẫn làm được mà!",
                 "zh-Hans": "哼哼，果然我还是能做到的嘛！",
                 "en": "Humph. I knew I could do it!"
             }
@@ -7580,6 +7602,7 @@
                 "ru": "Пора нападать!",
                 "pt-br": "É hora de atacar!",
                 "zh-hans": "是时候进攻了！",
+                "vi": "Là lúc tấn công rồi",
                 "zh-Hans": "是时候进攻了！",
                 "en": "It's time to attack!"
             }
@@ -7637,6 +7660,7 @@
                 "ru": "Подожди.",
                 "pt-br": "Aguarde.",
                 "zh-hans": "先等一等。",
+                "vi": "Đợi một chút đã.",
                 "zh-Hans": "先等一等。",
                 "en": "Hold on."
             }
@@ -7694,6 +7718,7 @@
                 "ru": "Отступаем!",
                 "pt-br": "Retirada!",
                 "zh-hans": "撤退！",
+                "vi": "Rút lui!",
                 "zh-Hans": "撤退！",
                 "en": "Retreat!"
             }
@@ -7751,6 +7776,7 @@
                 "ru": "Ух ты! Спасибо!",
                 "pt-br": "Uau! Valeu!",
                 "zh-hans": "哇——谢谢！",
+                "vi": "Oa... cảm ơn nhé!",
                 "zh-Hans": "哇——谢谢！",
                 "en": "Wow! Thanks!"
             },
@@ -7811,6 +7837,7 @@
                 "ru": "Потрясающе!",
                 "pt-br": "Incrível!",
                 "zh-hans": "好厉害呀！",
+                "vi": "Thật lợi hại!",
                 "zh-Hans": "好厉害呀！",
                 "en": "Amazing!"
             }
@@ -7868,6 +7895,7 @@
                 "ru": "Ага!",
                 "pt-br": "Sim!",
                 "zh-hans": "嗯，是的！",
+                "vi": "Vâng, đúng vậy!",
                 "zh-Hans": "嗯，是的！",
                 "en": "Yep!"
             }
@@ -7925,6 +7953,7 @@
                 "ru": "Это вряд ли...",
                 "pt-br": "Acho que não...",
                 "zh-hans": "我觉得不行诶……",
+                "vi": "Ta thấy không ổn lắm",
                 "zh-Hans": "我觉得不行诶……",
                 "en": "I don't think so..."
             }
@@ -7982,6 +8011,7 @@
                 "ru": "Прошу прощения!",
                 "pt-br": "Sinto muito!",
                 "zh-hans": "对不起啦——",
+                "vi": "Xin lỗi nha...",
                 "zh-Hans": "对不起啦——",
                 "en": "Sorry!"
             }
@@ -8039,6 +8069,7 @@
                 "ru": "Привет!",
                 "pt-br": "Olá! Como posso ajudar hoje?",
                 "zh-hans": "你好呀！",
+                "vi": "Xin chào!",
                 "zh-Hans": "你好呀！",
                 "en": "Hello!"
             }
@@ -9247,6 +9278,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘~",
+                "vi": "Strinova~",
                 "zh-Hans": "卡拉彼丘~",
                 "en": "Strinova~"
             }
@@ -9327,6 +9359,7 @@
                 "ru": "Вот так!",
                 "pt-br": "É isso aí!",
                 "zh-hans": "就是它了！",
+                "vi": "Chính là nó!",
                 "zh-Hans": "就是它了！",
                 "en": "That's it!"
             }

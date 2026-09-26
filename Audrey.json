@@ -2399,6 +2399,7 @@
                 "ru": "Пуля — лучший переговорщик на поле боя!",
                 "pt-br": "O melhor negociador no campo de batalha é uma bala!",
                 "zh-hans": "战场上的谈判，不就是靠子弹嘛！",
+                "vi": "Đàm phán trên chiến trường chẳng phải dựa vào đạn sao!",
                 "zh-Hans": "战场上的谈判，不就是靠子弹嘛！",
                 "en": "The best battlefield negotiator is a bullet!"
             }
@@ -2477,6 +2478,7 @@
                 "ru": "Ваш запрос получен.",
                 "pt-br": "Recebi o seu pedido.",
                 "zh-hans": "你的委托，我收到了。",
+                "vi": "Ủy thác của ngươi, ta nhận được rồi.",
                 "zh-Hans": "你的委托，我收到了。",
                 "en": "I have received your request."
             }
@@ -2555,6 +2557,7 @@
                 "ru": "В чем дело? Не видели меня при полном параде?",
                 "pt-br": "Qual é o problema? Você nunca me viu toda arrumada?",
                 "zh-hans": "怎么，没见过我盛装出席吗？",
+                "vi": "Sao thế, chưa thấy ta diện kiến trang trọng thế này à?",
                 "zh-Hans": "怎么，没见过我盛装出席吗？",
                 "en": "What's the matter? You've never seen me all dressed up?"
             }
@@ -2634,6 +2637,7 @@
                 "ru": "Даже в бою нужно сохранять стиль!",
                 "pt-br": "Mesmo em uma batalha, é preciso manter o estilo!",
                 "zh-hans": "战斗也是要保持格调的！",
+                "vi": "Chiến đấu cũng phải giữ phong thái chứ!",
                 "zh-Hans": "战斗也是要保持格调的！",
                 "en": "Even in battle, one must maintain style!"
             }
@@ -2713,6 +2717,7 @@
                 "ru": "Раз уж ты здесь, постарайся добиться славы!",
                 "pt-br": "Já que você está aqui, mire na glória!",
                 "zh-hans": "既然来了,那就取得荣耀吧！",
+                "vi": "Đã đến rồi thì hãy giành lấy vinh quang!",
                 "zh-Hans": "既然来了,那就取得荣耀吧！",
                 "en": "Since you're here, try to achieve glory!"
             }
@@ -2837,6 +2842,7 @@
                 "ru": "Тебе не уйти от моей пушки.",
                 "pt-br": "Você não pode escapar da minha arma.",
                 "zh-hans": "你可逃不出我的扫射范围。",
+                "vi": "Ngươi không thoát khỏi phạm vi xả súng của ta đâu.",
                 "zh-Hans": "你可逃不出我的扫射范围。",
                 "en": "You can't escape my gun."
             }
@@ -2893,6 +2899,7 @@
                 "ru": "Отведай мои пули на вкус!",
                 "pt-br": "Chupa essa bala!",
                 "zh-hans": "尝尝子弹的味道！",
+                "vi": "Nếm mùi đạn lạc này đi!",
                 "zh-Hans": "尝尝子弹的味道！",
                 "en": "Taste my bullets!"
             }
@@ -2949,6 +2956,7 @@
                 "ru": "Прочь с дороги!",
                 "pt-br": "Sai da frente!",
                 "zh-hans": "给我闪开！",
+                "vi": "Tránh ra cho ta!",
                 "zh-Hans": "给我闪开！",
                 "en": "Get out of my way!"
             }
@@ -3095,6 +3103,7 @@
                 "ru": "Слушайте сюда: никто не пройдет!",
                 "pt-br": "Atenção. Ninguém passará!",
                 "zh-hans": "听好了，此路不通！",
+                "vi": "Nghe cho kỹ đây, đường này cấm đi!",
                 "zh-Hans": "听好了，此路不通！",
                 "en": "Listen up: None shall pass!"
             }
@@ -3151,6 +3160,7 @@
                 "ru": "Цвети пышным цветом!",
                 "pt-br": "Floresça!",
                 "zh-hans": "极致盛放！",
+                "vi": "Nở rộ rực rỡ!",
                 "zh-Hans": "极致盛放！",
                 "en": "Bloom brilliantly!"
             }
@@ -3207,6 +3217,7 @@
                 "ru": "От пламени не сбежать!",
                 "pt-br": "Você não vai escapar das chamas!",
                 "zh-hans": "别想逃出这片火海！",
+                "vi": "Đừng hòng thoát khỏi biển lửa này!",
                 "zh-Hans": "别想逃出这片火海！",
                 "en": "You will not escape the flames!"
             }
@@ -3354,6 +3365,7 @@
                 "ru": "Запросто.",
                 "pt-br": "Muito fácil.",
                 "zh-hans": "没什么难度嘛。",
+                "vi": "Chẳng có gì khó khăn cả.",
                 "zh-Hans": "没什么难度嘛。",
                 "en": "A piece of cake."
             }
@@ -3410,6 +3422,7 @@
                 "ru": "И это все, что ты можешь?",
                 "pt-br": "Isso é tudo o que você sabe fazer?",
                 "zh-hans": "不过如此。",
+                "vi": "Chỉ có vậy thôi sao.",
                 "zh-Hans": "不过如此。",
                 "en": "Is that all you've got?"
             }
@@ -3466,6 +3479,7 @@
                 "ru": "Ну и как мои пули на вкус?",
                 "pt-br": "O que achou das minhas balas?",
                 "zh-hans": "子弹的味道怎么样？",
+                "vi": "Mùi vị đạn thế nào?",
                 "zh-Hans": "子弹的味道怎么样？",
                 "en": "How do my bullets taste?"
             }
@@ -3522,6 +3536,7 @@
                 "ru": "Все знают, что я выиграю, не так ли?",
                 "pt-br": "Você sabe que eu vou ganhar, não sabe?",
                 "zh-hans": "我可是有绝对胜算的哦。",
+                "vi": "Ta đã nắm chắc phần thắng.",
                 "zh-Hans": "我可是有绝对胜算的哦。",
                 "en": "You know I'll win, don't you?"
             }
@@ -3578,6 +3593,7 @@
                 "ru": "Ты мне в подметки не годишься!",
                 "pt-br": "Você não pode comigo!",
                 "zh-hans": "你不是我的对手。",
+                "vi": "Ngươi không phải đối thủ của ta.",
                 "zh-Hans": "你不是我的对手。",
                 "en": "You are no match for me."
             }
@@ -3634,6 +3650,7 @@
                 "ru": "Что за хрупкость!",
                 "pt-br": "Tão frágil!",
                 "zh-hans": "不堪一击！",
+                "vi": "Không chịu nổi một đòn!",
                 "zh-Hans": "不堪一击！",
                 "en": "So fragile!"
             }
@@ -4320,6 +4337,7 @@
                 "ru": "Не забывай, кто тебя спас.",
                 "pt-br": "Eu salvei você. Não se esqueça disso.",
                 "zh-hans": "可别忘了哦，是我救了你。",
+                "vi": "Đừng quên đấy nhé, là ta đã cứu ngươi.",
                 "zh-Hans": "可别忘了哦，是我救了你。",
                 "en": "I've saved you. Don't you forget it."
             }
@@ -4691,6 +4709,7 @@
                 "ru": "Погоди. В следующий раз я не проиграю.",
                 "pt-br": "Espere e verá. Não vou perder na próxima.",
                 "zh-hans": "做好觉悟吧，下次我可不会再输了。",
+                "vi": "Giác ngộ đi, lần sau ta sẽ không thua nữa đâu.",
                 "zh-Hans": "做好觉悟吧，下次我可不会再输了。",
                 "en": "Just you wait. I won't lose next time."
             }
@@ -4906,6 +4925,7 @@
                 "ru": "Победа, конечно же.",
                 "pt-br": "A vitória é certa.",
                 "zh-hans": "胜利？理所当然的事情而已。",
+                "vi": "Chiến thắng? Là chuyện đương nhiên thôi.",
                 "zh-Hans": "胜利？理所当然的事情而已。",
                 "en": "Victory is only natural."
             }
@@ -5121,6 +5141,7 @@
                 "ru": "Жаль.",
                 "pt-br": "Lamentável.",
                 "zh-hans": "算是有点遗憾吧。",
+                "vi": "Coi như là một chút đáng tiếc vậy.",
                 "zh-Hans": "算是有点遗憾吧。",
                 "en": "Regrettable."
             }
@@ -5200,6 +5221,7 @@
                 "ru": "Видали, как я могу?",
                 "pt-br": "Você testemunhou minha força?",
                 "zh-hans": "见识到我的实力了吗？",
+                "vi": "Đã thấy thực lực ta chưa?",
                 "zh-Hans": "见识到我的实力了吗？",
                 "en": "Have you witnessed my strength?"
             }
@@ -6352,6 +6374,7 @@
                 "ru": "Быстро атакуем!",
                 "pt-br": "Ataque Total!",
                 "zh-hans": "全速进攻！",
+                "vi": "Toàn lực tấn công!",
                 "zh-Hans": "全速进攻！",
                 "en": "Full attack!"
             }
@@ -6408,6 +6431,7 @@
                 "ru": "Действовать по обстановке!",
                 "pt-br": "Aja de acordo!",
                 "zh-hans": "见机行事！",
+                "vi": "Tùy cơ ứng biến!",
                 "zh-Hans": "见机行事！",
                 "en": "Act accordingly!"
             }
@@ -6464,6 +6488,7 @@
                 "ru": "Отступаем.",
                 "pt-br": "Retirada.",
                 "zh-hans": "撤退。",
+                "vi": "Rút lui.",
                 "zh-Hans": "撤退。",
                 "en": "Retreat."
             }
@@ -6520,6 +6545,7 @@
                 "ru": "Спасибо!",
                 "pt-br": "Valeu!",
                 "zh-hans": "谢谢你！",
+                "vi": "Cảm ơn!",
                 "zh-Hans": "谢谢你！",
                 "en": "Thank you!"
             }
@@ -6576,6 +6602,7 @@
                 "ru": "Отлично!",
                 "pt-br": "Muito bem!",
                 "zh-hans": "表现不错！",
+                "vi": "Thể hiện tốt đấy!",
                 "zh-Hans": "表现不错！",
                 "en": "Well done!"
             }
@@ -6632,6 +6659,7 @@
                 "ru": "Хорошо.",
                 "pt-br": "Certo.",
                 "zh-hans": "好的。",
+                "vi": "Được.",
                 "zh-Hans": "好的。",
                 "en": "Okay."
             }
@@ -6688,6 +6716,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不可以。",
+                "vi": "Không được.",
                 "zh-Hans": "不可以。",
                 "en": "No."
             }
@@ -6744,6 +6773,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉了。",
+                "vi": "Xin lỗi nhé.",
                 "zh-Hans": "抱歉了。",
                 "en": "Sorry."
             }
@@ -6800,6 +6830,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好。",
                 "en": "Hello."
             }
@@ -7684,6 +7715,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -7764,6 +7796,7 @@
                 "ru": "У вас отличный вкус.",
                 "pt-br": "Você tem um gosto refinado.",
                 "zh-hans": "你的品位，还算不错。",
+                "vi": "Phẩm vị này, cũng được đấy.",
                 "zh-Hans": "你的品位，还算不错。",
                 "en": "You have fine taste."
             }

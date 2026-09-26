@@ -1297,6 +1297,102 @@
             }
         }
     },
+    "22107522": {
+        "id": 22107522,
+        "title": {},
+        "path": "Vox_Maddelena_700",
+        "file": {
+            "cn": "Vox_Maddelena_700.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22107523": {
+        "id": 22107523,
+        "title": {},
+        "path": "Vox_Maddelena_701",
+        "file": {
+            "cn": "Vox_Maddelena_701.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22107524": {
+        "id": 22107524,
+        "title": {},
+        "path": "Vox_Maddelena_702",
+        "file": {
+            "cn": "Vox_Maddelena_702.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22107525": {
+        "id": 22107525,
+        "title": {},
+        "path": "Vox_Maddelena_703",
+        "file": {
+            "cn": "Vox_Maddelena_703.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22107526": {
+        "id": 22107526,
+        "title": {},
+        "path": "Vox_Maddelena_704",
+        "file": {
+            "cn": "Vox_Maddelena_704.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22107527": {
+        "id": 22107527,
+        "title": {},
+        "path": "Vox_Maddelena_705",
+        "file": {
+            "cn": "Vox_Maddelena_705.wav",
+            "ja": "",
+            "en": ""
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22107066": {
         "id": 22107066,
         "title": {
@@ -1326,6 +1422,7 @@
                 "ru": "Моя очередь!",
                 "pt-br": "É a minha vez!",
                 "zh-hans": "轮到我出场啦！",
+                "vi": "Đến lượt ta ra trận rồi!",
                 "zh-Hans": "轮到我出场啦！",
                 "en": "It's my turn!"
             }
@@ -1405,6 +1502,7 @@
                 "ru": "Готовность — мое второе имя. Давайте начнем!",
                 "pt-br": "Estou esperando há muito tempo, vamos começar!",
                 "zh-hans": "嗯，我早就准备好了，开始吧！",
+                "vi": "Vâng, ta chuẩn bị xong từ lâu rồi, bắt đầu thôi!",
                 "zh-Hans": "嗯，我早就准备好了，开始吧！",
                 "en": "Yep, I'm ready. Let's go!"
             }
@@ -1485,6 +1583,7 @@
                 "ru": "Надеюсь, все хорошо!",
                 "pt-br": "Espero que tudo corra bem!",
                 "zh-hans": "如果一切顺利就好啦！",
+                "vi": "Nếu mọi chuyện suôn sẻ thì tốt quá!",
                 "zh-Hans": "如果一切顺利就好啦！",
                 "en": "I hope everything goes well!"
             }
@@ -1565,6 +1664,7 @@
                 "ru": "Вперед, G28!",
                 "pt-br": "Vamos lá, G28!",
                 "zh-hans": "G28，我们上吧！",
+                "vi": "G28, chúng ta lên thôi!",
                 "zh-Hans": "G28，我们上吧！",
                 "en": "Let's go, G28!"
             }
@@ -1645,6 +1745,7 @@
                 "ru": "Фух, давайте начнем!",
                 "pt-br": "Eita, vamos começar!",
                 "zh-hans": "呼——开始吧！",
+                "vi": "Hừ--bắt đầu nào!",
                 "zh-Hans": "呼——开始吧！",
                 "en": "Phew, let's get started!"
             }
@@ -1771,6 +1872,7 @@
                 "ru": "Да это чистое искусство!",
                 "pt-br": "Isso é o que chamo de um golpe de arte!",
                 "zh-hans": "这才叫艺术感！",
+                "vi": "Thế này mới gọi là tính nghệ thuật!",
                 "zh-Hans": "这才叫艺术感！",
                 "en": "This is how you make art!"
             }
@@ -1828,6 +1930,7 @@
                 "ru": "Смотри и учись. Вот как надо рисовать!",
                 "pt-br": "Observe e aprenda. É assim que se pinta!",
                 "zh-hans": "学着点，这才叫绘画！",
+                "vi": "Học đi, thế này mới gọi là hội họa!",
                 "zh-Hans": "学着点，这才叫绘画！",
                 "en": "Watch and learn. This is how you paint!"
             }
@@ -1885,6 +1988,7 @@
                 "ru": "Что бы еще нарисовать?",
                 "pt-br": "O que mais devo pintar?",
                 "zh-hans": "还要再画些什么呢？",
+                "vi": "Nên vẽ thêm gì nữa nhỉ?",
                 "zh-Hans": "还要再画些什么呢？",
                 "en": "What else should I paint?"
             }
@@ -2034,6 +2138,7 @@
                 "ru": "Цветными пузырями — огонь!",
                 "pt-br": "Bolhas de tinta, fogo!",
                 "zh-hans": "颜料泡泡，发射吧！",
+                "vi": "Bong Bóng Sắc Màu, bắn thôi!",
                 "zh-Hans": "颜料泡泡，发射吧！",
                 "en": "Paint bubbles, fire!"
             }
@@ -2091,6 +2196,7 @@
                 "ru": "Ба-бах! Краска сейчас взорвется!",
                 "pt-br": "Pop-pop, a tinta vai explodir!",
                 "zh-hans": "颜料泡泡要爆炸了哟！",
+                "vi": "Bong Bóng Sắc Màu sắp nổ rồi!",
                 "zh-Hans": "颜料泡泡要爆炸了哟！",
                 "en": "Pop-pop, the paint's gonna blow!"
             }
@@ -2148,6 +2254,7 @@
                 "ru": "Больше я не буду сдерживаться!",
                 "pt-br": "Não vou mais me segurar!",
                 "zh-hans": "我可要认真了哦！",
+                "vi": "Ta nghiêm túc đấy nhé!",
                 "zh-Hans": "我可要认真了哦！",
                 "en": "I won't hold back anymore!"
             }
@@ -2297,6 +2404,7 @@
                 "ru": "Ага, стоило расслабиться!",
                 "pt-br": "Você baixou a guarda, é!",
                 "zh-hans": "你大意了哦！",
+                "vi": "Ngươi chủ quan quá rồi đó!",
                 "zh-Hans": "你大意了哦！",
                 "en": "You've been careless!"
             }
@@ -2354,6 +2462,7 @@
                 "ru": "Попался!",
                 "pt-br": "Peguei você!",
                 "zh-hans": "击败你啦！",
+                "vi": "Đánh bại ngươi rồi!",
                 "zh-Hans": "击败你啦！",
                 "en": "Got you!"
             }
@@ -2411,6 +2520,7 @@
                 "ru": "Великолепно! Точно в цель!",
                 "pt-br": "Excelente! Na mosca!",
                 "zh-hans": "好诶！打中了！",
+                "vi": "Hay quá! Trúng rồi!",
                 "zh-Hans": "好诶！打中了！",
                 "en": "Great! That's a hit!"
             }
@@ -2468,6 +2578,7 @@
                 "ru": "Один готов! Наконец-то!",
                 "pt-br": "Finalmente consegui!",
                 "zh-hans": "终于打倒敌人了！",
+                "vi": "Cuối cùng cũng hạ được kẻ địch!",
                 "zh-Hans": "终于打倒敌人了！",
                 "en": "I finally got one!"
             }
@@ -2525,6 +2636,7 @@
                 "ru": "Получилось!",
                 "pt-br": "Eu consegui!",
                 "zh-hans": "我做到了耶。",
+                "vi": "Ta làm được rồi!",
                 "zh-Hans": "我做到了耶。",
                 "en": "I did it!"
             }
@@ -2582,6 +2694,7 @@
                 "ru": "А ты выглядишь не очень внушительно, да?",
                 "pt-br": "Você não parece tão forte, hein?",
                 "zh-hans": "你看起来不太强呀。",
+                "vi": "Trông ngươi không mạnh lắm nhỉ.",
                 "zh-Hans": "你看起来不太强呀。",
                 "en": "You're not so tough."
             }
@@ -3283,6 +3396,7 @@
                 "ru": "Давай помогу!",
                 "pt-br": "Deixa eu resgatar você!",
                 "zh-hans": "我这就来帮你！",
+                "vi": "Ta tới giúp ngươi đây!",
                 "zh-Hans": "我这就来帮你！",
                 "en": "I'm coming!"
             }
@@ -3662,6 +3776,7 @@
                 "ru": "Я ведь выложилась на все сто...",
                 "pt-br": "Eu dei o meu melhor, sabe...",
                 "zh-hans": "人家已经很努力了呢……",
+                "vi": "Người ta đã rất cố gắng rồi mà...",
                 "zh-Hans": "人家已经很努力了呢……",
                 "en": "I tried my best..."
             }
@@ -3880,6 +3995,7 @@
                 "ru": "Ух ты! Мы победили!",
                 "pt-br": "Eba! Ganhamos!",
                 "zh-hans": "太棒啦！赢啦！",
+                "vi": "Tuyệt quá! Thắng rồi!",
                 "zh-Hans": "太棒啦！赢啦！",
                 "en": "Yay! We won!"
             }
@@ -4098,6 +4214,7 @@
                 "ru": "Ничего страшного, ребят!\nДожмем их завтра!",
                 "pt-br": "Está tudo bem, pessoal!\nNós os pegaremos amanhã!",
                 "zh-hans": "大家，别难过了嘛！\n明天我们一定会扳回胜局的！",
+                "vi": "Mọi người đừng buồn mà!\nNgày mai chúng ta nhất định sẽ gỡ lại thôi!",
                 "zh-Hans": "大家，别难过了嘛！\n明天我们一定会扳回胜局的！",
                 "en": "It's alright, everyone!\nWe'll get 'em tomorrow!"
             }
@@ -4178,6 +4295,7 @@
                 "ru": "О, как мило... Ух! Когда прет, меня не удержать!",
                 "pt-br": "Isso é adorável... não dá para parar quando a inspiração bate!",
                 "zh-hans": "好哎……哎呀——，灵感来了完全停不下来呢！",
+                "vi": "Hay quá... Ái chà, cảm hứng đến là không dừng lại được luôn!",
                 "zh-Hans": "好哎……哎呀——，灵感来了完全停不下来呢！",
                 "en": "Okay... When inspiration strikes, one must answer!"
             }
@@ -5516,7 +5634,8 @@
                 "de": "Hallo.",
                 "ru": "Привет.",
                 "pt-br": "Olá.",
-                "zh-hans": "你好呀。"
+                "zh-hans": "你好呀。",
+                "vi": "Xin chào nha."
             }
         }
     },
@@ -6293,6 +6412,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -6373,6 +6493,7 @@
                 "ru": "Может, это оружие сгодится?",
                 "pt-br": "Será que essa arma vai resolver o problema?",
                 "zh-hans": "选择这个武器就可以了吗？",
+                "vi": "Chọn vũ khí này được chứ?",
                 "zh-Hans": "选择这个武器就可以了吗？",
                 "en": "Will this weapon do the trick?"
             }

@@ -21,7 +21,8 @@
                 "de": "Die Bösen sind es nicht wert, über mich zu urteilen.",
                 "ru": "У грешников нет права меня судить.",
                 "pt-br": "Os ímpios não são dignos de me julgar.",
-                "zh-hans": "恶人？他们没有评价我的资格。"
+                "zh-hans": "恶人？他们没有评价我的资格。",
+                "vi": "Kẻ ác? Chúng không có tư cách để đánh giá ta."
             }
         }
     },
@@ -47,7 +48,8 @@
                 "de": "Der Tod lauert in den Schatten.",
                 "ru": "Смерть поджидает в тенях.",
                 "pt-br": "A morte espreita nas sombras.",
-                "zh-hans": "死亡，潜伏于暗影之中。"
+                "zh-hans": "死亡，潜伏于暗影之中。",
+                "vi": "Cái chết, luôn ẩn nấp trong bóng tối."
             }
         }
     },
@@ -73,7 +75,8 @@
                 "de": "Die Hülle ist zerbrochen und die Seele treibt ziellos umher.",
                 "ru": "Оболочка разрушена. Душа обречена на бесцельные скитания.",
                 "pt-br": "A casca se quebra, e a alma vagueia sem rumo.",
-                "zh-hans": "躯壳损毁殆尽，灵魂漂泊无依。"
+                "zh-hans": "躯壳损毁殆尽，灵魂漂泊无依。",
+                "vi": "Thân xác hư hao cạn kiệt, linh hồn phiêu dạt không nơi nương tựa."
             }
         }
     },
@@ -99,7 +102,8 @@
                 "de": "Möge dieses Blutbad meine Heiterkeit noch steigern.",
                 "ru": "Качественная резня поднимает мне настроение.",
                 "pt-br": "Deixe esse banho de sangue alimentar minha alegria.",
-                "zh-hans": "希望这是场能让我兴奋的杀戮。"
+                "zh-hans": "希望这是场能让我兴奋的杀戮。",
+                "vi": "Mong đây là một cuộc tàn sát khiến ta hưng phấn."
             }
         }
     },
@@ -125,7 +129,8 @@
                 "de": "Ich werde diese zitternden Seelen ernten.",
                 "ru": "Эти трепещущие в ужасе души — моя жатва.",
                 "pt-br": "Colherei essas almas trêmulas.",
-                "zh-hans": "我将收割那些颤抖的灵魂。"
+                "zh-hans": "我将收割那些颤抖的灵魂。",
+                "vi": "Ta sẽ gặt hái những linh hồn đang run rẩy."
             }
         }
     },
@@ -168,7 +173,8 @@
                 "de": "Hier kommt der Tod!",
                 "ru": "Твой час пробил!",
                 "pt-br": "Aqui vem a morte!",
-                "zh-hans": "死神来了！"
+                "zh-hans": "死神来了！",
+                "vi": "Tử thần đến đây!"
             }
         }
     },
@@ -194,7 +200,8 @@
                 "de": "Gib deine Seele auf!",
                 "ru": "Попрощайся со своей душой!",
                 "pt-br": "Entregue sua alma!",
-                "zh-hans": "灵魂收割！"
+                "zh-hans": "灵魂收割！",
+                "vi": "Gặt hái linh hồn!"
             }
         }
     },
@@ -220,7 +227,8 @@
                 "de": "Die Unterwelt ruft.",
                 "ru": "Внемли зову преисподней.",
                 "pt-br": "O submundo chama.",
-                "zh-hans": "幽冥在召唤。"
+                "zh-hans": "幽冥在召唤。",
+                "vi": "U minh đang triệu hồi."
             }
         }
     },
@@ -280,7 +288,8 @@
                 "de": "Eure Seelen gehören mir!",
                 "ru": "Теперь ваши души принадлежат мне!",
                 "pt-br": "Suas almas são minhas!",
-                "zh-hans": "你们的灵魂，归我了！"
+                "zh-hans": "你们的灵魂，归我了！",
+                "vi": "Linh hồn của các ngươi thuộc về ta!"
             }
         }
     },
@@ -306,7 +315,8 @@
                 "de": "Der Schatten des Todes umhüllt alle!",
                 "ru": "И поглотит все сущее тень смерти!",
                 "pt-br": "A sombra da morte envolve tudo!",
-                "zh-hans": "死亡的阴影，笼罩大地！"
+                "zh-hans": "死亡的阴影，笼罩大地！",
+                "vi": "Bóng tối tử thần, bao trùm mặt đất!"
             }
         }
     },
@@ -332,7 +342,8 @@
                 "de": "Ich hab dich! Hier beginnt dein Ende!",
                 "ru": "Я тебя нашла! Прощайся с жизнью!",
                 "pt-br": "Encontrei você! É aqui que seu fim começa!",
-                "zh-hans": "找到你了！猜猜，我在哪？"
+                "zh-hans": "找到你了！猜猜，我在哪？",
+                "vi": "Tìm thấy ngươi rồi! Đoán xem, ta đang ở đâu?"
             }
         }
     },
@@ -392,7 +403,8 @@
                 "de": "Seele, komm zu mir.",
                 "ru": "Иди в мои объятия, душа.",
                 "pt-br": "Alma, venha até mim.",
-                "zh-hans": "灵魂，来我这里。"
+                "zh-hans": "灵魂，来我这里。",
+                "vi": "Linh hồn, hãy đến với ta."
             }
         }
     },
@@ -418,7 +430,8 @@
                 "de": "Es tut nur ein bisschen weh.",
                 "ru": "Миг боли будет кратким.",
                 "pt-br": "Só vai doer um pouco.",
-                "zh-hans": "只会疼一下。"
+                "zh-hans": "只会疼一下。",
+                "vi": "Chỉ đau một chút thôi."
             }
         }
     },
@@ -444,7 +457,8 @@
                 "de": "Es gibt kein Entkommen.",
                 "ru": "Тебе не спастись.",
                 "pt-br": "Não há escapatória.",
-                "zh-hans": "你逃不了的。"
+                "zh-hans": "你逃不了的。",
+                "vi": "Ngươi không thoát được đâu."
             }
         }
     },
@@ -470,7 +484,8 @@
                 "de": "Was geht dir durch den Kopf, wenn der Tod naht?",
                 "ru": "О чем ты думаешь в последние минуты своей жалкой жизни?",
                 "pt-br": "O que se passa na sua mente enquanto a morte se aproxima?",
-                "zh-hans": "死亡降临时，你在想什么？"
+                "zh-hans": "死亡降临时，你在想什么？",
+                "vi": "Khi cái chết giáng xuống, ngươi đang nghĩ gì?"
             }
         }
     },
@@ -496,7 +511,8 @@
                 "de": "Deine Seele ist schwach.",
                 "ru": "Твоя душа слаба.",
                 "pt-br": "Sua alma é fraca.",
-                "zh-hans": "你的灵魂太软弱了。"
+                "zh-hans": "你的灵魂太软弱了。",
+                "vi": "Linh hồn của ngươi quá yếu đuối."
             }
         }
     },
@@ -522,7 +538,8 @@
                 "de": "Bettel, so viel du willst. Ich werde keine Gnade zeigen.",
                 "ru": "Умоляй сколько угодно. Милосердия от меня не жди.",
                 "pt-br": "Implore o quanto quiser. Não terei piedade.",
-                "zh-hans": "祈求仁慈？不可能。"
+                "zh-hans": "祈求仁慈？不可能。",
+                "vi": "Cầu xin lòng thương? Không thể."
             }
         }
     },
@@ -786,7 +803,8 @@
                 "de": "Deine Zeit wird noch kommen.",
                 "ru": "Твое время еще не пришло.",
                 "pt-br": "Sua hora ainda vai chegar.",
-                "zh-hans": "还不到时候。"
+                "zh-hans": "还不到时候。",
+                "vi": "Vẫn chưa đến lúc."
             }
         }
     },
@@ -932,7 +950,8 @@
                 "de": "Lass sie noch ein bisschen zappeln.",
                 "ru": "Пусть еще немного помучаются.",
                 "pt-br": "Deixe-os lutar mais um pouco.",
-                "zh-hans": "让他们再苟活一阵。"
+                "zh-hans": "让他们再苟活一阵。",
+                "vi": "Cho chúng sống dật dờ thêm một lát nữa vậy."
             }
         }
     },
@@ -992,7 +1011,8 @@
                 "de": "So schlecht in Form.",
                 "ru": "Какое жалкое зрелище.",
                 "pt-br": "Péssimas condições.",
-                "zh-hans": "它们状态真差。"
+                "zh-hans": "它们状态真差。",
+                "vi": "Trạng thái của chúng tệ thật đấy."
             }
         }
     },
@@ -1052,7 +1072,8 @@
                 "de": "Ich hatte meinen Spaß, kein Grund zur Reue.",
                 "ru": "К чему сожалеть? Мне было весело.",
                 "pt-br": "Eu me diverti, não há por que se arrepender.",
-                "zh-hans": "我很尽兴，所有人无需自责。"
+                "zh-hans": "我很尽兴，所有人无需自责。",
+                "vi": "Ta rất hào hứng, mọi người không cần tự trách."
             }
         }
     },
@@ -1078,7 +1099,8 @@
                 "de": "Sie sind dem Tode geweiht!",
                 "ru": "Им суждено покориться смерти!",
                 "pt-br": "Seu destino é se submeter à morte!",
-                "zh-hans": "他们的宿命，就是臣服于死亡！"
+                "zh-hans": "他们的宿命，就是臣服于死亡！",
+                "vi": "Số mệnh của chúng, chính là phục tùng cái chết!"
             }
         }
     },
@@ -1679,7 +1701,8 @@
                 "de": "Auf in den Kampf!",
                 "ru": "Пора атаковать.",
                 "pt-br": "Vamos atacar.",
-                "zh-hans": "一起进攻。"
+                "zh-hans": "一起进攻。",
+                "vi": "Cùng tấn công."
             }
         }
     },
@@ -1705,7 +1728,8 @@
                 "de": "Warte auf mein Zeichen.",
                 "ru": "Жди моего сигнала.",
                 "pt-br": "Aguarde meu sinal.",
-                "zh-hans": "听我指挥，等待时机。"
+                "zh-hans": "听我指挥，等待时机。",
+                "vi": "Nghe lệnh của ta, chờ đợi thời cơ."
             }
         }
     },
@@ -1731,7 +1755,8 @@
                 "de": "Rückzug.",
                 "ru": "Отступаем.",
                 "pt-br": "Retirada.",
-                "zh-hans": "全体撤退。"
+                "zh-hans": "全体撤退。",
+                "vi": "Toàn quân rút lui."
             }
         }
     },
@@ -1757,7 +1782,8 @@
                 "de": "Danke.",
                 "ru": "Благодарю.",
                 "pt-br": "Valeu.",
-                "zh-hans": "嗯，谢了。"
+                "zh-hans": "嗯，谢了。",
+                "vi": "Ừm, cảm ơn."
             }
         }
     },
@@ -1783,7 +1809,8 @@
                 "de": "Nicht schlecht.",
                 "ru": "Неплохо.",
                 "pt-br": "Nada mal.",
-                "zh-hans": "还不错。"
+                "zh-hans": "还不错。",
+                "vi": "Cũng không tệ."
             }
         }
     },
@@ -1809,7 +1836,8 @@
                 "de": "Alles klar.",
                 "ru": "Хорошо.",
                 "pt-br": "Tudo bem.",
-                "zh-hans": "行。"
+                "zh-hans": "行。",
+                "vi": "Được."
             }
         }
     },
@@ -1835,7 +1863,8 @@
                 "de": "Denk nicht mal daran.",
                 "ru": "И думать забудь.",
                 "pt-br": "Nem pense nisso.",
-                "zh-hans": "想都别想。"
+                "zh-hans": "想都别想。",
+                "vi": "Đừng có mơ."
             }
         }
     },
@@ -1861,7 +1890,8 @@
                 "de": "Wenn’s dir dann besser geht – sorry.",
                 "ru": "Извини. Теперь тебе стало легче?",
                 "pt-br": "Se te faz se sentir melhor, desculpe.",
-                "zh-hans": "抱歉，如果这是你想要的话。"
+                "zh-hans": "抱歉，如果这是你想要的话。",
+                "vi": "Xin lỗi, nếu đây là điều ngươi muốn."
             }
         }
     },
@@ -1887,7 +1917,8 @@
                 "de": "Hallo. Wie ich heiße? Am besten, du weißt es nicht.",
                 "ru": "Ну привет. Мое имя? Лучше тебе не знать.",
                 "pt-br": "Olá. Meu nome? É melhor você não saber.",
-                "zh-hans": "嗨。我的名字？你最好还是不要知道。"
+                "zh-hans": "嗨。我的名字？你最好还是不要知道。",
+                "vi": "Hi, tên của ta à? Tốt nhất không nên biết thì hơn."
             }
         }
     },
@@ -2236,7 +2267,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -2296,7 +2328,8 @@
                 "de": "Gut. Je mehr tödliche Waffen, desto besser.",
                 "ru": "Отлично. Чем больше смертоносных пушек, тем веселее.",
                 "pt-br": "Bom. Quanto mais armas letais, melhor.",
-                "zh-hans": "好啊，能取人性命的东西越多越好。"
+                "zh-hans": "好啊，能取人性命的东西越多越好。",
+                "vi": "Được thôi, thứ có thể lấy mạng người càng nhiều càng tốt."
             }
         }
     },

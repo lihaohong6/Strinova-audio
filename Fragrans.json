@@ -21,7 +21,8 @@
                 "de": "Lass uns die neueste Aromaformel im Kampf testen.",
                 "ru": "Опробуем новейшую формулу аромата в бою.",
                 "pt-br": "Vamos testar a mais recente fórmula de aroma em combate.",
-                "zh-hans": "最新的香氛配方，就实战来检验一下吧。"
+                "zh-hans": "最新的香氛配方，就实战来检验一下吧。",
+                "vi": "Công thức nước hoa mới nhất, hãy để thực chiến kiểm chứng nhé."
             }
         }
     },
@@ -64,7 +65,8 @@
                 "de": "Bitte informiere mich über die Ergebnisse, Navigator.",
                 "ru": "Навигатор, прошу сообщить мне о результатах.",
                 "pt-br": "Informe-me sobre os resultados, Navegante.",
-                "zh-hans": "引航者，检验效果的事就拜托你了。"
+                "zh-hans": "引航者，检验效果的事就拜托你了。",
+                "vi": "Người Dẫn Đường, việc kiểm tra hiệu quả nhờ cả vào ngươi đấy."
             }
         }
     },
@@ -114,6 +116,7 @@
                 "ru": "Я не люблю драки, но и сдаваться не стану.",
                 "pt-br": "Não gosto de lutar, mas também não vou desistir.",
                 "zh-hans": "我不喜欢争斗，但我也不会放弃争斗。",
+                "vi": "Ta không thích tranh đấu, nhưng cũng sẽ không từ bỏ đấu tranh.",
                 "zh-Hans": "我不喜欢争斗，但我也不会放弃争斗。",
                 "en": ""
             }
@@ -165,6 +168,7 @@
                 "ru": "Я успокою ваш разум. Сосредоточьтесь на битве.",
                 "pt-br": "Vou acalmar sua mente. Concentre-se na luta.",
                 "zh-hans": "我会驱散大家的不安，放心战斗吧。",
+                "vi": "Ta sẽ xua tan bất an của mọi người, hãy yên tâm chiến đấu.",
                 "zh-Hans": "我会驱散大家的不安，放心战斗吧。",
                 "en": ""
             }
@@ -216,6 +220,7 @@
                 "ru": "Я давно не покидаю оранжерею. Стоило бы размяться.",
                 "pt-br": "Já faz um tempo que não saio da estufa. Estou precisando de um pouco de exercício.",
                 "zh-hans": "好像太久没有离开花房了，稍微活动活动吧。",
+                "vi": "Hình như đã lâu chưa rời khỏi nhà kính, vận động một chút nào.",
                 "zh-Hans": "好像太久没有离开花房了，稍微活动活动吧。",
                 "en": ""
             }
@@ -307,6 +312,7 @@
                 "ru": "Эй, глядим веселей!",
                 "pt-br": "Animem-se, pessoal.",
                 "zh-hans": "打起精神来吧。",
+                "vi": "Hãy phấn chấn tinh thần lên nào.",
                 "zh-Hans": "打起精神来吧。",
                 "en": ""
             }
@@ -358,6 +364,7 @@
                 "ru": "Аромат снимет усталость как рукой.",
                 "pt-br": "A fragrância vai acabar com seu cansaço.",
                 "zh-hans": "花香会为大家带走疲劳。",
+                "vi": "Hương hoa sẽ giúp mọi người xua tan mệt mỏi.",
                 "zh-Hans": "花香会为大家带走疲劳。",
                 "en": ""
             }
@@ -409,6 +416,7 @@
                 "ru": "Попробуй эту смесь ароматов.",
                 "pt-br": "Experimente essa mistura de aromas.",
                 "zh-hans": "试试这款香氛的效果吧。",
+                "vi": "Thử hiệu quả của loại nước hoa này xem sao.",
                 "zh-Hans": "试试这款香氛的效果吧。",
                 "en": ""
             }
@@ -540,6 +548,7 @@
                 "ru": "Головокружительный аромат.",
                 "pt-br": "Fragrância transbordante.",
                 "zh-hans": "芬芳四溢。",
+                "vi": "Hương thơm ngào ngạt.",
                 "zh-Hans": "芬芳四溢。",
                 "en": ""
             }
@@ -591,6 +600,7 @@
                 "ru": "В этом суть цветов.",
                 "pt-br": "É a essência das flores.",
                 "zh-hans": "一切都是花朵的精华。",
+                "vi": "Tất cả đều là tinh hoa của hoa cỏ.",
                 "zh-Hans": "一切都是花朵的精华。",
                 "en": ""
             }
@@ -642,6 +652,7 @@
                 "ru": "Благословение цветов.",
                 "pt-br": "Uma bênção das flores.",
                 "zh-hans": "这是来自群芳的祝福。",
+                "vi": "Đây là lời chúc phúc từ muôn hoa.",
                 "zh-Hans": "这是来自群芳的祝福。",
                 "en": ""
             }
@@ -773,6 +784,7 @@
                 "ru": "Вздремни.",
                 "pt-br": "Tire um cochilo.",
                 "zh-hans": "睡一会儿吧。",
+                "vi": "Ngủ một lát đi.",
                 "zh-Hans": "睡一会儿吧。",
                 "en": ""
             }
@@ -824,6 +836,7 @@
                 "ru": "Сорняки надо регулярно пропалывать.",
                 "pt-br": "As ervas daninhas precisam ser cortadas com frequência.",
                 "zh-hans": "杂草需要定时清理。",
+                "vi": "Cỏ dại cần được dọn dẹp định kỳ.",
                 "zh-Hans": "杂草需要定时清理。",
                 "en": ""
             }
@@ -875,6 +888,7 @@
                 "ru": "Ваш запах будет скрыт ароматом.",
                 "pt-br": "Seu odor será coberto pela fragrância.",
                 "zh-hans": "你的气味将被芬芳覆盖。",
+                "vi": "Mùi của ngươi sẽ bị hương thơm che lấp.",
                 "zh-Hans": "你的气味将被芬芳覆盖。",
                 "en": ""
             }
@@ -926,6 +940,7 @@
                 "ru": "Пожалуйста, не прерывайте мои исследования.",
                 "pt-br": "Por favor, não interrompa minha pesquisa.",
                 "zh-hans": "请不要打扰我的研究。",
+                "vi": "Xin đừng làm phiền nghiên cứu của ta.",
                 "zh-Hans": "请不要打扰我的研究。",
                 "en": ""
             }
@@ -977,6 +992,7 @@
                 "ru": "Предупреждение непослушным детям.",
                 "pt-br": "Um aviso para as crianças malcriadas.",
                 "zh-hans": "这是给坏孩子的一点警告。",
+                "vi": "Đây là một chút cảnh cáo cho những đứa trẻ hư.",
                 "zh-Hans": "这是给坏孩子的一点警告。",
                 "en": ""
             }
@@ -1028,6 +1044,7 @@
                 "ru": "Вас встретят не ароматы, а пули.",
                 "pt-br": "Você será recebido não por fragrâncias, mas por balas.",
                 "zh-hans": "迎接你的不是芬芳，而是子弹。",
+                "vi": "Thứ chờ đón ngươi không phải hương thơm, mà là đạn.",
                 "zh-Hans": "迎接你的不是芬芳，而是子弹。",
                 "en": ""
             }
@@ -1622,6 +1639,7 @@
                 "ru": "Все хорошо. Я здесь.",
                 "pt-br": "Está tudo bem. Eu estou aqui.",
                 "zh-hans": "没事的，有我在。",
+                "vi": "Không sao đâu, có ta đây mà.",
                 "zh-Hans": "没事的，有我在。",
                 "en": ""
             }
@@ -1953,6 +1971,7 @@
                 "ru": "Аромат развеян по ветру?",
                 "pt-br": "A fragrância se foi com o vento?",
                 "zh-hans": "芬芳，随风而逝了吗？",
+                "vi": "Hương thơm đã tan biến theo gió rồi sao?",
                 "zh-Hans": "芬芳，随风而逝了吗？",
                 "en": ""
             }
@@ -2084,6 +2103,7 @@
                 "ru": "Цветы распускаются независимо от погоды.",
                 "pt-br": "As flores desabrocham independentemente do clima.",
                 "zh-hans": "不论风雨，花朵依旧会如期绽放。",
+                "vi": "Bất kể mưa gió, hoa vẫn sẽ nở đúng kỳ.",
                 "zh-Hans": "不论风雨，花朵依旧会如期绽放。",
                 "en": ""
             }
@@ -2215,6 +2235,7 @@
                 "ru": "Аромат рассеялся, но семена остались. Не унывайте.",
                 "pt-br": "A fragrância se dissipou, mas as sementes permaneceram. Não se desanime.",
                 "zh-hans": "芬芳虽然消散了，但是花的种子还在，不要气馁。",
+                "vi": "Hương thơm tuy đã tiêu tan, nhưng hạt giống hoa vẫn còn đó, đừng nản lòng nhé.",
                 "zh-Hans": "芬芳虽然消散了，但是花的种子还在，不要气馁。",
                 "en": ""
             }
@@ -2266,6 +2287,7 @@
                 "ru": "Ух... Это перебор? Неужто аромат был слишком сильным?",
                 "pt-br": "Ufa... Será que exagerei? Talvez o aroma estivesse um pouco forte demais?",
                 "zh-hans": "呼……好像闹过头了，是香氛的作用太强了吗？",
+                "vi": "Phù... hình như hơi quá tay rồi, là do tác dụng của hương thơm mạnh quá sao?",
                 "zh-Hans": "呼……好像闹过头了，是香氛的作用太强了吗？",
                 "en": ""
             }
@@ -3263,6 +3285,7 @@
                 "ru": "Будем действовать как команда.",
                 "pt-br": "Vamos nos mover como uma equipe.",
                 "zh-hans": "大家一起行动吧。",
+                "vi": "Mọi người cùng hành động nhé.",
                 "zh-Hans": "大家一起行动吧。",
                 "en": ""
             }
@@ -3297,6 +3320,7 @@
                 "ru": "Подождем немного.",
                 "pt-br": "Espere um pouco.",
                 "zh-hans": "请稍等片刻。",
+                "vi": "Xin chờ một lát.",
                 "zh-Hans": "请稍等片刻。",
                 "en": ""
             }
@@ -3331,6 +3355,7 @@
                 "ru": "Возможно, пришло время отступить.",
                 "pt-br": "Talvez seja hora de recuar.",
                 "zh-hans": "也许应该撤退了。",
+                "vi": "Có lẽ nên rút lui thôi.",
                 "zh-Hans": "也许应该撤退了。",
                 "en": ""
             }
@@ -3365,6 +3390,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢。",
                 "en": ""
             }
@@ -3399,6 +3425,7 @@
                 "ru": "М-м-м, молодец!",
                 "pt-br": "Mmm, muito bem!",
                 "zh-hans": "嗯，做得非常好哦~",
+                "vi": "Ừm, làm tốt lắm nhé~",
                 "zh-Hans": "嗯，做得非常好哦~",
                 "en": ""
             }
@@ -3433,6 +3460,7 @@
                 "ru": "Хорошо.",
                 "pt-br": "Certo.",
                 "zh-hans": "好啊。",
+                "vi": "Được nha.",
                 "zh-Hans": "好啊。",
                 "en": ""
             }
@@ -3467,6 +3495,7 @@
                 "ru": "Прошу, не делай этого.",
                 "pt-br": "Por favor, não faça isso.",
                 "zh-hans": "请不要这样。",
+                "vi": "Xin đừng làm vậy.",
                 "zh-Hans": "请不要这样。",
                 "en": ""
             }
@@ -3501,6 +3530,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉呢。",
+                "vi": "Xin lỗi nhé.",
                 "zh-Hans": "抱歉呢。",
                 "en": ""
             }
@@ -3535,6 +3565,7 @@
                 "ru": "З-здравствуйте.",
                 "pt-br": "O-Olá.",
                 "zh-hans": "你好。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好……",
                 "en": ""
             }
@@ -4299,7 +4330,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -4378,6 +4410,7 @@
                 "ru": "Посоветуйте что-нибудь вспомогательное.",
                 "pt-br": "Gostaria de receber algumas orientações sobre armas secundárias.",
                 "zh-hans": "副武器的选择，可以咨询你的建议吗？",
+                "vi": "Lựa chọn vũ khí phụ này, có thể xin lời khuyên từ ngươi không?",
                 "zh-Hans": "副武器的选择，可以咨询你的建议吗？",
                 "en": ""
             }

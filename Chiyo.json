@@ -39,7 +39,8 @@
                 "de": "Der Bogen ist mein Weg zur Disziplin und mein Schlag gegen das Böse.",
                 "ru": "Лук — мой учитель на пути дисциплины и мой ответ силам зла.",
                 "pt-br": "O arco é meu caminho para a disciplina e meu ataque contra o mal.",
-                "zh-hans": "弓是自我修行的技艺，也是诛灭罪恶的手段。"
+                "zh-hans": "弓是自我修行的技艺，也是诛灭罪恶的手段。",
+                "vi": "Cung là kỹ nghệ để tu hành bản thân, cũng là phương tiện để diệt trừ tội ác."
             }
         }
     },
@@ -81,7 +82,8 @@
                 "de": "Verstanden. Ich treffe ins Schwarze!",
                 "ru": "Так точно. Мои стрелы принесут нам победу!",
                 "pt-br": "Entendido. Vou acertar o alvo da vitória!",
-                "zh-hans": "了解，就由我来射中胜利的靶心吧。"
+                "zh-hans": "了解，就由我来射中胜利的靶心吧。",
+                "vi": "Rõ, hãy để ta bắn trúng hồng tâm của thắng lợi."
             }
         }
     },
@@ -123,7 +125,8 @@
                 "de": "Kampfbeschränkungen werden erneut bestätigt ... Mm-hmm. Alle aufgehoben.",
                 "ru": "Требуется повторное подтверждение... Мм-хм. Все боевые ограничения сняты.",
                 "pt-br": "Reconfirmando restrições de combate... Pronto, foram todas suspensas.",
-                "zh-hans": "再确认一次，火力管控条例……嗯，已经解除。"
+                "zh-hans": "再确认一次，火力管控条例……嗯，已经解除。",
+                "vi": "Xác nhận lại, điều lệ kiểm soát hỏa lực... Ừm, đã giải trừ."
             }
         }
     },
@@ -165,7 +168,8 @@
                 "de": "Früher hätten wir es wahrscheinlich als ... eine königliche Inspektion bezeichnet?",
                 "ru": "Раньше мы бы, наверное, назвали это... королевской ревизией?",
                 "pt-br": "No passado, chamaríamos isso de... inspeção real?",
-                "zh-hans": "我想想，如果放在过去，应该要说……御行检查？"
+                "zh-hans": "我想想，如果放在过去，应该要说……御行检查？",
+                "vi": "Để ta nghĩ xem, nếu là ngày trước, chắc phải nói là... Kiểm tra hành trình?"
             }
         }
     },
@@ -207,7 +211,8 @@
                 "de": "Chiyo von P.U.S, melde mich zum Dienst!",
                 "ru": "Тиё из С.Т.У. прибыла на службу!",
                 "pt-br": "Chiyo da GATU, pronta para o serviço!",
-                "zh-hans": "承蒙久候，欧泊千代，前来助阵！"
+                "zh-hans": "承蒙久候，欧泊千代，前来助阵！",
+                "vi": "Để quý vị chờ lâu rồi, P.U.S Chiyo, đến trợ chiến!"
             }
         }
     },
@@ -282,7 +287,8 @@
                 "de": "Lass es fliegen!",
                 "ru": "Пусть летит!",
                 "pt-br": "Deixe voar!",
-                "zh-hans": "弦振箭鸣！"
+                "zh-hans": "弦振箭鸣！",
+                "vi": "Mũi tên xé gió!"
             }
         }
     },
@@ -324,7 +330,8 @@
                 "de": "Schnell wie der Blitz!",
                 "ru": "Быстрее молнии!",
                 "pt-br": "Veloz como um trovão!",
-                "zh-hans": "疾！"
+                "zh-hans": "疾！",
+                "vi": "Nhanh!"
             }
         }
     },
@@ -366,7 +373,8 @@
                 "de": "Durchdringend wie der Wind!",
                 "ru": "Пронзительнее ветра!",
                 "pt-br": "Perfurante como o vento!",
-                "zh-hans": "风闪，雷音！"
+                "zh-hans": "风闪，雷音！",
+                "vi": "Gió lướt, sấm vang!"
             }
         }
     },
@@ -474,7 +482,8 @@
                 "de": "Geleitet von der kosmischen Wahrheit wird dieser Schuss dein Schicksal besiegeln!",
                 "ru": "Этот выстрел решит твою судьбу! Такова воля вселенской истины!",
                 "pt-br": "Guiado pela verdade cósmica, este disparo selará seu destino!",
-                "zh-hans": "心通天理，一射，绝命！"
+                "zh-hans": "心通天理，一射，绝命！",
+                "vi": "Tâm thông thiên lý, nhất tiễn... tuyệt mệnh!"
             }
         }
     },
@@ -516,7 +525,8 @@
                 "de": "Alles wird zerbrechen. Alles wird zugrunde gehen!",
                 "ru": "Все обратится в прах. Все погибнет!",
                 "pt-br": "Tudo se despedaçará. Tudo perecerá!",
-                "zh-hans": "枫燃霜碎，万端皆除！"
+                "zh-hans": "枫燃霜碎，万端皆除！",
+                "vi": "Phong tàn sương tan, loại bỏ trở ngại!"
             }
         }
     },
@@ -558,7 +568,8 @@
                 "de": "Mein Pfeil ruft göttlichen Zorn hervor.",
                 "ru": "Моя стрела — глашатай божественного гнева.",
                 "pt-br": "Minha flecha decreta a ira divina.",
-                "zh-hans": "无心无想，以箭天诛！"
+                "zh-hans": "无心无想，以箭天诛！",
+                "vi": "Vô tâm vô tưởng, tên trời trừng phạt!"
             }
         }
     },
@@ -666,7 +677,8 @@
                 "de": "Das Anvisieren kritischer Punkte ist die Kunst der Kriegsführung.",
                 "ru": "Поражение жизненно важных органов — пик воинского искусства.",
                 "pt-br": "Atingir pontos vitais é a arte da guerra.",
-                "zh-hans": "直取要害，此即武射之礼。"
+                "zh-hans": "直取要害，此即武射之礼。",
+                "vi": "Nhắm thẳng yếu điểm, đây chính là lễ nghi của võ xạ."
             }
         }
     },
@@ -708,7 +720,8 @@
                 "de": "Leichtsinn führt immer zum Untergang.",
                 "ru": "Безрассудство — верный путь к падению.",
                 "pt-br": "A imprudência sempre leva à queda.",
-                "zh-hans": "下次请谨记，妄动则有失。"
+                "zh-hans": "下次请谨记，妄动则有失。",
+                "vi": "Lần sau nhớ kỹ, dục tốc bất đạt"
             }
         }
     },
@@ -750,7 +763,8 @@
                 "de": "Das Gesetz ist hart und meine Pfeile sind es auch.",
                 "ru": "Закон суров, как и мои стрелы.",
                 "pt-br": "A lei é inclemente, e as minhas flechas.",
-                "zh-hans": "法度如此，我的箭不会留情。"
+                "zh-hans": "法度如此，我的箭不会留情。",
+                "vi": "Pháp độ là vậy, mũi tên của ta sẽ không lưu tình."
             }
         }
     },
@@ -792,7 +806,8 @@
                 "de": "Eroberungspfeile kennen keine Gnade.",
                 "ru": "Стрелам войны неведома жалость.",
                 "pt-br": "As flechas da conquista não têm misericórdia.",
-                "zh-hans": "征战之箭，不会被仁道束缚。"
+                "zh-hans": "征战之箭，不会被仁道束缚。",
+                "vi": "Mũi tên chinh chiến không bị trói buộc bởi nhân nghĩa."
             }
         }
     },
@@ -834,7 +849,8 @@
                 "de": "Wer einen Konflikt anzettelt, wird zugrunde gehen umkommen.",
                 "ru": "Те, кто разжигают конфликт, сами же в нем сгорят.",
                 "pt-br": "Quem provoca o conflito morrerá nele.",
-                "zh-hans": "掀起斗争者，必将亡于斗争。"
+                "zh-hans": "掀起斗争者，必将亡于斗争。",
+                "vi": "Kẻ khơi mào tranh đấu, ắt sẽ chết bởi tranh đấu."
             }
         }
     },
@@ -876,7 +892,8 @@
                 "de": "Auf dem Schlachtfeld wartet die Zeit auf niemanden.",
                 "ru": "На поле боя дорога каждая секунда.",
                 "pt-br": "No campo de batalha, o tempo não espera por ninguém.",
-                "zh-hans": "战阵之上，时不我待。"
+                "zh-hans": "战阵之上，时不我待。",
+                "vi": "Trên chiến trường, thời gian không chờ ai."
             }
         }
     },
@@ -1380,7 +1397,8 @@
                 "de": "Es ist okay. Ich bin noch hier.",
                 "ru": "Все в порядке. Я все еще здесь.",
                 "pt-br": "Está tudo bem. Eu ainda estou aqui.",
-                "zh-hans": "没关系，我还在你身边。"
+                "zh-hans": "没关系，我还在你身边。",
+                "vi": "Không sao, ta vẫn bên cạnh ngươi"
             }
         }
     },
@@ -1653,7 +1671,8 @@
                 "de": "Das nächste Mal werde ich nicht nachgeben.",
                 "ru": "В следующий раз я не отступлю.",
                 "pt-br": "Não vou recuar na próxima.",
-                "zh-hans": "下一次，我不会再退让了。"
+                "zh-hans": "下一次，我不会再退让了。",
+                "vi": "Lần tới, ta sẽ không nhượng bộ nữa đâu."
             }
         }
     },
@@ -1761,7 +1780,8 @@
                 "de": "Wenn Körper und Geist eine Einheit bilden, ist der Sieg unvermeidlich.",
                 "ru": "Когда тело и разум едины, победа неизбежна.",
                 "pt-br": "Meu corpo e mente são um só. A vitória é inevitável.",
-                "zh-hans": "心技一体，胜利也是必然的。"
+                "zh-hans": "心技一体，胜利也是必然的。",
+                "vi": "Tâm kỹ hợp nhất, chiến thắng là điều tất yếu."
             }
         }
     },
@@ -1869,7 +1889,8 @@
                 "de": "Wenn ich alles gebe, gehe ich bis an die Grenzen meiner Fähigkeiten.",
                 "ru": "Лишь выкладываясь на полную, можно достичь истинного мастерства.",
                 "pt-br": "Quando dou o meu máximo, elevo as minhas habilidades ao limite.",
-                "zh-hans": "全力以赴的战斗，一定能将我的技艺推向极限。"
+                "zh-hans": "全力以赴的战斗，一定能将我的技艺推向极限。",
+                "vi": "Chiến đấu hết mình nhất định sẽ đưa kỹ nghệ của ta chạm đến giới hạn."
             }
         }
     },
@@ -1911,7 +1932,8 @@
                 "de": "Ich muss ruhig bleiben und daran denken, mich auf den Weg zu konzentrieren, nicht nur auf den Sieg.",
                 "ru": "Нужно сохранять спокойствие и помнить, что путь так же важен, как и победа.",
                 "pt-br": "Preciso manter a calma e me concentrar no caminho, não só na vitória.",
-                "zh-hans": "平定心气，我当铭记，专注于道，而非胜利。"
+                "zh-hans": "平定心气，我当铭记，专注于道，而非胜利。",
+                "vi": "Bình tâm tĩnh khí, ta phải ghi nhớ: tập trung vào đạo, chứ không phải thắng bại."
             }
         }
     },
@@ -2690,7 +2712,8 @@
                 "de": "Gruppieren wir uns und drängen wir weiter vor.",
                 "ru": "Группируемся и идем на прорыв.",
                 "pt-br": "Vamos nos agrupar e avançar.",
-                "zh-hans": "请求各单位做协同推进。"
+                "zh-hans": "请求各单位做协同推进。",
+                "vi": "Yêu cầu các đơn vị phối hợp tiến quân."
             }
         }
     },
@@ -2716,7 +2739,8 @@
                 "de": "Noch nicht. Bereit halten.",
                 "ru": "Еще не время. Будь начеку.",
                 "pt-br": "Ainda não. Fique firme.",
-                "zh-hans": "时机未到，请别着急。"
+                "zh-hans": "时机未到，请别着急。",
+                "vi": "Thời cơ chưa tới, xin đừng nôn nóng."
             }
         }
     },
@@ -2742,7 +2766,8 @@
                 "de": "Taktischer Rückzug. Ich wiederhole: taktischer Rückzug.",
                 "ru": "Тактическое отступление. Повторяю, тактическое отступление.",
                 "pt-br": "Retirada tática. Repito, retirada tática.",
-                "zh-hans": "战术撤退，重复，战术撤退。"
+                "zh-hans": "战术撤退，重复，战术撤退。",
+                "vi": "Rút lui chiến thuật, nhắc lại, rút lui chiến thuật."
             }
         }
     },
@@ -2768,7 +2793,8 @@
                 "de": "Danke.",
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
-                "zh-hans": "谢谢你。"
+                "zh-hans": "谢谢你。",
+                "vi": "Cảm ơn."
             }
         }
     },
@@ -2794,7 +2820,8 @@
                 "de": "Gut gemacht!",
                 "ru": "Отлично!",
                 "pt-br": "Muito bem!",
-                "zh-hans": "真的很厉害啊！"
+                "zh-hans": "真的很厉害啊！",
+                "vi": "Thật sự rất lợi hại!"
             }
         }
     },
@@ -2820,7 +2847,8 @@
                 "de": "Verstanden.",
                 "ru": "Принято.",
                 "pt-br": "Entendido.",
-                "zh-hans": "我明白了。"
+                "zh-hans": "我明白了。",
+                "vi": "Ta hiểu rồi."
             }
         }
     },
@@ -2846,7 +2874,8 @@
                 "de": "Tut mir leid, aber nein.",
                 "ru": "Вынуждена отказать.",
                 "pt-br": "Desculpe, mas não.",
-                "zh-hans": "抱歉，但请允许我拒绝。"
+                "zh-hans": "抱歉，但请允许我拒绝。",
+                "vi": "Xin lỗi, nhưng xin phép cho ta từ chối."
             }
         }
     },
@@ -2872,7 +2901,8 @@
                 "de": "Entschuldigung ...",
                 "ru": "Прошу прощения.",
                 "pt-br": "Desculpe.",
-                "zh-hans": "非常抱歉。"
+                "zh-hans": "非常抱歉。",
+                "vi": "Vô cùng xin lỗi."
             }
         }
     },
@@ -2898,7 +2928,8 @@
                 "de": "Hallo.",
                 "ru": "Приветствую.",
                 "pt-br": "Saudações.",
-                "zh-hans": "您好"
+                "zh-hans": "您好",
+                "vi": "Xin chào"
             }
         }
     },
@@ -3535,7 +3566,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -3595,7 +3627,8 @@
                 "de": "Such dir aus, was du möchtest. Bogen oder jede andere Waffe, ich kann mit allen locker umgehen.",
                 "ru": "Лук, автомат, пулемет — выбирай на свой вкус. Я в совершенстве владею любым оружием.",
                 "pt-br": "Escolha o que quiser. Arco ou qualquer outra arma, eu sei usar todas.",
-                "zh-hans": "无论是弓还是其他武器，我都可以完全驾驭，请随意选择。"
+                "zh-hans": "无论是弓还是其他武器，我都可以完全驾驭，请随意选择。",
+                "vi": "Dù là cung hay vũ khí khác, ta đều có thể hoàn toàn làm chủ, xin cứ tùy ý lựa chọn."
             }
         }
     },

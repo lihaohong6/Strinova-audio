@@ -2368,6 +2368,7 @@
                 "ru": "Нет проблем. Пошли.",
                 "pt-br": "Não tem problema. Vamos lá.",
                 "zh-hans": "没问题，我们出发吧。",
+                "vi": "Không vấn đề gì, chúng ta xuất phát thôi.",
                 "zh-Hans": "没问题，我们出发吧。",
                 "en": "No problem. Let's go."
             }
@@ -2447,6 +2448,7 @@
                 "ru": "Я покажу лицемерие этого мира.",
                 "pt-br": "Desvendarei a hipocrisia deste mundo.",
                 "zh-hans": "我将揭开卡拉彼丘的虚伪面纱。",
+                "vi": "Ta sẽ vạch trần bộ mặt giả tạo của Strinova.",
                 "zh-Hans": "我将揭开卡拉彼丘的虚伪面纱。",
                 "en": ""
             }
@@ -2526,6 +2528,7 @@
                 "ru": "Проснитесь! У вас есть право знать правду.",
                 "pt-br": "Acorde! Você tem o direito de saber a verdade.",
                 "zh-hans": "该醒过来了，你们有权力看清真相。",
+                "vi": "Đã đến lúc tỉnh lại rồi, các người có quyền được nhìn rõ sự thật.",
                 "zh-Hans": "该醒过来了，你们有权力看清真相。",
                 "en": "Wake up! You have a right to know the truth."
             }
@@ -2606,6 +2609,7 @@
                 "ru": "Приступайте к заданию.",
                 "pt-br": "Inicie a missão.",
                 "zh-hans": "开始执行任务。",
+                "vi": "Bắt đầu thực hiện nhiệm vụ.",
                 "zh-Hans": "开始执行任务。",
                 "en": "Start the mission."
             }
@@ -2686,6 +2690,7 @@
                 "ru": "Близится новая эпоха.",
                 "pt-br": "A nova era se aproxima.",
                 "zh-hans": "新的时代，近在眼前。",
+                "vi": "Thời đại mới, ở ngay trước mắt.",
                 "zh-Hans": "新的时代，近在眼前。",
                 "en": "The new age is nigh."
             }
@@ -2812,6 +2817,7 @@
                 "ru": "Для моего взора нет границ!",
                 "pt-br": "Eu verei através de tudo!",
                 "zh-hans": "让我看穿一切！",
+                "vi": "Hãy để ta nhìn thấu tất cả!",
                 "zh-Hans": "让我看穿一切！",
                 "en": "I'll see through everything!"
             }
@@ -2869,6 +2875,7 @@
                 "ru": "Следуйте за лезвием...",
                 "pt-br": "Siga a lâmina...",
                 "zh-hans": "跟随这把刀的步伐……",
+                "vi": "Theo bước chân thanh đao này…",
                 "zh-Hans": "跟随这把刀的步伐……",
                 "en": "Follow the blade..."
             }
@@ -2926,6 +2933,7 @@
                 "ru": "Бежать некуда.",
                 "pt-br": "Você não tem como escapar.",
                 "zh-hans": "你们终将无所遁形。",
+                "vi": "Các ngươi cuối cùng cũng không thể trốn thoát.",
                 "zh-Hans": "你们终将无所遁形。",
                 "en": "There is no escape for you."
             }
@@ -3075,6 +3083,7 @@
                 "ru": "Этот мир обречен на похороны.",
                 "pt-br": "O destino deste mundo é ser enterrado aqui.",
                 "zh-hans": "这世间因果，本该葬于此处。",
+                "vi": "Nhân quả của thế gian này, lẽ ra nên được chôn vùi tại đây.",
                 "zh-Hans": "这世间因果，本该葬于此处。",
                 "en": "The destiny of this world is to be buried here."
             }
@@ -3132,6 +3141,7 @@
                 "ru": "Следую за тобой, словно тень.",
                 "pt-br": "Seguindo você feito uma sombra.",
                 "zh-hans": "你的背后，我如影随形。",
+                "vi": "Sau lưng ngươi, ta như hình với bóng.",
                 "zh-Hans": "你的背后，我如影随形。",
                 "en": "Following you like a shadow."
             }
@@ -3189,6 +3199,7 @@
                 "ru": "Истина скрыта среди теней!",
                 "pt-br": "A verdade está escondida entre as sombras!",
                 "zh-hans": "真相藏于光影之间！",
+                "vi": "Sự thật ẩn giữa ánh sáng và bóng tối!",
                 "zh-Hans": "真相藏于光影之间！",
                 "en": "The truth is hidden among shadows!"
             }
@@ -3338,6 +3349,7 @@
                 "ru": "Отличная работа. Продолжим операции.",
                 "pt-br": "Excelente trabalho. Retomar operações.",
                 "zh-hans": "很好，行动继续。",
+                "vi": "Rất tốt, tiếp tục hành động",
                 "zh-Hans": "很好，行动继续。",
                 "en": "Great work. Resume operations."
             }
@@ -3395,6 +3407,7 @@
                 "ru": "Познакомьтесь с моей пушкой!",
                 "pt-br": "Enfrente a minha arma!",
                 "zh-hans": "来吧，直面我的枪！",
+                "vi": "Đến đi, đối mặt với súng của ta!",
                 "zh-Hans": "来吧，直面我的枪！",
                 "en": "Face my gun!"
             }
@@ -3452,6 +3465,7 @@
                 "ru": "Позвольте мне исправить вашу ошибку.",
                 "pt-br": "Vou dar um jeito em você.",
                 "zh-hans": "让我纠正你的错误。",
+                "vi": "Để ta sửa sai cho ngươi.",
                 "zh-Hans": "让我纠正你的错误。",
                 "en": "Fix your mistake."
             }
@@ -3509,6 +3523,7 @@
                 "ru": "Не погружайся в тьму!",
                 "pt-br": "Não mergulhe na escuridão!",
                 "zh-hans": "不要在黑暗中沉沦！",
+                "vi": "Đừng chìm đắm trong bóng tối!",
                 "zh-Hans": "不要在黑暗中沉沦！",
                 "en": "Do not sink into the darkness!"
             }
@@ -3566,6 +3581,7 @@
                 "ru": "Тебе не удастся захватить этот мир!",
                 "pt-br": "Este mundo não será seu!",
                 "zh-hans": "世界，绝不能交给你们！",
+                "vi": "Thế giới, tuyệt đối không thể giao cho các ngươi!",
                 "zh-Hans": "世界，绝不能交给你们！",
                 "en": "The world is not yours!"
             }
@@ -3623,6 +3639,7 @@
                 "ru": "Я разобью ваши иллюзии!",
                 "pt-br": "Vou acabar com suas ilusões!",
                 "zh-hans": "击溃你们的妄想！",
+                "vi": "Đập tan ảo tưởng của các ngươi!",
                 "zh-Hans": "击溃你们的妄想！",
                 "en": "I will smash your delusions!"
             }
@@ -4324,6 +4341,7 @@
                 "ru": "В следующий раз постарайся!",
                 "pt-br": "Se esforce mais da próxima vez!",
                 "zh-hans": "不要再次倒下！",
+                "vi": "Đừng gục ngã thêm lần nữa!",
                 "zh-Hans": "不要再次倒下！",
                 "en": "Don't do that again!"
             }
@@ -4703,6 +4721,7 @@
                 "ru": "Каждая неудача — это шанс научиться...",
                 "pt-br": "Por trás de cada fracasso há uma oportunidade de aprender...",
                 "zh-hans": "对我而言，失败也算是历练……",
+                "vi": "Đối với ta, thất bại cũng được coi là một sự rèn luyện...",
                 "zh-Hans": "对我而言，失败也算是历练……",
                 "en": "Behind every failure is an opportunity to learn..."
             }
@@ -4921,6 +4940,7 @@
                 "ru": "Этот лицемерный мир... должен пасть.",
                 "pt-br": "Esse mundo hipócrita... deve ser derrubado.",
                 "zh-hans": "这个虚伪的世界……也该被颠覆了。",
+                "vi": "Thế giới giả tạo này... cũng đã đến lúc bị lật đổ rồi.",
                 "zh-Hans": "这个虚伪的世界……也该被颠覆了。",
                 "en": "This hypocritical world... should be overthrown."
             }
@@ -5139,6 +5159,7 @@
                 "ru": "Выходит, всех моих усилий... недостаточно?",
                 "pt-br": "Será que minha melhor tentativa... não foi suficiente?",
                 "zh-hans": "即便尽力而为，也未能达到目标么……",
+                "vi": "Dù đã cố gắng hết sức nhưng vẫn không đạt được mục tiêu sao...",
                 "zh-Hans": "即便尽力而为，也未能达到目标么……",
                 "en": "Was my best shot... just not enough?"
             }
@@ -5219,6 +5240,7 @@
                 "ru": "Я никогда не перестану бороться!",
                 "pt-br": "Nunca desistirei da vontade de lutar!",
                 "zh-hans": "我将永远保持战斗的意志。",
+                "vi": "Ta sẽ mãi mãi giữ vững ý chí chiến đấu.",
                 "zh-Hans": "我将永远保持战斗的意志。",
                 "en": "I'll never give up the will to fight!"
             }
@@ -6383,6 +6405,7 @@
                 "ru": "Время нанести удар.",
                 "pt-br": "Hora de atacar.",
                 "zh-hans": "是时候出击了。",
+                "vi": "Đã đến lúc xuất kích rồi.",
                 "zh-Hans": "是时候出击了。",
                 "en": "Time to strike."
             }
@@ -6440,6 +6463,7 @@
                 "ru": "Не торопись.",
                 "pt-br": "Não se precipite.",
                 "zh-hans": "不要轻举妄动。",
+                "vi": "Đừng hành động thiếu suy nghĩ.",
                 "zh-Hans": "不要轻举妄动。",
                 "en": "Don't be rash."
             }
@@ -6497,6 +6521,7 @@
                 "ru": "Время отступать.",
                 "pt-br": "Hora de recuar.",
                 "zh-hans": "该撤退了。",
+                "vi": "Đến lúc phải rút lui rồi.",
                 "zh-Hans": "该撤退了。",
                 "en": "Time to fall back."
             }
@@ -6554,6 +6579,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢。",
                 "en": "Thanks."
             }
@@ -6611,6 +6637,7 @@
                 "ru": "М-м. Отлично.",
                 "pt-br": "Mm. Muito bem.",
                 "zh-hans": "嗯……做得不错。",
+                "vi": "Ừm... làm tốt lắm.",
                 "zh-Hans": "嗯……做得不错。",
                 "en": "Mm. Well done."
             }
@@ -6668,6 +6695,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是的。",
+                "vi": "Đúng vậy.",
                 "zh-Hans": "是的。",
                 "en": "Yes."
             }
@@ -6725,6 +6753,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不行。",
+                "vi": "Không được",
                 "zh-Hans": "不行。",
                 "en": "No."
             }
@@ -6782,6 +6811,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -6839,6 +6869,7 @@
                 "ru": "Сила в количестве.",
                 "pt-br": "Há força nos números.",
                 "zh-hans": "还是一起行动为妙。",
+                "vi": "Vẫn nên hành động cùng nhau thì hơn.",
                 "zh-Hans": "还是一起行动为妙。",
                 "en": "There's strength in numbers."
             }
@@ -7741,6 +7772,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -7821,6 +7853,7 @@
                 "ru": "Может, это оружие сгодится?",
                 "pt-br": "Será que essa arma vai resolver o problema?",
                 "zh-hans": "这把武器就可以了吗？",
+                "vi": "Vũ khí này là được rồi chứ?",
                 "zh-Hans": "这把武器就可以了吗？",
                 "en": "Will this weapon do the trick?"
             }

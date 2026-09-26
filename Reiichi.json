@@ -28,6 +28,7 @@
                 "ru": "Я давно жду в полной готовности.",
                 "pt-br": "Estou esperando há algum tempo.",
                 "zh-hans": "我早已做好行动准备。",
+                "vi": "Ta đã sẵn sàng hành động.",
                 "zh-Hans": "我早已做好行动准备。"
             }
         }
@@ -61,6 +62,7 @@
                 "ru": "Давайте вместе возглавим революцию в этом мире.",
                 "pt-br": "Vamos liderar a revolução deste mundo de mãos dadas.",
                 "zh-hans": "一起来引领这个世界的革新吧。",
+                "vi": "Hãy cùng nhau dẫn dắt sự cách tân của thế giới này.",
                 "zh-Hans": "一起来引领这个世界的革新吧。",
                 "en": "Let us lead the innovation."
             }
@@ -95,6 +97,7 @@
                 "ru": "Я жму на курок только ради наступления новой эры.",
                 "pt-br": "Puxo o gatilho apenas para dar as boas-vindas a uma nova era.",
                 "zh-hans": "我扣下扳机，只为迎接新的时代。",
+                "vi": "Ta bóp cò súng, chỉ để đón chào một thời đại mới.",
                 "zh-Hans": "我扣下扳机，只为迎接新的时代。",
                 "en": "I pull the trigger only to welcome a new era."
             }
@@ -129,6 +132,7 @@
                 "ru": "Кто-то должен нести тьму. Я не против быть этим человеком.",
                 "pt-br": "Alguém tem que suportar a escuridão. E eu não me importo de ser essa pessoa.",
                 "zh-hans": "总有人要背负黑暗，我并不介意那个人是我。",
+                "vi": "Luôn có người phải gánh chịu bóng tối, ta không ngại nếu người đó là ta.",
                 "zh-Hans": "总有人要背负黑暗，我并不介意那个人是我。",
                 "en": "People need someone to blame, and I don't care if it's me."
             }
@@ -163,6 +167,7 @@
                 "ru": "Рожденный при свете, живущий в тени. Такова обязанность снайпера.",
                 "pt-br": "É dever do franco-atirador viver escondido nas sombras em plena luz do dia.",
                 "zh-hans": "生于日光，遁于黑暗，这是狙击手的使命。",
+                "vi": "Sinh ra trong ánh sáng, ẩn mình trong bóng tối, đó là sứ mệnh của tay bắn tỉa.",
                 "zh-Hans": "生于日光，遁于黑暗，这是狙击手的使命。",
                 "en": "Born in the light, hidden in the darkness, such is a sniper's mission."
             }
@@ -220,6 +225,7 @@
                 "ru": "Активация светового экрана!",
                 "pt-br": "Tela de Luz, ativar!",
                 "zh-hans": "弦能光幕启动！",
+                "vi": "Màn ánh sáng huyền năng khởi động!",
                 "zh-Hans": "弦能光幕启动！",
                 "en": "String Energy Sacred Light activated!"
             }
@@ -254,6 +260,7 @@
                 "ru": "Световой экран, ослепи их!",
                 "pt-br": "Tela de luz, cegue-os!",
                 "zh-hans": "一叶障目！",
+                "vi": "Một lá che mắt!",
                 "zh-Hans": "一叶障目！",
                 "en": "Turning a blind eye!"
             }
@@ -288,6 +295,7 @@
                 "ru": "Блокируйте им обзор!",
                 "pt-br": "Bloqueie a visão deles!",
                 "zh-hans": "遮蔽他们的目光！",
+                "vi": "Che khuất tầm nhìn của chúng!",
                 "zh-Hans": "遮蔽他们的目光！",
                 "en": "Block their vision!"
             }
@@ -368,6 +376,7 @@
                 "ru": "Никому не уйти от моей пушки!",
                 "pt-br": "Ninguém escapa do cano de minha arma!",
                 "zh-hans": "没有人可以逃脱我的枪口！",
+                "vi": "Không một ai có thể thoát khỏi nòng súng của ta!",
                 "zh-Hans": "没有人可以逃脱我的枪口！",
                 "en": "None shall escape from my gun!"
             }
@@ -402,6 +411,7 @@
                 "ru": "Разрушение может быть формой спасения.",
                 "pt-br": "A destruição pode ser uma forma de salvação.",
                 "zh-hans": "杀戮，亦是救赎！",
+                "vi": "Tiêu diệt, cũng là cứu rỗi!",
                 "zh-Hans": "杀戮，亦是救赎！",
                 "en": "Redemption through death!"
             }
@@ -436,6 +446,7 @@
                 "ru": "Я позабочусь о том, чтобы вы погибли не напрасно!",
                 "pt-br": "Farei com que suas mortes tenham um propósito!",
                 "zh-hans": "我将为你们的死亡赋予价值！",
+                "vi": "Ta sẽ ban giá trị cho cái chết của các ngươi!",
                 "zh-Hans": "我将为你们的死亡赋予价值！",
                 "en": "Your deaths will be meaningful!"
             }
@@ -516,6 +527,7 @@
                 "ru": "Дальше.",
                 "pt-br": "Seguinte.",
                 "zh-hans": "下一个。",
+                "vi": "Kẻ tiếp theo.",
                 "zh-Hans": "下一个。",
                 "en": "Next."
             }
@@ -550,6 +562,7 @@
                 "ru": "Цель нейтрализована.",
                 "pt-br": "Alvo neutralizado.",
                 "zh-hans": "击杀目标。",
+                "vi": "Hạ gục mục tiêu.",
                 "zh-Hans": "击杀目标。\n",
                 "en": "Defeat the target."
             }
@@ -584,6 +597,7 @@
                 "ru": "Риск устранен.",
                 "pt-br": "Risco eliminado.",
                 "zh-hans": "风险已排除。",
+                "vi": "Đã loại bỏ rủi ro.",
                 "zh-Hans": "风险已排除。",
                 "en": "Risk eliminated."
             }
@@ -618,6 +632,7 @@
                 "ru": "Цель уничтожена.",
                 "pt-br": "Alvo aniquilado.",
                 "zh-hans": "目标完全损毁。",
+                "vi": "Mục tiêu đã bị phá hủy hoàn toàn.",
                 "zh-Hans": "目标完全损毁。",
                 "en": "Target annihilated."
             }
@@ -652,6 +667,7 @@
                 "ru": "Возобновить операцию.",
                 "pt-br": "Retomar a operação.",
                 "zh-hans": "行动继续。",
+                "vi": "Tiếp tục hành động.",
                 "zh-Hans": "行动继续。",
                 "en": "Resume operation."
             }
@@ -686,6 +702,7 @@
                 "ru": "Обработка завершена.",
                 "pt-br": "Processamento concluído.",
                 "zh-hans": "处理完毕。",
+                "vi": "Xử lý hoàn tất.",
                 "zh-Hans": "处理完毕。",
                 "en": "Processing complete."
             }
@@ -1042,6 +1059,7 @@
                 "ru": "Не нужно меня благодарить. Продолжай выполнять задание.",
                 "pt-br": "Não precisa me agradecer. Continue com a missão.",
                 "zh-hans": "无需感谢，任务继续。",
+                "vi": "Không cần cảm ơn, nhiệm vụ tiếp tục.",
                 "zh-Hans": "无需感谢，任务继续。",
                 "en": "No need to thank me. Continue with the mission."
             }
@@ -1237,6 +1255,7 @@
                 "ru": "Без промашек нет прорывов.",
                 "pt-br": "O fracasso é um custo necessário para a inovação.",
                 "zh-hans": "失败，是革新的必要代价。",
+                "vi": "Thất bại là cái giá tất yếu của cách tân.",
                 "zh-Hans": "失败，是革新的必要代价。",
                 "en": "Failure is a necessary cost for innovation."
             }
@@ -1271,6 +1290,7 @@
                 "ru": "На горизонте забрезжил рассвет новой эры.",
                 "pt-br": "O início de uma nova era está no horizonte.",
                 "zh-hans": "距离那个新时代，不会太远了。",
+                "vi": "Khoảng cách đến thời đại mới đó không còn xa nữa đâu.",
                 "zh-Hans": "距离那个新时代，不会太远了。",
                 "en": "The new era is nigh."
             }
@@ -1305,6 +1325,7 @@
                 "ru": "Я отдаю себя без остатка, но этого мало.",
                 "pt-br": "Dei tudo de mim, mas ainda não é o suficiente.",
                 "zh-hans": "我已经全力以赴了，但……还远远不够。",
+                "vi": "Ta đã dốc hết sức mình, nhưng... vẫn còn lâu mới đủ.",
                 "zh-Hans": "我已经全力以赴了，但……还远远不够。",
                 "en": "I've given it my all, but it's still far from enough."
             }
@@ -1339,6 +1360,7 @@
                 "ru": "Мы «Ножницы». Мы стремимся к новому.",
                 "pt-br": "Somos as Tesouras. Viemos para inovar.",
                 "zh-hans": "我们是剪刀手，我们为革新而来。",
+                "vi": "Chúng ta là The Scissors, chúng ta đến vì sự cách tân.",
                 "zh-Hans": "我们是剪刀手，我们为革新而来。",
                 "en": "We are The Scissors. We come for innovation."
             }
@@ -2051,6 +2073,7 @@
                 "ru": "Нападение.",
                 "pt-br": "Ataque.",
                 "zh-hans": "突击。",
+                "vi": "Đột kích.",
                 "zh-Hans": "突击。",
                 "en": "Assault."
             }
@@ -2085,6 +2108,7 @@
                 "ru": "Ждем.",
                 "pt-br": "Aguarde.",
                 "zh-hans": "等待时机。",
+                "vi": "Chờ đợi thời cơ.",
                 "zh-Hans": "等待时机。",
                 "en": "Wait."
             }
@@ -2119,6 +2143,7 @@
                 "ru": "Отступаем.",
                 "pt-br": "Retirada.",
                 "zh-hans": "撤退。",
+                "vi": "Rút lui.",
                 "zh-Hans": "撤退。",
                 "en": "Retreat."
             }
@@ -2153,6 +2178,7 @@
                 "ru": "Спасибо.",
                 "pt-br": "Valeu.",
                 "zh-hans": "谢谢。",
+                "vi": "Cảm ơn.",
                 "zh-Hans": "谢谢。",
                 "en": "Thanks."
             }
@@ -2187,6 +2213,7 @@
                 "ru": "Неплохо.",
                 "pt-br": "Nada mal.",
                 "zh-hans": "还不错。",
+                "vi": "Cũng không tệ.",
                 "zh-Hans": "还不错。",
                 "en": "Not bad."
             }
@@ -2221,6 +2248,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "是的。",
+                "vi": "Đúng vậy.",
                 "zh-Hans": "是的。",
                 "en": "Yes."
             }
@@ -2255,6 +2283,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -2289,6 +2318,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -2323,6 +2353,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好。",
                 "en": "Hello."
             }
@@ -2794,6 +2825,7 @@
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
                 "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova.",
                 "zh-Hans": "卡拉彼丘。",
                 "en": ""
             }
@@ -2874,6 +2906,7 @@
                 "ru": "Хорошо.",
                 "pt-br": "Tudo bem.",
                 "zh-hans": "好吧。",
+                "vi": "Được rồi.",
                 "zh-Hans": "好吧。",
                 "en": "Okay."
             }

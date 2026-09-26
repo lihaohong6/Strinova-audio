@@ -28,6 +28,7 @@
                 "ru": "Моя очередь нанести удар.",
                 "pt-br": "É a minha vez de atacar.",
                 "zh-hans": "轮到我出击了。",
+                "vi": "Đến lượt ta xuất kích rồi.",
                 "zh-Hans": "轮到我出击了。",
                 "en": "It's my turn to strike."
             }
@@ -79,6 +80,7 @@
                 "ru": "Это для всех.",
                 "pt-br": "Isso é para todos.",
                 "zh-hans": "为了所有人。",
+                "vi": "Vì tất cả mọi người.",
                 "zh-Hans": "为了所有人。",
                 "en": "This is for everyone."
             },
@@ -133,6 +135,7 @@
                 "ru": "Анубис наблюдает за вами.",
                 "pt-br": "Anúbis está observando você.",
                 "zh-hans": "阿努比斯正凝视着你。",
+                "vi": "Anubis đang dõi theo ngươi.",
                 "zh-Hans": "阿努比斯正凝视着你。",
                 "en": "Anubis is watching you."
             }
@@ -184,6 +187,7 @@
                 "ru": "Победа будет за нами",
                 "pt-br": "Seremos vitoriosos.",
                 "zh-hans": "我们会胜利的。",
+                "vi": "Chúng ta sẽ chiến thắng.",
                 "zh-Hans": "我们会胜利的。",
                 "en": "We will win."
             }
@@ -235,6 +239,7 @@
                 "ru": "Слушайте меня.",
                 "pt-br": "Eu vou liderar.",
                 "zh-hans": "我将引领所有人。",
+                "vi": "Ta sẽ dẫn dắt tất cả mọi người.",
                 "zh-Hans": "我将引领所有人。",
                 "en": "I will lead."
             }
@@ -326,6 +331,7 @@
                 "ru": "Пылающие пески, окутайте этот мир!",
                 "pt-br": "Areias ardentes, envolvam este mundo!",
                 "zh-hans": "炽热沙砾，席卷八荒！",
+                "vi": "Cát vàng rực cháy, càn quét tám phương!",
                 "zh-Hans": "炽热沙砾，席卷八荒！",
                 "en": "Blazing sands, envelop this world!"
             }
@@ -377,6 +383,7 @@
                 "ru": "Узрите мощь песчаной бури!",
                 "pt-br": "Contemplem o poder da tempestade de areia!",
                 "zh-hans": "沙砾风暴，以制敌身！",
+                "vi": "Bão cát cuồn cuộn, chế ngự kẻ địch!",
                 "zh-Hans": "沙砾风暴，以制敌身！",
                 "en": "Behold the might of the sandstorm!"
             }
@@ -428,6 +435,7 @@
                 "ru": "Песок поглотит все.",
                 "pt-br": "A areia consome tudo.",
                 "zh-hans": "金沙迸发，全线遏制。",
+                "vi": "Cát vàng bùng phát, phong tỏa toàn tuyến.",
                 "zh-Hans": "金沙迸发，全线遏制。",
                 "en": "The sand strike consumes all."
             }
@@ -559,6 +567,7 @@
                 "ru": "Непокорные будут наказаны!",
                 "pt-br": "Os desobedientes serão punidos!",
                 "zh-hans": "忤逆之人，当临神罚！",
+                "vi": "Kẻ nghịch đạo, hãy chịu sự trừng phạt của thần linh!",
                 "zh-Hans": "忤逆之人，当临神罚！",
                 "en": "The disobedient shall be punished!"
             }
@@ -610,6 +619,7 @@
                 "ru": "Да откроются Врата Дуата!",
                 "pt-br": "Abrindo o Portão de Duat!",
                 "zh-hans": "顿开！杜阿特之门。",
+                "vi": "Mở ra! Cánh cổng Duat.",
                 "zh-Hans": "顿开！杜阿特之门。",
                 "en": "Opening the Gate of Duat!"
             }
@@ -661,6 +671,7 @@
                 "ru": "Ваше время вышло.",
                 "pt-br": "Seu tempo acabou.",
                 "zh-hans": "时日无多，大限将至。",
+                "vi": "Thời gian không còn nhiều, đại hạn đã đến.",
                 "zh-Hans": "时日无多，大限将至。",
                 "en": "Your time is up."
             }
@@ -792,6 +803,7 @@
                 "ru": "Не бойся.",
                 "pt-br": "Não tenha medo.",
                 "zh-hans": "停止恐惧。",
+                "vi": "Ngừng sợ hãi đi.",
                 "zh-Hans": "停止恐惧。",
                 "en": "Don't be afraid."
             }
@@ -843,6 +855,7 @@
                 "ru": "В подземный мир.",
                 "pt-br": "Para o submundo.",
                 "zh-hans": "送至冥界。",
+                "vi": "Tiễn về minh giới.",
                 "zh-Hans": "送至冥界。",
                 "en": "To the underworld."
             }
@@ -894,6 +907,7 @@
                 "ru": "Я сражаюсь за истину.",
                 "pt-br": "Defendendo a verdade.",
                 "zh-hans": "执守真理。",
+                "vi": "Giữ vững chân lý.",
                 "zh-Hans": "执守真理。",
                 "en": "Upholding the truth."
             }
@@ -945,6 +959,7 @@
                 "ru": "Вам суждено погибнуть.",
                 "pt-br": "Seu destino é perecer.",
                 "zh-hans": "命定的消亡。",
+                "vi": "Sự diệt vong đã được định sẵn.",
                 "zh-Hans": "命定的消亡。",
                 "en": "You're destined to perish."
             }
@@ -996,6 +1011,7 @@
                 "ru": "Я слышу, как боги утешают мертвых.",
                 "pt-br": "Ouço os deuses consolando os mortos.",
                 "zh-hans": "我听见，神在告慰亡灵。",
+                "vi": "Ta nghe thấy thần linh đang an ủi vong linh.",
                 "zh-Hans": "我听见，神在告慰亡灵。",
                 "en": "I hear the gods comforting the dead."
             }
@@ -1047,6 +1063,7 @@
                 "ru": "Вот и настал ваш конец.",
                 "pt-br": "Este é o fim para você.",
                 "zh-hans": "终结于此吧。",
+                "vi": "Hãy kết thúc tại đây.",
                 "zh-Hans": "终结于此吧。",
                 "en": "This is the end for you."
             }
@@ -1658,6 +1675,7 @@
                 "ru": "Пошли. Нас ждет поле битвы.",
                 "pt-br": "Venha. O campo de batalha está aguardando.",
                 "zh-hans": "来吧，战场在等待你。",
+                "vi": "Đến đây, chiến trường đang chờ đợi ngươi.",
                 "zh-Hans": "来吧，战场在等待你。",
                 "en": "Come. The battlefield awaits."
             }
@@ -1989,6 +2007,7 @@
                 "ru": "Больше никаких провалов.\nСделайте все, что можете.",
                 "pt-br": "Da próxima vez, não perdoarei esse fracasso.\nFaça o seu melhor.",
                 "zh-hans": "下一次，我不会再原谅这种失败了。\n请倾力而为。",
+                "vi": "Lần sau, ta sẽ không tha thứ cho thất bại kiểu này nữa.\nLàm ơn hãy dốc toàn lực.",
                 "zh-Hans": "下一次，我不会再原谅这种失败了。\n请倾力而为。",
                 "en": "Next time, I won't forgive such failure.\nDo your best."
             }
@@ -2108,6 +2127,7 @@
                 "ru": "Мы на шаг ближе к дому.",
                 "pt-br": "Estamos um passo mais perto de casa.",
                 "zh-hans": "归途，又近一步。",
+                "vi": "Đường về, lại gần thêm một bước",
                 "zh-Hans": "归途，又近一步。",
                 "en": "We're one step closer to home."
             }
@@ -2227,6 +2247,7 @@
                 "ru": "Все пошло не так.\nМы должны проанализировать это поражение.",
                 "pt-br": "As coisas deram errado.\nPrecisamos analisar essa derrota.",
                 "zh-hans": "结果出现了偏差，\n我们需要反观战局。",
+                "vi": "Kết quả đã xảy ra sai lệch,\nchúng ta cần nhìn lại cục diện trận đấu.",
                 "zh-Hans": "结果出现了偏差，\n我们需要反观战局。",
                 "en": "Things have gone wrong.\nWe must analyze this defeat."
             }
@@ -2278,6 +2299,7 @@
                 "ru": "Я поведу вас вперед.",
                 "pt-br": "Eu guiarei o caminho a seguir.",
                 "zh-hans": "我将指引前路。",
+                "vi": "Ta sẽ chỉ dẫn con đường phía trước.",
                 "zh-Hans": "我将指引前路。",
                 "en": "I shall guide the way forward."
             }
@@ -3209,6 +3231,7 @@
                 "ru": "Атакуй!",
                 "pt-br": "Atacar!",
                 "zh-hans": "进攻。",
+                "vi": "Tấn công.",
                 "zh-Hans": "进攻。",
                 "en": "Attack!"
             }
@@ -3243,6 +3266,7 @@
                 "ru": "Выжидаю момент.",
                 "pt-br": "Esperando o momento certo.",
                 "zh-hans": "伺机而动。",
+                "vi": "Chờ đợi thời cơ.",
                 "zh-Hans": "伺机而动。",
                 "en": "Biding my time."
             }
@@ -3277,6 +3301,7 @@
                 "ru": "Отступаем.",
                 "pt-br": "Retirada.",
                 "zh-hans": "撤退。",
+                "vi": "Rút lui.",
                 "zh-Hans": "撤退。",
                 "en": "Retreat."
             }
@@ -3311,6 +3336,7 @@
                 "ru": "Я у тебя в долгу.",
                 "pt-br": "Estou em dívida com você.",
                 "zh-hans": "非常感谢。",
+                "vi": "Vô cùng cảm ơn.",
                 "zh-Hans": "非常感谢。",
                 "en": "I'm in your debt."
             }
@@ -3345,6 +3371,7 @@
                 "ru": "Отличная работа.",
                 "pt-br": "Excelente trabalho.",
                 "zh-hans": "做得很好。",
+                "vi": "Làm rất tốt.",
                 "zh-Hans": "做得很好。",
                 "en": "Excellent work."
             }
@@ -3379,6 +3406,7 @@
                 "ru": "Да.",
                 "pt-br": "Sim.",
                 "zh-hans": "嗯。",
+                "vi": "Ừ.",
                 "zh-Hans": "嗯。",
                 "en": "Yes."
             }
@@ -3413,6 +3441,7 @@
                 "ru": "Нет.",
                 "pt-br": "Não.",
                 "zh-hans": "不。",
+                "vi": "Không.",
                 "zh-Hans": "不。",
                 "en": "No."
             }
@@ -3447,6 +3476,7 @@
                 "ru": "Прошу прощения.",
                 "pt-br": "Sinto muito.",
                 "zh-hans": "抱歉。",
+                "vi": "Xin lỗi.",
                 "zh-Hans": "抱歉。",
                 "en": "Sorry."
             }
@@ -3481,6 +3511,7 @@
                 "ru": "Привет.",
                 "pt-br": "Olá.",
                 "zh-hans": "你好。",
+                "vi": "Xin chào.",
                 "zh-Hans": "你好。",
                 "en": "Hello."
             }
@@ -4251,7 +4282,8 @@
                 "de": "Strinova.",
                 "ru": "Стринова.",
                 "pt-br": "Strinova.",
-                "zh-hans": "卡拉彼丘。"
+                "zh-hans": "卡拉彼丘。",
+                "vi": "Strinova."
             }
         }
     },
@@ -4323,7 +4355,8 @@
                 "de": "Hast du dich entschieden?",
                 "ru": "Выбор сделан?",
                 "pt-br": "Já tomou sua decisão?",
-                "zh-hans": "决定了吗？"
+                "zh-hans": "决定了吗？",
+                "vi": "Quyết định xong chưa?"
             }
         }
     },
