@@ -52,6 +52,22 @@
             "cn": {}
         }
     },
+    "22119327": {
+        "id": 22119327,
+        "title": {},
+        "path": "Vox_Aika_BPCHAR_066_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAR_066_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAR_066_red02_a.wav",
+            "en": "Vox_Aika_BPCHAR_066_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119067": {
         "id": 22119067,
         "title": {
@@ -99,6 +115,22 @@
         "transcription": {
             "cn": "",
             "en": "My flames dance in the skies above, chanting the song of my victory!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119328": {
+        "id": 22119328,
+        "title": {},
+        "path": "Vox_Aika_BPCHAR_067_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAR_067_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAR_067_red02_a.wav",
+            "en": "Vox_Aika_BPCHAR_067_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -157,6 +189,22 @@
             "cn": {}
         }
     },
+    "22119329": {
+        "id": 22119329,
+        "title": {},
+        "path": "Vox_Aika_BPCHAR_068_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAR_068_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAR_068_red02_a.wav",
+            "en": "Vox_Aika_BPCHAR_068_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119069": {
         "id": 22119069,
         "title": {
@@ -205,6 +253,22 @@
             "cn": "",
             "ja": "すぐに始めよう！今のアタシは恐ろしいほど強いよ！",
             "en": "Let's get started! I'm brimming with power!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119330": {
+        "id": 22119330,
+        "title": {},
+        "path": "Vox_Aika_BPCHAR_069_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAR_069_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAR_069_red02_a.wav",
+            "en": "Vox_Aika_BPCHAR_069_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -263,6 +327,22 @@
             "cn": {}
         }
     },
+    "22119331": {
+        "id": 22119331,
+        "title": {},
+        "path": "Vox_Aika_BPCHAR_070_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAR_070_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAR_070_red02_a.wav",
+            "en": "Vox_Aika_BPCHAR_070_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119071": {
         "id": 22119071,
         "title": {
@@ -299,6 +379,22 @@
             "cn": "",
             "ja": "準備万端！",
             "en": "Ready to set things ablaze!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119341": {
+        "id": 22119341,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_071_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_071_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_071_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_071_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -357,6 +453,22 @@
             "cn": {}
         }
     },
+    "22119342": {
+        "id": 22119342,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_072_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_072_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_072_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_072_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119073": {
         "id": 22119073,
         "title": {
@@ -405,6 +517,22 @@
             "cn": "",
             "ja": "ここはアタシの領域だよ！",
             "en": "This is my domain!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119343": {
+        "id": 22119343,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_073_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_073_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_073_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_073_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -463,6 +591,22 @@
             "cn": {}
         }
     },
+    "22119344": {
+        "id": 22119344,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_074_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_074_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_074_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_074_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119075": {
         "id": 22119075,
         "title": {
@@ -498,6 +642,22 @@
         "transcription": {
             "cn": "",
             "en": "Heat overload! Engaging power mode!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119345": {
+        "id": 22119345,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_075_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_075_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_075_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_075_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -539,6 +699,22 @@
             "cn": "",
             "ja": "プロミネンス、フルチャーージ！",
             "en": "Solar armor charged! Blaze up!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119346": {
+        "id": 22119346,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_076_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_076_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_076_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_076_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -597,6 +773,22 @@
             "cn": {}
         }
     },
+    "22119347": {
+        "id": 22119347,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_077_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_077_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_077_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_077_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119078": {
         "id": 22119078,
         "title": {
@@ -645,6 +837,22 @@
             "cn": "",
             "ja": "竜巻よ、全てを打ち砕け！",
             "en": "Time to blow it all away!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119348": {
+        "id": 22119348,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_078_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_078_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_078_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_078_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -702,6 +910,22 @@
             "cn": {}
         }
     },
+    "22119349": {
+        "id": 22119349,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_079_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_079_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_079_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_079_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119080": {
         "id": 22119080,
         "title": {
@@ -742,6 +966,22 @@
             "cn": {}
         }
     },
+    "22119350": {
+        "id": 22119350,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_080_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_080_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_080_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_080_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119108": {
         "id": 22119108,
         "title": {
@@ -777,6 +1017,22 @@
         "transcription": {
             "cn": "",
             "en": "Nyah!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119385": {
+        "id": 22119385,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_108_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_108_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_108_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_108_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -835,6 +1091,22 @@
             "cn": {}
         }
     },
+    "22119386": {
+        "id": 22119386,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_109_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_109_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_109_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_109_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119110": {
         "id": 22119110,
         "title": {
@@ -883,6 +1155,22 @@
             "cn": "",
             "ja": "火遊び？そうだよ、だから何？",
             "en": "Yeah, yeah, I'm playing with fire. So what?"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119387": {
+        "id": 22119387,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_110_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_110_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_110_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_110_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -941,6 +1229,22 @@
             "cn": {}
         }
     },
+    "22119388": {
+        "id": 22119388,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_111_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_111_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_111_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_111_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119112": {
         "id": 22119112,
         "title": {
@@ -988,6 +1292,22 @@
         "transcription": {
             "cn": "",
             "en": "My armor became heavy and strong."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119389": {
+        "id": 22119389,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_112_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_112_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_112_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_112_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1045,6 +1365,22 @@
             "cn": {}
         }
     },
+    "22119390": {
+        "id": 22119390,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_113_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_113_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_113_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_113_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119114": {
         "id": 22119114,
         "title": {
@@ -1097,6 +1433,22 @@
             "cn": {}
         }
     },
+    "22119391": {
+        "id": 22119391,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_114_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_114_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_114_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_114_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119115": {
         "id": 22119115,
         "title": {
@@ -1133,6 +1485,22 @@
             "cn": "",
             "ja": "大いなる責任には、大いなる力が伴うの。",
             "en": "With great responsibility comes even greater firepower."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119392": {
+        "id": 22119392,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_115_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_115_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_115_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_115_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1179,6 +1547,22 @@
             "cn": {}
         }
     },
+    "22119393": {
+        "id": 22119393,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_116_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_116_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_116_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_116_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119117": {
         "id": 22119117,
         "title": {
@@ -1215,6 +1599,22 @@
             "cn": "",
             "ja": "この凄まじい火力、受け止めてみて！",
             "en": "Face the full fury of my flames!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119394": {
+        "id": 22119394,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_117_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_117_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_117_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_117_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1261,6 +1661,22 @@
             "cn": {}
         }
     },
+    "22119395": {
+        "id": 22119395,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_118_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_118_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_118_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_118_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119119": {
         "id": 22119119,
         "title": {
@@ -1297,6 +1713,22 @@
             "cn": "",
             "ja": "私の心の炎は、永遠に消えない！",
             "en": "Beneath this armor, my flames are forever alive!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119396": {
+        "id": 22119396,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_119_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_119_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_119_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_119_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1343,6 +1775,22 @@
             "cn": {}
         }
     },
+    "22119397": {
+        "id": 22119397,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_120_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_120_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_120_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_120_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119123": {
         "id": 22119123,
         "title": {
@@ -1378,6 +1826,22 @@
         "transcription": {
             "cn": "",
             "en": "Impossible. You've breached my armor."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119400": {
+        "id": 22119400,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_123_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_123_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_123_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_123_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1423,6 +1887,22 @@
             "cn": {}
         }
     },
+    "22119401": {
+        "id": 22119401,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_124_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_124_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_124_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_124_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119125": {
         "id": 22119125,
         "title": {
@@ -1458,6 +1938,22 @@
         "transcription": {
             "cn": "",
             "en": "I forgot to turn on the power unit."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119402": {
+        "id": 22119402,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_125_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_125_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_125_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_125_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1504,6 +2000,22 @@
             "cn": {}
         }
     },
+    "22119403": {
+        "id": 22119403,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_126_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_126_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_126_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_126_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119127": {
         "id": 22119127,
         "title": {
@@ -1539,6 +2051,22 @@
         "transcription": {
             "cn": "",
             "en": "I can't believe it."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119404": {
+        "id": 22119404,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_127_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_127_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_127_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_127_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1585,6 +2113,22 @@
             "cn": {}
         }
     },
+    "22119399": {
+        "id": 22119399,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_122_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_122_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_122_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_122_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119121": {
         "id": 22119121,
         "title": {
@@ -1626,6 +2170,22 @@
             "cn": {}
         }
     },
+    "22119398": {
+        "id": 22119398,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_121_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_121_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_121_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_121_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119128": {
         "id": 22119128,
         "title": {
@@ -1661,6 +2221,22 @@
         "transcription": {
             "cn": "",
             "en": "Hey! Don't just stand there! Do something!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119405": {
+        "id": 22119405,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_128_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_128_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_128_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_128_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1718,6 +2294,22 @@
             "cn": {}
         }
     },
+    "22119406": {
+        "id": 22119406,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_129_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_129_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_129_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_129_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119130": {
         "id": 22119130,
         "title": {
@@ -1753,6 +2345,22 @@
         "transcription": {
             "cn": "",
             "en": "Thank you. Armor system rebooted."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119407": {
+        "id": 22119407,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_130_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_130_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_130_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_130_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1798,6 +2406,22 @@
             "cn": {}
         }
     },
+    "22119351": {
+        "id": 22119351,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_131_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_131_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_131_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_131_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119132": {
         "id": 22119132,
         "title": {
@@ -1833,6 +2457,22 @@
         "transcription": {
             "cn": "",
             "en": "Imagine the punch if I rework this bomb!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119353": {
+        "id": 22119353,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_132_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_132_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_132_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_132_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1878,6 +2518,22 @@
             "cn": {}
         }
     },
+    "22119354": {
+        "id": 22119354,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_133_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_133_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_133_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_133_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119134": {
         "id": 22119134,
         "title": {
@@ -1913,6 +2569,22 @@
         "transcription": {
             "cn": "",
             "en": "I placed the bomb here. Be careful!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119355": {
+        "id": 22119355,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_134_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_134_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_134_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_134_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -1958,6 +2630,22 @@
             "cn": {}
         }
     },
+    "22119352": {
+        "id": 22119352,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_135_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_135_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_135_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_135_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119136": {
         "id": 22119136,
         "title": {
@@ -1993,6 +2681,22 @@
         "transcription": {
             "cn": "",
             "en": "Whoa! This feels so different!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119384": {
+        "id": 22119384,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_136_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_136_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_136_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_136_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2126,6 +2830,54 @@
         "transcription": {
             "cn": "",
             "en": "I will learn from this. I won't make the same mistakes twice."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119335": {
+        "id": 22119335,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_137_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_137_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_137_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_137_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119336": {
+        "id": 22119336,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_137_red02_b",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_137_red02_b.wav",
+            "ja": "Vox_Aika_BPCHAT_137_red02_b.wav",
+            "en": "Vox_Aika_BPCHAT_137_red02_b.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119337": {
+        "id": 22119337,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_137_red02_c",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_137_red02_c.wav",
+            "ja": "Vox_Aika_BPCHAT_137_red02_c.wav",
+            "en": "Vox_Aika_BPCHAT_137_red02_c.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2265,6 +3017,54 @@
             "cn": {}
         }
     },
+    "22119332": {
+        "id": 22119332,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_138_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_138_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_138_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_138_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119333": {
+        "id": 22119333,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_138_red02_b",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_138_red02_b.wav",
+            "ja": "Vox_Aika_BPCHAT_138_red02_b.wav",
+            "en": "Vox_Aika_BPCHAT_138_red02_b.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119334": {
+        "id": 22119334,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_138_red02_c",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_138_red02_c.wav",
+            "ja": "Vox_Aika_BPCHAT_138_red02_c.wav",
+            "en": "Vox_Aika_BPCHAT_138_red02_c.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119139": {
         "id": 22119139,
         "title": {
@@ -2313,6 +3113,22 @@
             "cn": "",
             "ja": "逆境で輝いてこそヒーローだよ、次は絶対勝利の炎を灯すからね！",
             "en": "A true hero shines brightest in adversity. Next time, I'll ignite the flames of victory."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119338": {
+        "id": 22119338,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_139_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_139_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_139_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_139_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2411,6 +3227,38 @@
             "cn": {}
         }
     },
+    "22119339": {
+        "id": 22119339,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_140_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_140_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_140_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_140_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119340": {
+        "id": 22119340,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_140_red02_b",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_140_red02_b.wav",
+            "ja": "Vox_Aika_BPCHAT_140_red02_b.wav",
+            "en": "Vox_Aika_BPCHAT_140_red02_b.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119141": {
         "id": 22119141,
         "title": {
@@ -2446,6 +3294,22 @@
         "transcription": {
             "cn": "",
             "en": "You've set the pace. I'll catch up soon."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119408": {
+        "id": 22119408,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_141_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_141_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_141_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_141_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2492,6 +3356,22 @@
             "cn": {}
         }
     },
+    "22119409": {
+        "id": 22119409,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_142_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_142_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_142_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_142_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119143": {
         "id": 22119143,
         "title": {
@@ -2532,6 +3412,22 @@
             "cn": {}
         }
     },
+    "22119410": {
+        "id": 22119410,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_143_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_143_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_143_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_143_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119320": {
         "id": 22119320,
         "title": {},
@@ -2549,6 +3445,22 @@
             "cn": {}
         }
     },
+    "22119411": {
+        "id": 22119411,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_144_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_144_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_144_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_144_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119321": {
         "id": 22119321,
         "title": {},
@@ -2561,6 +3473,22 @@
         "transcription": {
             "cn": "",
             "en": "Remember, heroes crush the odds and turn miracles into reality!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119412": {
+        "id": 22119412,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_145_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_145_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_145_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_145_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2652,6 +3580,22 @@
             "cn": {}
         }
     },
+    "22119413": {
+        "id": 22119413,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_146_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_146_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_146_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_146_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119146": {
         "id": 22119146,
         "title": {
@@ -2692,6 +3636,22 @@
             "cn": {}
         }
     },
+    "22119414": {
+        "id": 22119414,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_147_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_147_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_147_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_147_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119324": {
         "id": 22119324,
         "title": {},
@@ -2709,6 +3669,22 @@
             "cn": {}
         }
     },
+    "22119415": {
+        "id": 22119415,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_148_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_148_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_148_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_148_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119325": {
         "id": 22119325,
         "title": {},
@@ -2721,6 +3697,22 @@
         "transcription": {
             "cn": "",
             "en": "Yay! I can always rely on you, Celestia!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119416": {
+        "id": 22119416,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_149_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_149_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_149_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_149_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -2784,6 +3776,22 @@
         "transcription": {
             "cn": "",
             "en": "Kanami, your knight in shining armor is here! Huh? You don't recognize me?"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119417": {
+        "id": 22119417,
+        "title": {},
+        "path": "Vox_Aika_BPCHAT_150_red02_a",
+        "file": {
+            "cn": "Vox_Aika_BPCHAT_150_red02_a.wav",
+            "ja": "Vox_Aika_BPCHAT_150_red02_a.wav",
+            "en": "Vox_Aika_BPCHAT_150_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3650,6 +4658,22 @@
             "cn": {}
         }
     },
+    "22119356": {
+        "id": 22119356,
+        "title": {},
+        "path": "Vox_Aika_COM_090_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_090_red02_a.wav",
+            "ja": "Vox_Aika_COM_090_red02_a.wav",
+            "en": "Vox_Aika_COM_090_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119091": {
         "id": 22119091,
         "title": {
@@ -3685,6 +4709,22 @@
         "transcription": {
             "cn": "",
             "en": "Installing Interceptor!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119357": {
+        "id": 22119357,
+        "title": {},
+        "path": "Vox_Aika_COM_091_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_091_red02_a.wav",
+            "ja": "Vox_Aika_COM_091_red02_a.wav",
+            "en": "Vox_Aika_COM_091_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3730,6 +4770,22 @@
             "cn": {}
         }
     },
+    "22119358": {
+        "id": 22119358,
+        "title": {},
+        "path": "Vox_Aika_COM_092_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_092_red02_a.wav",
+            "ja": "Vox_Aika_COM_092_red02_a.wav",
+            "en": "Vox_Aika_COM_092_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119093": {
         "id": 22119093,
         "title": {
@@ -3765,6 +4821,22 @@
         "transcription": {
             "cn": "",
             "en": "Herellic Flash!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119359": {
+        "id": 22119359,
+        "title": {},
+        "path": "Vox_Aika_COM_093_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_093_red02_a.wav",
+            "ja": "Vox_Aika_COM_093_red02_a.wav",
+            "en": "Vox_Aika_COM_093_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3810,6 +4882,22 @@
             "cn": {}
         }
     },
+    "22119360": {
+        "id": 22119360,
+        "title": {},
+        "path": "Vox_Aika_COM_094_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_094_red02_a.wav",
+            "ja": "Vox_Aika_COM_094_red02_a.wav",
+            "en": "Vox_Aika_COM_094_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119095": {
         "id": 22119095,
         "title": {
@@ -3845,6 +4933,22 @@
         "transcription": {
             "cn": "",
             "en": "Enjoying the thrill? I've got plenty left to show you."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119361": {
+        "id": 22119361,
+        "title": {},
+        "path": "Vox_Aika_COM_095_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_095_red02_a.wav",
+            "ja": "Vox_Aika_COM_095_red02_a.wav",
+            "en": "Vox_Aika_COM_095_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3890,6 +4994,22 @@
             "cn": {}
         }
     },
+    "22119362": {
+        "id": 22119362,
+        "title": {},
+        "path": "Vox_Aika_COM_096_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_096_red02_a.wav",
+            "ja": "Vox_Aika_COM_096_red02_a.wav",
+            "en": "Vox_Aika_COM_096_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119097": {
         "id": 22119097,
         "title": {
@@ -3925,6 +5045,22 @@
         "transcription": {
             "cn": "",
             "en": "Tattletale! Hmph! Only cowards rely on sneak attacks."
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119363": {
+        "id": 22119363,
+        "title": {},
+        "path": "Vox_Aika_COM_097_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_097_red02_a.wav",
+            "ja": "Vox_Aika_COM_097_red02_a.wav",
+            "en": "Vox_Aika_COM_097_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -3970,6 +5106,22 @@
             "cn": {}
         }
     },
+    "22119364": {
+        "id": 22119364,
+        "title": {},
+        "path": "Vox_Aika_COM_098_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_098_red02_a.wav",
+            "ja": "Vox_Aika_COM_098_red02_a.wav",
+            "en": "Vox_Aika_COM_098_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119099": {
         "id": 22119099,
         "title": {
@@ -4005,6 +5157,22 @@
         "transcription": {
             "cn": "",
             "en": "Get back here!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119365": {
+        "id": 22119365,
+        "title": {},
+        "path": "Vox_Aika_COM_099_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_099_red02_a.wav",
+            "ja": "Vox_Aika_COM_099_red02_a.wav",
+            "en": "Vox_Aika_COM_099_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4050,6 +5218,22 @@
             "cn": {}
         }
     },
+    "22119366": {
+        "id": 22119366,
+        "title": {},
+        "path": "Vox_Aika_COM_100_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_100_red02_a.wav",
+            "ja": "Vox_Aika_COM_100_red02_a.wav",
+            "en": "Vox_Aika_COM_100_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119101": {
         "id": 22119101,
         "title": {
@@ -4085,6 +5269,22 @@
         "transcription": {
             "cn": "",
             "en": "Attack this point!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119367": {
+        "id": 22119367,
+        "title": {},
+        "path": "Vox_Aika_COM_101_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_101_red02_a.wav",
+            "ja": "Vox_Aika_COM_101_red02_a.wav",
+            "en": "Vox_Aika_COM_101_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4130,6 +5330,22 @@
             "cn": {}
         }
     },
+    "22119368": {
+        "id": 22119368,
+        "title": {},
+        "path": "Vox_Aika_COM_102_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_102_red02_a.wav",
+            "ja": "Vox_Aika_COM_102_red02_a.wav",
+            "en": "Vox_Aika_COM_102_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119103": {
         "id": 22119103,
         "title": {
@@ -4165,6 +5381,22 @@
         "transcription": {
             "cn": "",
             "en": "Let's plant the bomb!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119369": {
+        "id": 22119369,
+        "title": {},
+        "path": "Vox_Aika_COM_103_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_103_red02_a.wav",
+            "ja": "Vox_Aika_COM_103_red02_a.wav",
+            "en": "Vox_Aika_COM_103_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4210,6 +5442,22 @@
             "cn": {}
         }
     },
+    "22119370": {
+        "id": 22119370,
+        "title": {},
+        "path": "Vox_Aika_COM_104_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_104_red02_a.wav",
+            "ja": "Vox_Aika_COM_104_red02_a.wav",
+            "en": "Vox_Aika_COM_104_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119105": {
         "id": 22119105,
         "title": {
@@ -4245,6 +5493,22 @@
         "transcription": {
             "cn": "",
             "en": "Bullet's here!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119371": {
+        "id": 22119371,
+        "title": {},
+        "path": "Vox_Aika_COM_105_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_105_red02_a.wav",
+            "ja": "Vox_Aika_COM_105_red02_a.wav",
+            "en": "Vox_Aika_COM_105_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
@@ -4290,6 +5554,22 @@
             "cn": {}
         }
     },
+    "22119372": {
+        "id": 22119372,
+        "title": {},
+        "path": "Vox_Aika_COM_106_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_106_red02_a.wav",
+            "ja": "Vox_Aika_COM_106_red02_a.wav",
+            "en": "Vox_Aika_COM_106_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
     "22119107": {
         "id": 22119107,
         "title": {
@@ -4325,6 +5605,22 @@
         "transcription": {
             "cn": "",
             "en": "Tactical items here!"
+        },
+        "translation": {
+            "cn": {}
+        }
+    },
+    "22119373": {
+        "id": 22119373,
+        "title": {},
+        "path": "Vox_Aika_COM_107_red02_a",
+        "file": {
+            "cn": "Vox_Aika_COM_107_red02_a.wav",
+            "ja": "Vox_Aika_COM_107_red02_a.wav",
+            "en": "Vox_Aika_COM_107_red02_a.wav"
+        },
+        "transcription": {
+            "cn": ""
         },
         "translation": {
             "cn": {}
